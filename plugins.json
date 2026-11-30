@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T20:44:25.711Z",
- "count": 13923,
+ "generatedAt": "2026-11-30T08:46:29.412Z",
+ "count": 13927,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -20953,6 +20953,16 @@
    "descZh": "通过你自己的 OpenAI 风格异步接口生成视频，并在对话里播放成品，带实时进度和取消。"
   },
   {
+   "file": "ADkun__dk--package.yml",
+   "name": "ADkun/dk#package",
+   "url": "https://github.com/ADkun/dk/tree/main/package",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A local code index for DSH that lets the agent find the right files through six dk_* tools instead of grepping the whole tree.",
+   "descZh": "给 DSH 的本地代码索引：把仓库整理成逐文件的卡片，让 agent 用六个 dk_* 工具直接找到该读的文件，不必全文搜索。"
+  },
+  {
    "file": "Admilkk__dsh-sidechat.yml",
    "name": "Admilkk/dsh-sidechat",
    "url": "https://github.com/Admilkk/dsh-sidechat",
@@ -34459,8 +34469,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Per-session and global exposure gate for skills and MCP tools — checkbox toggles in a sidebar panel and a settings page; denied items are removed from the model's tool/skill catalog on the next message, with batch apply, draft diff preview and per-session persistence. Needs DSH 0.2.0+.",
-   "descZh": "按会话与全局管控 skill 与 MCP 工具的暴露集——在侧栏面板与设置页勾选，停用项在下一条消息从模型目录移除；支持批量应用、草稿差异预览与会话级持久化。需 DSH 0.2.0+。"
+   "descEn": "Per-session and global exposure gate for skills, MCP tools and built-in tools — checkbox toggles in a sidebar panel and a settings page; changes accumulate as a draft and are applied with a persistent Apply button, denied items leave the model's tool/skill catalog on the next message, and an MCP server whose tools are all disabled also disappears from the system prompt with its resource entry points closed. Settings persist per session and global defaults can be overridden there. Tested on DSH 0.2.2-rc.5. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "按会话与全局管控 skill、MCP 工具与内置工具的暴露集——在侧栏面板与设置页勾选，改动先累积为草稿，点常驻的「应用」按钮后生效，停用项在下一条消息从模型的工具与技能目录移除；工具被整组禁用的 MCP server 也不再出现在系统提示里，资源入口同步关闭。配置按会话保存，全局默认可在会话里覆写。实测 DSH 0.2.2-rc.5。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "ciskonc__modsearch-plus.yml",
@@ -61249,8 +61259,8 @@
    "category": "remote",
    "downloads": null,
    "stars": null,
-   "descEn": "Drives several Android phones from DSH at once, with HarmonyOS and iOS adapters behind the same tools: a claimed device belongs to exactly one session, so parallel tasks never contend for the same phone, one task can be dispatched to many devices, and every Android screen mirrors live in the right sidebar. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "同时操作多台 Android 手机，HarmonyOS 与 iOS 走同一套工具面：一台设备只归一个会话，并行任务不会抢同一台手机，同一条任务可下发到多台设备，Android 画面在右侧栏实时投屏。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+   "descEn": "Drives several Android phones from DSH at once, with HarmonyOS and iOS adapters behind the same tools: a claimed device belongs to exactly one session, so parallel tasks never contend for the same phone, one task can be dispatched to many devices, and every Android screen mirrors live in the right sidebar. Its HTTP routes bypass the DSH access check and rely on a token in the URL; writes additionally require a custom request header, so a cross-site page cannot call them.",
+   "descZh": "同时操作多台 Android 手机，HarmonyOS 与 iOS 走同一套工具面：一台设备只归一个会话，并行任务不会抢同一台手机，同一条任务可下发到多台设备，Android 画面在右侧栏实时投屏。它的 HTTP 路由不经过 DSH 的访问检查，靠 URL 里的 token 兜底；写操作还要求一个自定义请求头，所以跨站页面调不到它们。"
   },
   {
    "file": "JacobCodeShow__dsh-github-copilot-accounts.yml",
@@ -96473,6 +96483,16 @@
    "descZh": "在 DSH 会话视图切换器中增加「概览」页签，显示当前会话的回合数、墙面时间、令牌用量、缓存命中率与生成速度。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
   },
   {
+   "file": "qinghong-hash__dsh-cabin-chat.yml",
+   "name": "qinghong-hash/dsh-cabin-chat",
+   "url": "https://github.com/qinghong-hash/dsh-cabin-chat",
+   "category": "fun",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Bridges the Cabin World game chat to a DSH companion, so in-game messages get replies, stickers and gifts, with mood and emotion shown above her head; re-applies its game patches after an update.",
+   "descZh": "把小屋世界的游戏内聊天接到 DSH 伙伴身上：游戏里的消息她会接话、发表情、收送礼，头顶显示心情与情绪值；游戏更新后自动把改动补回。"
+  },
+  {
    "file": "qinghuidaqzp__dsh-cache-doctor.yml",
    "name": "qinghuidaqzp/dsh-cache-doctor",
    "url": "https://github.com/qinghuidaqzp/dsh-cache-doctor",
@@ -125923,6 +125943,16 @@
    "descZh": "侧边栏文件树增强：重命名、新建、上传、下载（目录当场打包为 zip）、复制完整路径与删除；128 种文本扩展名的可编辑文档渲染器，支持 Ctrl/Cmd+S 保存与版本冲突检测；另有一个独立的下侧终端面板，带标签页与持久化在 DSH home 里的快捷命令库。"
   },
   {
+   "file": "xnn-08__dsh-mathpad.yml",
+   "name": "xnn-08/dsh-mathpad",
+   "url": "https://github.com/xnn-08/dsh-mathpad",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Math symbol palette for the DeepSeek Harness composer, with tabbed symbol groups, editable drafts, fill-in templates, and LaTeX conversion.",
+   "descZh": "DSH 输入框的数学符号面板：分页符号库、可编辑草稿、填空模板与 LaTeX 转换。"
+  },
+  {
    "file": "xnwang1999__dsh-dragon-maid-pet.yml",
    "name": "xnwang1999/dsh-dragon-maid-pet",
    "url": "https://github.com/xnwang1999/dsh-dragon-maid-pet",
@@ -126759,8 +126789,8 @@
    "category": "dev",
    "downloads": null,
    "stars": null,
-   "descEn": "Freezes a six-step repair chain into callable tools — freeze the facts, measure the real shape, minimal repro, single-variable A/B, a judge that must say OK, delivery gate — plus a zero-dependency boot self-check (path drift, missing files, version sync, crash-log freshness), per-item tunables and a rollback ledger that backs up every action.",
-   "descZh": "把排障六步固化成可调用的链：冻结事实→量真形状→最小复现→单变量对照→判定器（没说 OK 不许说修好）→交活闸；另带零依赖开机自检（安装路径漂移、配方缺件、版本三处一致、崩溃日志新鲜度）、逐项说明的微调设置，以及每个动作都留备份的退回账本。"
+   "descEn": "Freezes a six-step repair chain into callable tools — freeze the facts, measure the real shape, minimal repro, single-variable A/B, a judge that must say OK, delivery gate — plus an obey-gate that checks claimed edits against the files on disk and the user screenshot (says-it-changed-but-didnt turns red on the spot), an engine-config guard that refuses malformed writes and auto-restores from backup, a zero-dependency boot self-check (path drift, missing files, version sync, crash-log freshness), and a do-wrong-do-right lesson store that promotes a repeated mistake into a hard rule.",
+   "descZh": "把排障六步固化成可调用的链：冻结事实→量真形状→最小复现→单变量对照→判定器（没说 OK 不许说修好）→交活闸；另带照做闸——只认盘上文件与用户截图（说改了、实际没改＝当场判红），引擎配置守卫拒绝手滑写坏配置文件并自动用备份还原，零依赖开机自检（安装路径漂移、配方缺件、版本三处一致、崩溃日志新鲜度），以及「做错→做对」经验库：被纠正当场记一条，二次重犯自动升硬线。"
   },
   {
    "file": "XWIDE__dsh-draft-keeper.yml",
@@ -134013,6 +134043,16 @@
    "descZh": "把你自己的 chat.deepseek.com 账号当作第二个模型接入 DSH：提问、按文件行区间分析、查看登录状态，附带运行时技能与设置页登录面板。"
   },
   {
+   "file": "zh-lant__dsh-minimax-h3.yml",
+   "name": "zh-lant/dsh-minimax-h3",
+   "url": "https://github.com/zh-lant/dsh-minimax-h3",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "MiniMax H3 image and video generation in a right-sidebar DSH workspace. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "MiniMax H3 图像与视频生成，收在 DSH 右侧栏工作台。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "zh851233__docs-mode.yml",
    "name": "zh851233/docs-mode",
    "url": "https://github.com/zh851233/docs-mode",
@@ -135919,8 +135959,8 @@
    "category": "theme",
    "downloads": null,
    "stars": null,
-   "descEn": "Aqua glass theme for DeepSeek Harness: adjustable blur and frost, a fluid or image/video wallpaper, unified corners and motion, and font family, size and colour controls — switching it off restores the stock UI. Continues the Aqua theme by WYH66666666 (DSH-Transparent-UI-Plugin v1.3.0); do not install alongside the upstream.",
-   "descZh": "Aqua 玻璃主题：可调模糊与磨砂、流体或图片/视频壁纸、统一圆角与动效、字体字号与文字配色，关掉即还原原生界面。承接 WYH66666666 的 Aqua 主题（DSH-Transparent-UI-Plugin v1.3.0），请勿与上游同装。"
+   "descEn": "Aqua glass theme for DeepSeek Harness: six font weights that actually differ (embedded variable face), wallpapers and videos managed as a grid, one glass-pill language across the panel with gradient glowing sliders, adjustable blur and frost, plus font family, size and colour controls — switching it off restores the stock UI. Continues the Aqua theme by WYH66666666 (DSH-Transparent-UI-Plugin v1.3.0); do not install alongside the upstream.",
+   "descZh": "Aqua 玻璃主题：六档字重真实分档（内嵌可变字体）、壁纸与视频按列表管理、面板统一玻璃胶囊与渐变发光滑条、可调模糊与磨砂、字体字号与文字配色，关掉即还原原生界面。承接 WYH66666666 的 Aqua 主题（DSH-Transparent-UI-Plugin v1.3.0），请勿与上游同装。"
   },
   {
    "file": "zhubaohi__dsh-gpu-pulse.yml",
