@@ -11,43 +11,43 @@
       "id": "open",
       "status": "fresh",
       "plugins": 1590,
-      "sha256": "1e9a0cb2631f709147ea6e92eb571ad57378e097bec9ecaec15f672b7d9fa3d4",
-      "snapshotAt": "2026-12-05T08:08:05.836Z"
+      "sha256": "b4056baf8d674f462c01b839bc2e46552f4aa1bf2b7bd88fa9b83ba5363c5e78",
+      "snapshotAt": "2026-12-05T20:44:13.584Z"
     },
     {
       "id": "marketplace",
       "status": "fresh",
       "plugins": 2375,
-      "sha256": "da5308bff85f4a3253f4370673f0506a620faa10996f3e90a063c35559ac8d24",
-      "snapshotAt": "2026-12-05T08:08:06.957Z"
+      "sha256": "6851a1e37be624abe6eaa610ce2c3bed1849f1626b04e2fc2bd12e29372ed092",
+      "snapshotAt": "2026-12-05T20:44:14.532Z"
     },
     {
       "id": "hub",
       "status": "fresh",
-      "plugins": 5073,
-      "sha256": "db7470f9ab13edb8dded12f8256508964281f6e0ccfea023f0bc8b1c5e49d77c",
-      "snapshotAt": "2026-12-05T08:08:10.181Z"
+      "plugins": 6473,
+      "sha256": "a96fd80e7ff8fa18194e3b2bc2abce32c06c7301904f98ca6d47e8dae259d43d",
+      "snapshotAt": "2026-12-05T20:44:19.408Z"
     },
     {
       "id": "tangyixiao",
       "status": "fresh",
-      "plugins": 10080,
-      "sha256": "2c920b94466ffb321bc19d74cb4b5e6db92b4d18a83684d2a3d2441c21946ffd",
-      "snapshotAt": "2026-12-05T08:08:11.123Z"
+      "plugins": 10695,
+      "sha256": "93cb45b31bb5590a54329c557109c4517f0f2ceb19e9f20ce4404e2da4353e19",
+      "snapshotAt": "2026-12-05T20:44:20.459Z"
     },
     {
       "id": "tangyixiao-preview",
       "status": "fresh",
-      "plugins": 10080,
-      "sha256": "3592246c8e8cec1f2416f31339390ec28c39517f6fccaa63cccd76601af3d4f5",
-      "snapshotAt": "2026-12-05T08:08:12.554Z"
+      "plugins": 10695,
+      "sha256": "c45d4788ffbb7e9b85b9f7d9176ba9dc64dbf3cc0726ad3cf3f1552774b9cdd9",
+      "snapshotAt": "2026-12-05T20:44:21.450Z"
     }
   ],
   "summary": {
     "sources": 6,
-    "plugins": 10774,
-    "listings": 36937,
-    "versionRecords": 39375,
-    "conflicts": 2234
+    "plugins": 11651,
+    "listings": 39567,
+    "versionRecords": 41567,
+    "conflicts": 2444
   }
 }
