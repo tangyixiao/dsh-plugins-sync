@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T21:02:32.579Z",
- "count": 14727,
+ "generatedAt": "2026-12-05T08:08:03.020Z",
+ "count": 14730,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -74273,6 +74273,16 @@
    "descZh": "DeepSeek Harness 界面增强：统一各处 Markdown 排版、划词批注（带编号的段落标记）、可拖到 214px 并记住宽度的侧栏、首次启动铺满屏幕、侧栏面板与插件图标合并为顶部一行（每行 5 个），以及运行中会话的彩色状态环。"
   },
   {
+   "file": "laurence8023__dsh-ig5-badge-hider.yml",
+   "name": "laurence8023/dsh-ig5-badge-hider",
+   "url": "https://github.com/laurence8023/dsh-ig5-badge-hider",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Hides the Infinite Gen 5 composer badge with one CSS rule, so another dock widget can take that place.",
+   "descZh": "用一条 CSS 规则隐藏 Infinite Gen 5 输入框上方的徽章，让其他 dock 组件占用该位置。"
+  },
+  {
    "file": "lavandiI__dsh-peak-opencode.yml",
    "name": "lavandiI/dsh-peak-opencode",
    "url": "https://github.com/lavandiI/dsh-peak-opencode",
@@ -76939,8 +76949,8 @@
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "Keyboard navigation for the DSH web UI: Ctrl+Up/Down cycles the sidebar plugin area, Alt+Up/Down steps through the current workspace's sessions, Ctrl+J returns to the message input, Up/Down in an empty composer recalls sent-message text, and Ctrl+M opens the official model selector. On Windows the Host half also registers a system-wide Ctrl+Alt+D that shows or hides the DSH window; the hotkey is configurable and the helper process exits with the Host.",
-   "descZh": "DSH 网页端的键盘导航：Ctrl+↑/↓ 切换左侧栏插件区，Alt+↑/↓ 在当前工作区的会话间切换，Ctrl+J 回到输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。"
+   "descEn": "Keyboard navigation for the DSH web UI: Ctrl+Up/Down cycles the sidebar plugin area, Alt+Up/Down steps through the current workspace's sessions, Alt+Home/End jumps to the first or last session of that list, Ctrl+J returns to the message input, Up/Down in an empty composer recalls sent-message text, and Ctrl+M opens the official model selector. On Windows the Host half also registers a system-wide Ctrl+Alt+D that shows or hides the DSH window; the hotkey is configurable and the helper process exits with the Host.",
+   "descZh": "DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 在当前工作区的会话间切换，Alt+Home/End 跳到该列表的第一个/最后一个会话，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。"
   },
   {
    "file": "lijianbin2__dsh-next-auto-update.yml",
@@ -81849,8 +81859,8 @@
    "category": "session",
    "downloads": null,
    "stars": null,
-   "descEn": "Conversation management for DSH: bulk-archive idle conversations (archiving only marks them; by default it also sends their snapshot ledgers to the Windows Recycle Bin, with auto-ticking of timed-out archived rows), permanently delete conversations after confirmation, star the ones worth keeping with batch-unfavourite and size-tier filtering, undo the last reply with a per-turn snapshot, clean up snapshots with a three-tier result and archived files from one panel, and continue a long conversation in a new window via a compact five-section handover brief (current goal + full todo + latest artefact progress + artefact/log paths + next steps) that inherits the original preset by default or lets you pick any preset from a dropdown. Adapts DSH kernel 0.2.2-rc.1. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "DSH 对话管理工具箱：按闲置批量归档（归档只做标记，默认顺带把快照账本送进 Windows 回收站，并自动勾选超时的已归档行），确认后可永久删除对话；收藏常看会话并支持多选一键取消收藏、按大小分档筛选；按轮次撤销回复并保留轮次快照；一键清理快照（三档结果：已清/无快照可清/失败）与归档档案；一键新窗口继续对话，把长对话蒸馏成五段精简交接书（当前目的 + 完整 todo + 最新产物进度 + 产物/日志路径 + 你现在要做的），默认继承原对话预设，取消勾选可从全部预设下拉挑选。适配 DSH 内核 0.2.2-rc.1。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+   "descEn": "Conversation management for DSH: bulk-archive idle conversations (archiving only marks them; by default it also sends their snapshot ledgers to the Windows Recycle Bin, with auto-ticking of timed-out archived rows), permanently delete conversations after confirmation — deleting a conversation also removes every conversation derived from it (sub-agent sessions) at any depth, star the ones worth keeping with batch-unfavourite and size-tier filtering, undo the last reply with a per-turn snapshot where the undo survives a reload and a second click on an already-undone turn is a no-op, clean up snapshots with a three-tier result and archived files from one panel, and continue a long conversation in a new window via a compact five-section handover brief (current goal + full todo + latest artefact progress + artefact/log paths + next steps) that inherits the original preset by default or lets you pick any preset from a dropdown. Adapts DSH kernel 0.2.3-alpha.2. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "DSH 对话管理工具箱：按闲置批量归档（归档只做标记，默认顺带把快照账本送进 Windows 回收站，并自动勾选超时的已归档行），确认后可永久删除对话——删除一条会连带清掉它的全部派生会话（子代理会话），任意层深；收藏常看会话并支持多选一键取消收藏、按大小分档筛选；按轮次撤销回复并保留轮次快照，撤回结果重载或重启后依然生效，对已撤回的轮次再点一次也不会报错；一键清理快照（三档结果：已清/无快照可清/失败）与归档档案；一键新窗口继续对话，把长对话蒸馏成五段精简交接书（当前目的 + 完整 todo + 最新产物进度 + 产物/日志路径 + 你现在要做的），默认继承原对话预设，取消勾选可从全部预设下拉挑选。适配 DSH 内核 0.2.3-alpha.2。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
   },
   {
    "file": "loyalchiiina__dsh-artifact-linker.yml",
@@ -87653,6 +87663,16 @@
    "descZh": "禾杨视频工坊（禾杨智绘出品）· 全智能体通用双引擎 AI 视频工作台（v0.9.0 — DSH / DSH NEXT / Claude Code / Codex / WorkBuddy / Cursor / 无黑窗后台静默守护）：洁净室 V1.0.0 工业级八步制片导演舱（五道立项锁、婚礼三世/小说与推文漫剧3档/音乐MV模块化指令库、逐步骤输出合同校验与自动返修闭环、全8步默认接真大模型、三类资产三世变体、6 项本地机检、ADU-P1-03 时间线预检与客户锁图拼图）、三套作战大屏皮肤原生全适配（nova-deck / ink-loom / prism-lab）、安全预览沙箱（v2 指纹回执 + 短期 previewTicket 最小权限隔离）、:4399 /api/opc/* 本机直通接口与双键防烧钱硬熔断（allow_paid_fallback / allowPaidFallback 默认关闭）及禾杨算力 + 本机 Magpie + 第三方 API 双轨入口；长视频拆条、配乐从精彩处开始、配音回听校验、「我的动漫形象」、AI 剪辑你自己的素材、模板填空、由当前智能体代写、51 个 MCP 工具（DSH 内 49 个，含 story_director_pipeline 与 story_prompt_templates）、影核广场模板广场、全品类节拍卡点与响度母带，可选 BYOK 云端生图 / 生视频 / 音乐与本地配音（Copyright (c) 2026 绍兴市柯桥区禾杨智绘软件开发工作室 & Merziller (子墨)｜QQ：1411574209｜微信：Merziller｜Email：k26789228@gmail.com）。"
   },
   {
+   "file": "Merziller__heyang-pan-workbench.yml",
+   "name": "Merziller/heyang-pan-workbench",
+   "url": "https://github.com/Merziller/heyang-pan-workbench",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Heyang CloudDrive Studio (禾杨云盘工坊 · by Heyang Zhihui) — Zero-dependency pure Node.js ESM multi-cloud resource workbench & AI Agent cockpit (v1.0.0 — DSH Cordis Sidebar Plugin with 14 chat tools / Antigravity SEP-1865 MCP Apps / Stdio & Streamable HTTP MCP with 16 tools / Claude Code / Codex / Cursor / WorkBuddy / OpenClaw / Windows Windowless Daemon / Docker Server & NAS): dual-channel architecture separating zero-local-disk cloud relay (user-configured Pan-Relay SSE /api/search_stream, PanSou & custom JSON aggregation with commercial compliance filter and login-free health checks across 12+ drives) from local wash-and-upload pipelines (ad-file cleanup, ZIP archiving, FFmpeg multi-part video merging, hot-folder watcher, and opt-in four-guard post-upload verified local-source deletion to reclaim disk space); 6 domestic pure-HTTP drivers (Quark / Baidu / UC / Xunlei / Aliyun / China Mobile) with loopback-only one-click QR browser login & 7-drive credential guides plus Google Drive rclone cold backup; SWRR multi-account pool with quota circuit-breaker, temp-space auto-cleanup & AES-256-GCM vault; SyncPan-style multi-cloud library with dead-link healing & promo copy export; loopback-only 4-layer Personal Isolation Vault; built-in 15-tool AI Agent cockpit (local Magpie / Heyang Gateway / BYOK) & 6-step beginner guide; 3 animated UI skins (Orbital Cloudport / Kinetic Depot / Prism Atlas) across dark and light modes (Copyright (c) 2026 绍兴市柯桥区禾杨智绘软件开发工作室（禾杨智绘） & Merziller（子墨） · WeChat: Merziller | QQ: 1411574209 | Email: k26789228@gmail.com).",
+   "descZh": "禾杨云盘工坊（禾杨智绘出品）· 零第三方依赖纯原生 Node.js ESM 多网盘资源聚合、洗白加工与真 AI Agent 领航工作台（v1.0.0 — DSH 左侧栏原生插件含 14 个对话流工具 / Antigravity SEP-1865 MCP Apps / Stdio 与 Streamable HTTP MCP 含 16 个工具 / Claude Code / Codex / Cursor / WorkBuddy / OpenClaw / Windows 零黑窗应用 / 服务器与 NAS Docker）：严格分离双通道——通道 1 零占盘云端直转存（支持用户自配 Pan-Relay 原生 SSE /api/search_stream、PanSou 与自定义 JSON 多源并发搜盘、商用合规守门员与 12+ 网盘免登录测活），通道 2 本地全品类洗白上传与循环腾空间（广告文件清理、ZIP 归档、FFmpeg 多集无损合并、热文件夹接管及默认关闭的四道防误删上传校验删源流水线）；内置夸克/百度/UC/迅雷/阿里/移动 6 大国内网盘纯 HTTP 驱动、本机环回扫码一键登录与 7 大网盘指引、Google Drive rclone 大空间冷备、AES-256-GCM 加密保险箱与 SWRR 多账号容量熔断号池；SyncPan 风格多盘资料库、死链一键补链与多盘推广文案导出；仅本机可用的物理四重私密隔离舱；内置 15 工具真 AI Agent 领航驾驶舱（支持本机 Magpie / 禾杨网关 / BYOK）与 6 步新手指南；3 套动态画布世界观皮肤（轨道云港 / 天工物流枢 / 琉璃星图）× 明暗双境热切换（Copyright (c) 2026 绍兴市柯桥区禾杨智绘软件开发工作室（禾杨智绘） & Merziller（子墨） · 微信：Merziller | QQ：1411574209 | 邮箱：k26789228@gmail.com）。"
+  },
+  {
    "file": "Merziller__prompt-fusion.yml",
    "name": "Merziller/prompt-fusion",
    "url": "https://github.com/Merziller/prompt-fusion",
@@ -88451,6 +88471,16 @@
    "stars": null,
    "descEn": "Claude desktop startup animation \"Moonlit Swordswoman\" for DSH Web GUI. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
    "descZh": "为 DSH Web GUI 添加的 Claude 桌面端同人启动动画「月下持剑少女」。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
+   "file": "miluli-web__dsh-openkodo.yml",
+   "name": "miluli-web/dsh-openkodo",
+   "url": "https://github.com/miluli-web/dsh-openkodo",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Connects OpenKodo as a model provider route and shows each account's 5-hour, weekly and monthly quota in the composer pill, a sidebar card and a six-page console, with up to 20 accounts that fail over before a request is sent.",
+   "descZh": "接入 OpenKodo 模型提供方路由，并在输入栏胶囊、侧边栏额度卡与六页控制台中显示各账号的 5 小时、每周与月度额度；最多 20 个账号，可在请求发出前故障切换。"
   },
   {
    "file": "mimateinn__dsh-i18n.yml",
