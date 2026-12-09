@@ -2,14 +2,14 @@
 
 | 来源 | 通道 | 状态 | 插件条目 | 内容快照时间 |
 |---|---|---|---:|---|
-| [Awesome DSH Plugin](https://awesome-dsh-plugin.com/index.json) | stable | fresh | 7918 | 2026-12-08T18:52:26.640Z |
-| [Open Plugin Market](https://dshopen.org/index.json) | stable | fresh | 1631 | 2026-12-08T18:52:28.564Z |
-| [DSH Marketplace](https://dshmarketplace.dev/market/index.json) | stable | fresh | 2509 | 2026-12-08T18:52:29.740Z |
-| [DSH Plugin Hub](https://dpharness.com/market/index.json) | stable | fresh | 9246 | 2026-12-08T18:52:34.371Z |
-| [Tangyixiao DSH Market](https://tangyixiao.github.io/dsh-plugin-market/index.json) | stable | fresh | 12953 | 2026-12-08T18:52:35.922Z |
-| [Tangyixiao DSH Market Preview](https://tangyixiao.github.io/dsh-plugin-market/preview/index.json) | preview | fresh | 12953 | 2026-12-08T18:52:37.385Z |
+| [Awesome DSH Plugin](https://awesome-dsh-plugin.com/index.json) | stable | fresh | 7987 | 2026-12-09T10:29:55.217Z |
+| [Open Plugin Market](https://dshopen.org/index.json) | stable | fresh | 1630 | 2026-12-09T10:29:56.642Z |
+| [DSH Marketplace](https://dshmarketplace.dev/market/index.json) | stable | fresh | 2662 | 2026-12-09T10:29:57.502Z |
+| [DSH Plugin Hub](https://dpharness.com/market/index.json) | stable | fresh | 9260 | 2026-12-09T10:30:14.878Z |
+| [Tangyixiao DSH Market](https://tangyixiao.github.io/dsh-plugin-market/index.json) | stable | fresh | 13161 | 2026-12-09T10:30:16.207Z |
+| [Tangyixiao DSH Market Preview](https://tangyixiao.github.io/dsh-plugin-market/preview/index.json) | preview | fresh | 13161 | 2026-12-09T10:30:17.493Z |
 
-合计：13103 个包名，47210 条来源记录，49598 条版本记录，2924 个版本来源或兼容声明冲突。
+合计：13161 个包名，47861 条来源记录，50447 条版本记录，2912 个版本来源或兼容声明冲突。
 
 快照时间仅在内容变化时更新；每次在线检查见 GitHub Actions 日志。cached 表示本轮失败后保留了上次成功数据。
 稳定版与预览版分别保留。同名版本冲突不自动选胜者，完整声明在各来源快照中，聚合文件保留可追溯的记录位置。

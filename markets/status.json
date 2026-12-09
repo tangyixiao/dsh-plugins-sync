@@ -3,51 +3,51 @@
     {
       "id": "awesome",
       "status": "fresh",
-      "plugins": 7918,
-      "sha256": "1b7fe81a9299c1de893eb352788ae6e5d48aab8cb4d49c52f7b09b6a679c245e",
-      "snapshotAt": "2026-12-08T18:52:26.640Z"
+      "plugins": 7987,
+      "sha256": "ef553e2656b9b6758392be7fc6b2dcc2feeb1c59f8de2e147a9120024f39a77b",
+      "snapshotAt": "2026-12-09T10:29:55.217Z"
     },
     {
       "id": "open",
       "status": "fresh",
-      "plugins": 1631,
-      "sha256": "e106d6ecae3d400a6339ed3e169d2789e8ded8f5f92de2572b6214d17f724760",
-      "snapshotAt": "2026-12-08T18:52:28.564Z"
+      "plugins": 1630,
+      "sha256": "7abcd1bbd53e51b747c3fd0bb246988ebc55092d29e3e8ce261a17b462475bb4",
+      "snapshotAt": "2026-12-09T10:29:56.642Z"
     },
     {
       "id": "marketplace",
       "status": "fresh",
-      "plugins": 2509,
-      "sha256": "bd836c7bb75769564ed677d0c5af9b3573d6829f7ad05f4ef9e6638e597fd824",
-      "snapshotAt": "2026-12-08T18:52:29.740Z"
+      "plugins": 2662,
+      "sha256": "3c2374dcc3e74154d23cbb8c3aa5b7d61912b4e50ce5bc18fcd6abb7c72e3de1",
+      "snapshotAt": "2026-12-09T10:29:57.502Z"
     },
     {
       "id": "hub",
       "status": "fresh",
-      "plugins": 9246,
-      "sha256": "57bf3a237680f10730ebc9ebcef71ee7a0aa7eec3b1eee8d4609accb7148d7da",
-      "snapshotAt": "2026-12-08T18:52:34.371Z"
+      "plugins": 9260,
+      "sha256": "ef146fb03500966cb5fd74a27b51cc51916c88b1c1e52bac90d791221047d903",
+      "snapshotAt": "2026-12-09T10:30:14.878Z"
     },
     {
       "id": "tangyixiao",
       "status": "fresh",
-      "plugins": 12953,
-      "sha256": "4e0cb4cd40780dc989be4fc2cd735a5c637cd8edba3148103056410c8622f1dd",
-      "snapshotAt": "2026-12-08T18:52:35.922Z"
+      "plugins": 13161,
+      "sha256": "4faa70494d9f2439b18dc4462d864b17ec2443b68e651c48acdf23a9fb45ac6b",
+      "snapshotAt": "2026-12-09T10:30:16.207Z"
     },
     {
       "id": "tangyixiao-preview",
       "status": "fresh",
-      "plugins": 12953,
-      "sha256": "99432908a162a639e30986e169153b2e23780cecd8e7f08f19d1cbcb8b0d2e0f",
-      "snapshotAt": "2026-12-08T18:52:37.385Z"
+      "plugins": 13161,
+      "sha256": "72e48bf2ed9b2e10e69cf01ec2e7353641b25588204aed34309658499ea4602a",
+      "snapshotAt": "2026-12-09T10:30:17.493Z"
     }
   ],
   "summary": {
     "sources": 6,
-    "plugins": 13103,
-    "listings": 47210,
-    "versionRecords": 49598,
-    "conflicts": 2924
+    "plugins": 13161,
+    "listings": 47861,
+    "versionRecords": 50447,
+    "conflicts": 2912
   }
 }
