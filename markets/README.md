@@ -5,11 +5,11 @@
 | [Awesome DSH Plugin](https://awesome-dsh-plugin.com/index.json) | stable | fresh | 7987 | 2026-12-09T10:29:55.217Z |
 | [Open Plugin Market](https://dshopen.org/index.json) | stable | fresh | 1628 | 2026-12-09T10:57:04.313Z |
 | [DSH Marketplace](https://dshmarketplace.dev/market/index.json) | stable | fresh | 2662 | 2026-12-09T10:29:57.502Z |
-| [DSH Plugin Hub](https://dpharness.com/market/index.json) | stable | fresh | 9258 | 2026-12-09T11:15:39.819Z |
-| [Tangyixiao DSH Market](https://tangyixiao.github.io/dsh-plugin-market/index.json) | stable | fresh | 13161 | 2026-12-09T11:15:41.205Z |
-| [Tangyixiao DSH Market Preview](https://tangyixiao.github.io/dsh-plugin-market/preview/index.json) | preview | fresh | 13161 | 2026-12-09T11:15:42.656Z |
+| [DSH Plugin Hub](https://dpharness.com/market/index.json) | stable | fresh | 9260 | 2026-12-09T11:45:55.740Z |
+| [Tangyixiao DSH Market](https://tangyixiao.github.io/dsh-plugin-market/index.json) | stable | fresh | 13161 | 2026-12-09T11:45:57.666Z |
+| [Tangyixiao DSH Market Preview](https://tangyixiao.github.io/dsh-plugin-market/preview/index.json) | preview | fresh | 13161 | 2026-12-09T11:45:59.045Z |
 
-合计：13161 个包名，47857 条来源记录，50501 条版本记录，2890 个版本来源或兼容声明冲突。
+合计：13161 个包名，47859 条来源记录，50506 条版本记录，2889 个版本来源或兼容声明冲突。
 
 快照时间仅在内容变化时更新；每次在线检查见 GitHub Actions 日志。cached 表示本轮失败后保留了上次成功数据。
 稳定版与预览版分别保留。同名版本冲突不自动选胜者，完整声明在各来源快照中，聚合文件保留可追溯的记录位置。
