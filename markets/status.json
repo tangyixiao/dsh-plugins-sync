@@ -24,30 +24,30 @@
     {
       "id": "hub",
       "status": "fresh",
-      "plugins": 9260,
-      "sha256": "284a6c50e15a22096480a0b730ca9b15ef736e9bb1c9a49a6e895925d1e58c19",
-      "snapshotAt": "2026-12-09T10:57:10.451Z"
+      "plugins": 9258,
+      "sha256": "33beaeb30fe79a976da682599f24287c25c25e5fd62bd47f008dbcdee0ff9dcf",
+      "snapshotAt": "2026-12-09T11:15:39.819Z"
     },
     {
       "id": "tangyixiao",
       "status": "fresh",
       "plugins": 13161,
-      "sha256": "4faa70494d9f2439b18dc4462d864b17ec2443b68e651c48acdf23a9fb45ac6b",
-      "snapshotAt": "2026-12-09T10:30:16.207Z"
+      "sha256": "c003f3bfd85bf94f6f93534dd4373f57a9aef40888269667ea95733dfb9bb6e4",
+      "snapshotAt": "2026-12-09T11:15:41.205Z"
     },
     {
       "id": "tangyixiao-preview",
       "status": "fresh",
       "plugins": 13161,
-      "sha256": "72e48bf2ed9b2e10e69cf01ec2e7353641b25588204aed34309658499ea4602a",
-      "snapshotAt": "2026-12-09T10:30:17.493Z"
+      "sha256": "8f626bd67655130bc8c1948b0eeebf9194c8061a4bd3b13af4cf5fcd9b1b7efd",
+      "snapshotAt": "2026-12-09T11:15:42.656Z"
     }
   ],
   "summary": {
     "sources": 6,
     "plugins": 13161,
-    "listings": 47859,
-    "versionRecords": 50445,
-    "conflicts": 2892
+    "listings": 47857,
+    "versionRecords": 50501,
+    "conflicts": 2890
   }
 }
