@@ -10,9 +10,9 @@
     {
       "id": "open",
       "status": "fresh",
-      "plugins": 1630,
-      "sha256": "7abcd1bbd53e51b747c3fd0bb246988ebc55092d29e3e8ce261a17b462475bb4",
-      "snapshotAt": "2026-12-09T10:29:56.642Z"
+      "plugins": 1628,
+      "sha256": "fda9d75d4d665b27a42eef8f60f0a032bd2bc309cb731a9e3ca57f7a182a00bb",
+      "snapshotAt": "2026-12-09T10:57:04.313Z"
     },
     {
       "id": "marketplace",
@@ -25,8 +25,8 @@
       "id": "hub",
       "status": "fresh",
       "plugins": 9260,
-      "sha256": "ef146fb03500966cb5fd74a27b51cc51916c88b1c1e52bac90d791221047d903",
-      "snapshotAt": "2026-12-09T10:30:14.878Z"
+      "sha256": "284a6c50e15a22096480a0b730ca9b15ef736e9bb1c9a49a6e895925d1e58c19",
+      "snapshotAt": "2026-12-09T10:57:10.451Z"
     },
     {
       "id": "tangyixiao",
@@ -46,8 +46,8 @@
   "summary": {
     "sources": 6,
     "plugins": 13161,
-    "listings": 47861,
-    "versionRecords": 50447,
-    "conflicts": 2912
+    "listings": 47859,
+    "versionRecords": 50445,
+    "conflicts": 2892
   }
 }
