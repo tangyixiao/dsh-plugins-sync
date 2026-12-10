@@ -1,5 +1,5 @@
-url: https://github.com/Manbaout-08/dsh-purge
-name: Manbaout-08/dsh-purge
+url: https://github.com/Jackson-118/dsh-purge
+name: Jackson-118/dsh-purge
 category: session
 description:
   en: 'Adds permanent delete to the session menu: removes the session log files from disk, or deletes a whole workspace together with all of its sessions through the host registry. Also ships a /purge command. Unrelated to the prompt-patching dsh-purge plugins also listed here, but it uses the same dsh-purge row id and /purge command, so do not install both.'
