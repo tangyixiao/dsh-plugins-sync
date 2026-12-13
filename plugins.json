@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T09:49:04.753Z",
- "count": 15449,
+ "generatedAt": "2026-12-13T04:45:06.964Z",
+ "count": 15523,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -17283,6 +17283,16 @@
    "descZh": "输入框工具栏按钮：通过 Harness 的 LLM 路由把草稿提示词改写为更清晰、更完整的版本，并提供撤回控件恢复改写前的原文；设置页可填写风格关键词，并可单独指定优化所用的模型。"
   },
   {
+   "file": "2768651338__dsh-api-limit.yml",
+   "name": "2768651338/dsh-api-limit",
+   "url": "https://github.com/2768651338/dsh-api-limit",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Per-provider API balance and token-plan quota in a one-line composer dock, with built-in presets and sandboxed custom scripts.",
+   "descZh": "按模型服务商查询 API 余额与 Token Plan 额度，在输入框下方以一行显示，内置预设并支持沙箱自定义脚本。"
+  },
+  {
    "file": "27painter__dsh-moli.yml",
    "name": "27painter/dsh-moli",
    "url": "https://github.com/27painter/dsh-moli",
@@ -17671,16 +17681,6 @@
    "stars": null,
    "descEn": "Export current or historical DSH conversations, including selected turns, to TXT, Markdown and searchable PDF through a Windows native save dialog.",
    "descZh": "通过 Windows 原生保存窗口，将当前或历史 DSH 会话及选定轮次导出为 TXT、Markdown 和可搜索 PDF。"
-  },
-  {
-   "file": "379385796-sys__dsh-chat-comfort.yml",
-   "name": "379385796-sys/dsh-chat-comfort",
-   "url": "https://github.com/379385796-sys/dsh-chat-comfort",
-   "category": "ui",
-   "downloads": null,
-   "stars": null,
-   "descEn": "Adjust chat bubbles and message spacing with comfortable or compact density on verified Windows Desktop RC2/RC3/RC5/0.2.2-rc.1/0.2.2-rc.3/0.2.2-rc.5 layouts, retaining native styles for unknown host fingerprints.",
-   "descZh": "在已核验的 Windows Desktop RC2/RC3/RC5/0.2.2-rc.1/0.2.2-rc.3/0.2.2-rc.5 布局中调整聊天气泡和消息间距，支持舒适或紧凑密度，未知宿主指纹保留原生样式。"
   },
   {
    "file": "379385796-sys__dsh-environment-packer.yml",
@@ -20949,8 +20949,8 @@
    "category": "workflow",
    "downloads": null,
    "stars": null,
-   "descEn": "Splits tasks for department AIs with strict checks, OpenRouter :free & weak-model boost, 3-tier planning, Causal/MACoT, 90%+ cache savings, and mobile/Mac UI.",
-   "descZh": "一句话拆解任务、派各部门AI执行并硬核验收；完美适配OpenRouter全量免费模型与弱模型测试时增智；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT、直执瘦身与90%+缓存极省Token；防跑偏与成果打捞，面板适配手机与Mac。"
+   "descEn": "Auto-splits tasks, saves time and tokens; warm, cute UI, easy for anyone.",
+   "descZh": "自动把复杂任务拆成小步骤，按难易分配算力，省时省钱；暖色可爱界面，小白一看就会用。"
   },
   {
    "file": "abbccdd__dsh-localtts.yml",
@@ -21583,6 +21583,16 @@
    "descZh": "给 DSH 的本地代码索引：把仓库整理成逐文件的卡片，让 agent 用六个 dk_* 工具直接找到该读的文件，不必全文搜索。"
   },
   {
+   "file": "ADkun__dsh-adg-compact--package.yml",
+   "name": "ADkun/dsh-adg-compact#package",
+   "url": "https://github.com/ADkun/dsh-adg-compact/tree/main/package",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A context manager for DSH: the model decides when to fold and what to keep, the originals go to a local archive and stay retrievable, oversized tool results are trimmed to a budget, and the byte work runs in a local Rust binary.",
+   "descZh": "任务友好、缓存友好的上下文管理插件，将何时折、折什么的决定权部分放权给模型，原文进本地归档，可检索取回；工具输出根据预算减重。字节处理由本地 Rust 二进制完成。"
+  },
+  {
    "file": "Admilkk__dsh-sidechat.yml",
    "name": "Admilkk/dsh-sidechat",
    "url": "https://github.com/Admilkk/dsh-sidechat",
@@ -21831,6 +21841,16 @@
    "stars": null,
    "descEn": "Routes DeepSeek Harness network traffic through your VPN's local HTTP proxy when it is running and falls back to a direct connection otherwise, with automatic detection and periodic re-checking on Windows and macOS.",
    "descZh": "检测到 VPN 的本地 HTTP 代理时，自动让 DeepSeek Harness 的全部网络请求走代理，未检测到时回退直连，并在 Windows 与 macOS 上定时重检。"
+  },
+  {
+   "file": "Aeroflot2021__dsh-market-ru.yml",
+   "name": "Aeroflot2021/dsh-market-ru",
+   "url": "https://github.com/Aeroflot2021/dsh-market-ru",
+   "category": "market",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Russian localization for the DSH Plugin Market - translates plugin descriptions and categories into Russian from a 15,400-entry offline dictionary, with an online fallback for cards missing from it. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "DSH 插件市场的俄语本地化 - 把插件描述与分类翻译成俄语，内置 15400 条离线词典，词典中缺失的卡片可在线补译。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "Aeroscis__dsh-run-deck.yml",
@@ -24883,6 +24903,16 @@
    "descZh": "恢复 DeepSeek Harness 桌面版（macOS）标题栏的窗口拖动与双击缩放。"
   },
   {
+   "file": "Angry3D__dsh-plugins--request-meter.yml",
+   "name": "Angry3D/dsh-plugins#request-meter",
+   "url": "https://github.com/Angry3D/dsh-plugins/tree/main/request-meter",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Shows each model request's first-chunk latency and total time in a pill under the composer, and lists the last ten requests with their output speed when the pill is opened.",
+   "descZh": "在输入框下方用一枚胶囊显示每次模型请求的首字耗时与总用时，点开可看最近十次请求及其输出速度。"
+  },
+  {
    "file": "Anguis-L__dsh-plugin-adoption.yml",
    "name": "Anguis-L/dsh-plugin-adoption",
    "url": "https://github.com/Anguis-L/dsh-plugin-adoption",
@@ -26393,6 +26423,16 @@
    "descZh": "DeepSeek Harness 的 GitHub 控制台：注册自己的 App 或用设备码登录，浏览仓库与文件、逐行评审 PR、管理 Issue 与 CI 日志，并把插件发布到 GitHub、npm 与市场索引。"
   },
   {
+   "file": "Artchen520__dsh-owned-skills.yml",
+   "name": "Artchen520/dsh-owned-skills",
+   "url": "https://github.com/Artchen520/dsh-owned-skills",
+   "category": "skill",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Settings-page manager limited to the two skill roots DeepSeek Harness itself discovers: the user-level $DSH_HOME/skills directory, and the .dsh/skills directory inside each registered workspace. It lists each skill with its level, path, size and whether the model may call it, disables one in place by renaming SKILL.md to SKILL.md.disabled, and moves deletions into a trash directory that stays restorable until the host restarts. Junction and symlink skills are refused for both operations. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "只管 DeepSeek Harness 自己发现的那两类技能根目录：用户级 $DSH_HOME/skills，以及每个已登记工作区里的 .dsh/skills。逐条列出技能的级别、路径、大小与模型可调用性；禁用是把该技能目录里的 SKILL.md 原地改名为 SKILL.md.disabled，删除是移入回收目录、宿主重启前均可恢复。junction 与符号链接型技能的两项操作一律拒绝。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "Artenx__dsh-honeybee--packages-dshb.yml",
    "name": "Artenx/dsh-honeybee#dshb",
    "url": "https://github.com/Artenx/dsh-honeybee/tree/main/packages/dshb",
@@ -26481,6 +26521,16 @@
    "stars": null,
    "descEn": "Account balance and cost statistics pill for DeepSeek Harness. It adds a pill at the right-hand end of the official stats row below the session composer, combining the billing period (peak/off-peak, colour-coded), the account balance and the current session cost; clicking it expands a per-session breakdown with cache-hit input, cache-miss input and output amounts, plus cost per model. The rate table is refreshed with plugin releases to follow official pricing.",
    "descZh": "DeepSeek Harness 的账户余额及费用统计胶囊。它在会话输入框下方的官方统计行右侧新增一枚胶囊，集成计费时段（高峰/低谷，用颜色区分）、账户余额与会话费用；点击展开可查看本次会话的详细费用统计，包括缓存命中输入、缓存未命中输入、输出三项金额，以及按模型拆分的花费。费率表随插件版本更新，以跟随官方调价。"
+  },
+  {
+   "file": "ARustamA__dsh-basalt-media.yml",
+   "name": "ARustamA/dsh-basalt-media",
+   "url": "https://github.com/ARustamA/dsh-basalt-media",
+   "category": "vision",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a basalt_media_ask tool that sends a video or image file to a local OpenAI-compatible vision server and returns the answer as text.",
+   "descZh": "新增 basalt_media_ask 工具，把视频或图片文件发给本地 OpenAI 兼容的视觉服务器并返回文本回答。"
   },
   {
    "file": "ARustamA__dsh-strata-monitor.yml",
@@ -26681,6 +26731,16 @@
    "stars": null,
    "descEn": "Review code with Open Code Review: deterministic scope and rule resolution, judged by your own DSH model, no API key.",
    "descZh": "用 Open Code Review 评审代码：确定性的范围与规则解析，由你自己的 DSH 模型判断，无需 API Key。"
+  },
+  {
+   "file": "ashuai365__dsh-plugin-antou.yml",
+   "name": "ashuai365/dsh-plugin-antou",
+   "url": "https://github.com/ashuai365/dsh-plugin-antou",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Personal workbench for tasks, notes and long-term tracking, with search, JSON backup, editable profile, project management (rename/recolor/reorder), subtask deadlines, custom tags, local attachments, reminders and repeats, first-run onboarding (demo or blank), task editing (title/project/priority/estimate/due), unified counts across screens, cascade delete with undo, five switchable skins and local-only data.",
+   "descZh": "个人工作任务工作台：待办、备忘、长期追踪，带搜索、JSON 备份、资料编辑、项目管理（改名/换色/排序）、子任务截止、自定义标签、本机附件、提醒与重复、首次引导（示例或空白）、任务完整编辑（标题/项目/优先级/预计/截止）、四个页面统一计数、可撤销的级联删除、五套皮肤，数据只存本机。"
   },
   {
    "file": "ashuai365__dsh-plugin-boss-radar.yml",
@@ -28119,8 +28179,8 @@
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "Aggregates multiple LLM providers into one DSH model list, with failover between upstreams. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "把多个 LLM 供应商聚合成一份 DSH 模型列表，并在上游之间自动故障转移。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Aggregates multiple LLM providers into one DSH model list, with failover between upstreams.",
+   "descZh": "把多个 LLM 供应商聚合成一份 DSH 模型列表，并在上游之间自动故障转移。"
   },
   {
    "file": "Azonda__dsh-whale-writing.yml",
@@ -28621,6 +28681,16 @@
    "stars": null,
    "descEn": "Workspace-scoped Semgrep SAST tool for DeepSeek Harness with a managed Windows x64 runtime, structured bounded findings, cancellation and timeout controls, and user-approved sandbox escalation. Installs from npm as @aaub-software/dsh-semgrep-sast.",
    "descZh": "面向 DeepSeek Harness 的工作区内 Semgrep SAST 工具，提供托管 Windows x64 运行时、结构化有界结果、取消与超时控制，以及经用户批准的沙箱权限升级。npm 包名为 @aaub-software/dsh-semgrep-sast。"
+  },
+  {
+   "file": "baijinjinjin__dsh-gemini-image.yml",
+   "name": "baijinjinjin/dsh-gemini-image",
+   "url": "https://github.com/baijinjinjin/dsh-gemini-image",
+   "category": "vision",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Saves inline images from Gemini and Vertex AI responses as workspace files and appends them to the reply so they display in chat.",
+   "descZh": "把 Gemini、Vertex AI 响应里的 inline 图片落成工作区文件，并追加到回复里，让它们在聊天中直接显示。"
   },
   {
    "file": "bailinghub__bailinghub-dsh-plugin.yml",
@@ -31229,8 +31299,8 @@
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "Four-pointed star (FPS) adds long-task status, tool summaries, session outputs, sidebar audio and video playback, Markdown review comments, persistent attachment drafts, native voice integration, provider usage, compatibility checks, and optional image generation to DSH.",
-   "descZh": "Four-pointed star（FPS）为 DSH 增加长任务状态、工具摘要、会话产物、侧栏音视频播放、Markdown 文档批注、附件持久化、原生语音接入、服务商用量、兼容性自检和可选生图。"
+   "descEn": "Four-pointed star (FPS) lets you annotate Markdown in DSH and send your comments with the next message. Play audio and video in the sidebar, review changed files, track long tasks, and recover unsent attachments.",
+   "descZh": "用 Four-pointed star（FPS）在 DSH 侧栏给 Markdown 原文加批注，随下一条消息发给当前任务。还可以试听配音、预览视频、核对改过的文件，查看长任务进度或找回未发送的附件。"
   },
   {
    "file": "Blank-not-black__dsh-threadlight.yml",
@@ -31363,6 +31433,16 @@
    "descZh": "会话与工作区的智能命名：点一下让模型基于条目自身内容给出短名候选，选中即改名。"
   },
   {
+   "file": "blueziii__dsh-job-progress.yml",
+   "name": "blueziii/dsh-job-progress",
+   "url": "https://github.com/blueziii/dsh-job-progress",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a progress bar with the percentage and estimated time left to the session header for running background tasks, and a matching bar to each running row of the shipped task panel; a task whose own output carries no marker can be reported by the agent through the plugin's job_progress tool.",
+   "descZh": "在会话页头为运行中的后台任务加一条进度条，显示百分比与预计剩余时间，并在系统任务面板的每个运行中行内加上同样的进度条；任务自身的输出没有进度标记时，agent 可通过插件的 job_progress 工具上报。"
+  },
+  {
    "file": "blueziii__dsh-peakvalley.yml",
    "name": "blueziii/dsh-peakvalley",
    "url": "https://github.com/blueziii/dsh-peakvalley",
@@ -31493,14 +31573,44 @@
    "descZh": "让 AI 助手看见并操作真实安卓手机：phone_look（视觉+UI 树融合判读）、点击/滑动/输入、截图——经 adb，适用于任何 MCP 客户端。"
   },
   {
+   "file": "boldandigital__dsh-free-subagents.yml",
+   "name": "boldandigital/dsh-free-subagents",
+   "url": "https://github.com/boldandigital/dsh-free-subagents",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Routes delegated subagents and Agent Teams over a pool of free-tier models you approve, failing over to the next route on quota or rate-limit errors and keeping cooldowns and quota state in a local ledger.",
+   "descZh": "将委派的子智能体和 Agent Teams 路由到你确认的免费额度模型池，在配额或限流错误时切换到下一个路由，并在本地账本中保存冷却与配额状态。"
+  },
+  {
    "file": "boldandigital__dsh-google-drive.yml",
    "name": "boldandigital/dsh-google-drive",
    "url": "https://github.com/boldandigital/dsh-google-drive",
    "category": "remote",
    "downloads": null,
    "stars": null,
-   "descEn": "Connect Google Drive accounts in the Settings, browse their files in a Drive tab of the right sidebar, and drag a file straight into the conversation. You create your own Google OAuth client (or service-account key) in Google Cloud Console; the plugin can read and write the Drive of the accounts you connect, and downloads a file only when you ask.",
-   "descZh": "在设置中连接 Google Drive 账号，在右侧边栏的 Drive 选项卡中浏览文件，并可将文件直接拖入对话。需要自己在 Google Cloud Console 创建 OAuth 客户端（或服务账号密钥）；插件对已连接账号的云端硬盘有读写权限，只在你要求时才下载文件。"
+   "descEn": "Connect Google Drive accounts in the Settings, browse their files in a Drive tab of the right sidebar, and drag a file straight into the conversation; you create your own Google OAuth client (or service-account key) in Google Cloud Console, the plugin can read and write the Drive of the accounts you connect, and it downloads a file only when you ask.",
+   "descZh": "在设置中连接 Google Drive 账号，在右侧边栏的 Drive 选项卡中浏览文件，并可将文件直接拖入对话；需要自己在 Google Cloud Console 创建 OAuth 客户端（或服务账号密钥），插件对已连接账号的云端硬盘有读写权限，只在你要求时才下载文件。"
+  },
+  {
+   "file": "boldandigital__dsh-mailgun.yml",
+   "name": "boldandigital/dsh-mailgun",
+   "url": "https://github.com/boldandigital/dsh-mailgun",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Send email through the Mailgun HTTP API with per-message open and click tracking, then read the delivery and engagement events, list the sending domains and query the domain counters.",
+   "descZh": "通过 Mailgun HTTP API 发送带单封邮件打开与点击追踪的邮件，支持读取投递与互动事件、列出发信域名及查询域名统计计数。"
+  },
+  {
+   "file": "boldandigital__dsh-plan-quota-chip.yml",
+   "name": "boldandigital/dsh-plan-quota-chip",
+   "url": "https://github.com/boldandigital/dsh-plan-quota-chip",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a chip to the DeepSeek Harness web composer dock that shows the combined remaining plan quota of the MiniMax and OpenDesign providers, with per-provider details and reset countdowns in a click-to-open panel.",
+   "descZh": "在 DeepSeek Harness 网页端输入框底部工具栏加入额度标签，汇总展示 MiniMax 与 OpenDesign 套餐剩余额度，点击面板可查看各提供商明细与重置倒计时。"
   },
   {
    "file": "BoltBlue121__dsh-moss-draw--plugin.yml",
@@ -33469,8 +33579,8 @@
    "category": "vision",
    "downloads": null,
    "stars": null,
-   "descEn": "Bridge ComfyUI into DeepSeek Harness: a sidebar panel lists the server workflows, models and run history, and 12 comfy_* tools let the chat model pick a workflow, send a prompt and override any parameter (steps, CFG, seed, resolution, checkpoint) before generating images, with server workflows loaded on demand instead of imported.",
-   "descZh": "把 ComfyUI 接进 DeepSeek Harness：侧边栏面板列出服务器上的工作流、模型与运行记录，12 个 comfy_* 工具让会话模型自己挑工作流、传提示词并覆盖任意参数（步数、CFG、随机种子、分辨率、模型）后出图；服务器工作流按需加载，无需导入。"
+   "descEn": "Bridge ComfyUI into DeepSeek Harness on Windows, macOS and Linux: a sidebar panel lists the server workflows, models and run history, and 12 comfy_* tools let the chat model pick a workflow, send a prompt and override any parameter (steps, CFG, seed, resolution, checkpoint) before generating images, with server workflows loaded on demand instead of imported.",
+   "descZh": "把 ComfyUI 接进 DeepSeek Harness（Windows / macOS / Linux 通吃）：侧边栏面板列出服务器上的工作流、模型与运行记录，12 个 comfy_* 工具让会话模型自己挑工作流、传提示词并覆盖任意参数（步数、CFG、随机种子、分辨率、模型）后出图；服务器工作流按需加载，无需导入。"
   },
   {
    "file": "Catwb__dsh-solution-ledger.yml",
@@ -35633,6 +35743,16 @@
    "descZh": "把发给模型的工具 schema 统一归一化成 Gemini function declaration 能接受的 OpenAPI 3.0 子集：每个节点补 type、数组补 items、剔除空 enum 项、内联 $ref，让\"任何一个 MCP 或内置工具不合规\"不再把整包请求打成 HTTP 400。"
   },
   {
+   "file": "chenxubin2016__dsh-ffmpeg-skill.yml",
+   "name": "chenxubin2016/dsh-ffmpeg-skill",
+   "url": "https://github.com/chenxubin2016/dsh-ffmpeg-skill",
+   "category": "skill",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Registers the ffmpeg-skill agent skill in DeepSeek Harness, adding 42 local FFmpeg tools for cutting, captions, reframing, loudness and platform exports with a probe-first workflow.",
+   "descZh": "把 ffmpeg-skill 技能接入 DSH：42 个本地 FFmpeg 工具，覆盖剪切、字幕、改画幅、响度归一与平台导出，按 probe 优先的固定工作流执行。"
+  },
+  {
    "file": "chenxubin2016__dsh-workspace-curator.yml",
    "name": "chenxubin2016/dsh-workspace-curator",
    "url": "https://github.com/chenxubin2016/dsh-workspace-curator",
@@ -36529,8 +36649,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Keeps a small core set of tools native, puts optional feature tools behind one toolbox entry, and keeps UI/context-compression tools eager by classifying them at runtime from each tool name and description. A Settings → 插件收录 panel lists the active profile plugins so you can tick the ones whose tools should stay visible without editing YAML; selections are saved to the profile and take effect in the next session. The model still lists and fetches optional schemas only when needed.",
-   "descZh": "保留一小份核心工具原生可见，可选功能工具收进一个 toolbox 入口，UI 与上下文压缩类工具则在运行时按工具名和描述自动识别并常驻放行。设置页新增「插件收录」面板，列出当前 profile 的运行中插件，勾选即可让对应工具常驻，无需手改 YAML；选择会写入 profile，并在下一次会话生效。可选工具的 schema 仍然只在真正用到时才列出和获取。"
+   "descEn": "Keeps core tools directly available and loads optional tools through a single toolbox. Suggests up to three relevant tools per request, lets users manage visibility by plugin, and preserves native DSH skills and action cards.",
+   "descZh": "核心工具可直接调用，可选工具通过统一的 toolbox 按需加载。每次请求最多推荐 3 个相关工具，支持按插件管理工具可见性，保留 DSH 原生技能与操作卡片的调用方式。"
   },
   {
    "file": "ChthollyFan__dsh-cpp-optimization.yml",
@@ -37933,6 +38053,16 @@
    "descZh": "把 DeepSeek Harness 会话结果变成可交互页面的工作台，支持工作区请求与 Host 中介的追问。"
   },
   {
+   "file": "colin4k__dsh-del-msg.yml",
+   "name": "colin4k/dsh-del-msg",
+   "url": "https://github.com/colin4k/dsh-del-msg",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Delete any contiguous range of conversation from the model-visible context through a dedicated Conversation View, without rewriting the persisted log.",
+   "descZh": "任意区间删除：在专用视图里选择一段对话，从模型可见上下文中移除，且不重写持久化日志。"
+  },
+  {
    "file": "colin4k__DSH-webtokens-desktop.yml",
    "name": "colin4k/DSH-webtokens-desktop",
    "url": "https://github.com/colin4k/DSH-webtokens-desktop",
@@ -38853,14 +38983,24 @@
    "descZh": "在右栏加一个学习台：读工作区 PDF、高亮选中文字、贴可拖动的文字笔记、带截图或照片提问，并在下课时生成批注版 PDF 和一页课堂总结。"
   },
   {
+   "file": "Criss-777__dsh-approval-notes.yml",
+   "name": "Criss-777/dsh-approval-notes",
+   "url": "https://github.com/Criss-777/dsh-approval-notes",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Turns an approval code fence in DSH chat into a collapsible card that aligns what will run, why it needs approval, what it touches and how to undo it.",
+   "descZh": "把 DSH 对话里的 approval 围栏渲染成可折叠卡片，对齐要做什么、为什么需要批准、影响到哪、怎么撤回。"
+  },
+  {
    "file": "Criss-777__dsh-deepseek-cost-monitor.yml",
-   "name": "Criss-777/dsh-deepseek-cost-monitor",
+   "name": "DeepSeek 计费与余额 · dsh-deepseek-cost-monitor",
    "url": "https://github.com/Criss-777/dsh-deepseek-cost-monitor",
    "category": "usage",
    "downloads": null,
    "stars": null,
-   "descEn": "Shows the DeepSeek billing period with a live countdown and the per-model token prices for both periods, plus the open-platform account balance, in the composer dock. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "在输入框下方实时显示 DeepSeek 计费时段与倒计时、两个时段下各模型的 token 价格，以及开放平台账号余额。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Shows the DeepSeek billing period with a live countdown and the per-model token prices for both periods, plus the open-platform account balance, in the composer dock.",
+   "descZh": "在输入框下方实时显示 DeepSeek 计费时段与倒计时、两个时段下各模型的 token 价格，以及开放平台账号余额。"
   },
   {
    "file": "crisvollerei__dsh-persona-shell.yml",
@@ -38921,6 +39061,16 @@
    "stars": null,
    "descEn": "Session rotation for long conversations: when a session reaches its step budget, at the end of the turn the plugin opens a new session in the same workspace, posts a handoff summary it assembles itself from local session events, and archives the old one immediately or after a retention window. Per-workspace step limits, a minimum-steps floor, a cooldown, a rotation cap and a dry-run switch are configurable in the settings page, and the summary is built with no model call.",
    "descZh": "长会话的换新与交接：会话步数到达上限时，在轮末于同一工作区开新会话，把本地拼装的交接摘要作为首条消息投递，并按开关立即归档或延迟归档旧会话。可按工作区设步数上限，另有最低步数、冷却、连续触发上限与试运行开关，都能在设置页里改；摘要全程不调用模型。"
+  },
+  {
+   "file": "crychic-Mortis__dsh-session-delete.yml",
+   "name": "crychic-Mortis/dsh-session-delete",
+   "url": "https://github.com/crychic-Mortis/dsh-session-delete",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a Delete conversation action to the sidebar session menu that permanently removes the session logs, projection cache and the memory entries written by that conversation. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在侧栏会话行的「...」菜单中加入「删除对话」，永久删除会话日志、投影缓存与该对话写入的记忆条目。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "CryingCamel__Ascii-Shark--packages-dsh.yml",
@@ -40169,8 +40319,8 @@
    "category": "memory",
    "downloads": null,
    "stars": null,
-   "descEn": "Local long-term memory for DSH sessions: archives older turns under context pressure; four tiered hot-memory boards; project documents with family transfer and a Markdown viewer; video/file attachments; short trivia with prefilter, source/score/date metadata and tag-only recall; tag graph; memory families with root transfer; summary keyword locator; manual injection; 20K segmented reads. All data stays in the workspace. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "DSH 会话的本地长期记忆：上下文压力升高时归档较早轮次；四板块分级热记忆；支持家族内转移与 Markdown 查看器的项目档案；视频/文件附件；带前置过滤、来源/评分/日期和只按 tag 召回机制的短杂事；关系图谱；记忆家族与根转移；摘要关键词定位；手动注入；20K 分段读取。数据都保存在工作区。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+   "descEn": "Local long-term memory for DSH sessions: archives older turns under context pressure; four tiered hot-memory boards; project documents with family transfer and a Markdown viewer; video/file attachments; short trivia with two-stage lifetime, source/score/date metadata and tag-only recall; up to three filtered tags per candidate; tag graph; memory families with root transfer; summary keyword locator; manual injection; 20K segmented reads. All data stays in the workspace. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "DSH 会话的本地长期记忆：上下文压力升高时归档较早轮次；四板块分级热记忆；支持家族内转移与 Markdown 查看器的项目档案；视频/文件附件；带两段寿命、来源/评分/日期和只按 tag 召回机制的短杂事；候选最多三个经过过滤的 tag；关系图谱；记忆家族与根转移；摘要关键词定位；手动注入；20K 分段读取。数据都保存在工作区。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
   },
   {
    "file": "dafeiyu-dev-coder__dsh-auto-archive-cleaner.yml",
@@ -40179,8 +40329,8 @@
    "category": "session",
    "downloads": null,
    "stars": null,
-   "descEn": "Deletes archived DSH sessions after a grace period: every 10 minutes it checks the archived set, then removes the session directory, the archive registry entry and the projection cache. dryRun and a 24h undo window keep accidental archives recoverable; never touches active or non-archived sessions. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Deletes archived DSH sessions after a grace period: every 10 minutes it checks the archived set, then removes the session directory, the archive registry entry and the projection cache. dryRun and a 24h undo window keep accidental archives recoverable; never touches active or non-archived sessions. Its panel HTTP routes pass the host connection admission check (connection.requestRejection) and fall back to loopback-only when that service is absent.",
+   "descZh": "定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。面板 HTTP 路由已接入宿主的 connection 准入校验（connection.requestRejection），宿主没有该服务时只放行回环地址。"
   },
   {
    "file": "dafeiyu1314520__dsh-douyin-agent.yml",
@@ -40841,6 +40991,16 @@
    "stars": null,
    "descEn": "Visualizes Finesse 3 KatScript in the conversation and adds a drag-and-drop optical bench designer that generates the Finesse model. It scans every user and assistant message for KatScript or a Finesse Python cell and renders them in the background with the first Python interpreter that can import finesse (Finesse 3, NumPy and Matplotlib required; interpreter overridable with FINESSE_VIZ_PYTHON), keeping the code and figures under ~/.dsh/finesse-vis.",
    "descZh": "在对话中自动把 Finesse 3 KatScript 渲染成光学构型图，并提供拖拽式光学设计器实时生成对应的 Finesse 模型。它会扫描每条用户和助手消息里的 KatScript 或 Finesse Python 单元，在后台用第一个能 import finesse 的 Python 解释器渲染（需要 Finesse 3、NumPy 和 Matplotlib，可用 FINESSE_VIZ_PYTHON 指定解释器），代码和图存在 ~/.dsh/finesse-vis。"
+  },
+  {
+   "file": "darkttsave__dsh-rmuc-qbank.yml",
+   "name": "darkttsave/dsh-rmuc-qbank",
+   "url": "https://github.com/darkttsave/dsh-rmuc-qbank",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "RMUC question-bank workbench: paste screenshots, plain text or JSONL, ground each answer in a bundled handbook knowledge base with PDF page numbers, cross-check with up to three models, and export CSV or HTML for team aggregation. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "RMUC 题库工作台：截图、文字或 JSONL 三种方式录入题目，内置手册知识库检索出依据与 PDF 页码，最多三个模型联合判定，人工核对后导出 CSV 或 HTML 汇总。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "darlingsakurua__dsh-novels.yml",
@@ -41673,6 +41833,16 @@
    "descZh": "飞书智能工作台：一句话生成多维表格，并在侧栏处理日程、待办、群聊、邮件与通讯录。"
   },
   {
+   "file": "deepnoseedown__dsh-ai-world.yml",
+   "name": "deepnoseedown/dsh-ai-world",
+   "url": "https://github.com/deepnoseedown/dsh-ai-world",
+   "category": "agi",
+   "downloads": null,
+   "stars": null,
+   "descEn": "AI World: voxel sandbox; AI builds houses; photos to blocks; weather sim; talking pet fish TTS; bomberman; knowledge graph; custom DSL; memory; local. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "AI 世界：体素方块沙盒——点一下，AI 出生就自己盖房、修路、种树；拖张照片进来变成真方块（我的世界那种像素风）；天气自己下雨下雪、草跟风倒；宠物大肥鱼会做梦会说话（离线语音不花钱、断网也能说）；还能玩炸弹人。硬核：3D 知识库/知识图谱、自研编程语言 DSL、长期记忆、本地零依赖。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "deepnoseedown__dsh-weather-sandbox.yml",
    "name": "deepnoseedown/dsh-weather-sandbox",
    "url": "https://github.com/deepnoseedown/dsh-weather-sandbox",
@@ -41863,14 +42033,14 @@
    "descZh": "把对话中值得保留的讨论整理成自己的知识库。在会话中输入 /cardex 开始讨论，结束时用 /cardex end 让模型把问答整理成 Markdown 知识卡片、知识树和离线图谱。相关讨论可以补充到已有卡片，并保留原始问答的回链，方便日后按分类浏览、查找，让知识随着每次讨论慢慢积累。知识卡片和图谱默认写到 ~/journal/cardex（可用 /cardex dir 修改）；记录下来的讨论会发给整理模型（默认就是当前会话的模型，也可以另行指定）。"
   },
   {
-   "file": "Delthin__dsh-plugins--packages-fast.yml",
-   "name": "Delthin/dsh-plugins#fast",
-   "url": "https://github.com/Delthin/dsh-plugins/tree/main/packages/fast",
+   "file": "Delthin__dsh-plugins--packages-codex-bridge.yml",
+   "name": "Delthin/dsh-plugins#codex-bridge",
+   "url": "https://github.com/Delthin/dsh-plugins/tree/main/packages/codex-bridge",
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "Switch sessions between Standard and Fast tiers via the model selector or `/fast` command, attaching the `priority` tier to eligible Responses requests and forwarding them to the target endpoint when Fast is enabled. Interactive sessions can toggle tiers on the fly while team roles lock in their tier at launch; once Fast is active alongside required configuration and upstream support, requests are routed with `priority`, with actual speed and billing governed by your provider. It needs provider, source and target URLs filled in; it then runs a loopback proxy that sends matching requests, with their authorization header, to the target URL.",
-   "descZh": "通过模型选择器或 `/fast` 命令在会话中按需切换 Standard 与 Fast 档位，在开启 Fast 时为符合配置的 Responses 请求附带 `priority` 档位并转发至目标端点。交互会话支持随时切换，团队角色则在启动时锁定所用档位；启用 Fast 且完成前置配置与上游接口支持时请求即按 `priority` 档位发送，实际响应速度与计费规则由上游服务商决定。需要先填齐 provider、源地址和目标地址；之后由本地回环代理把匹配的请求连同授权头一起转发到目标地址。"
+   "descEn": "Choose Ultra on the reasoning slider, set a Persistent time limit, switch Fast independently, and ask GPT-6.3 Astra about audio and video recordings. Work modes need a compatible model catalog; Fast forwards matching requests and their authorization headers to a configured endpoint. Media analysis requires FFmpeg and sends selected frames and audio to the model provider.",
+   "descZh": "在模型滑块上选择 Ultra，点 ∞ 设置持续工作时间，独立切换 Fast。GPT-6.3 Astra 可按时间片段分析录屏和录音。工作模式需要兼容的模型目录，Fast 会将匹配的请求连同认证头转发到指定端点。音视频分析需要 FFmpeg，并会将所选画面与声音发送给模型服务商。"
   },
   {
    "file": "Delthin__dsh-plugins--packages-feishu-notify.yml",
@@ -41891,6 +42061,16 @@
    "stars": null,
    "descEn": "Aggregate pinned sessions that are currently rendered and visible across workspaces into a single sidebar view, saving you from digging through separate workspaces. The aggregated section can either stay above the workspace list with independent scrolling or scroll inline with the list, directly reusing native session rows, status indicators, and actions while respecting current folding and search filters without forcibly expanding hidden items.",
    "descZh": "将当前原生视图中已渲染可见的各工作区置顶会话汇总到侧栏同一处，省去跨工作区来回翻找。汇总区可固定在工作区列表上方独立滚动，也可并入列表内随整体一起滚动；条目直接复用原生会话行、状态标识与快捷操作，并严格遵循当前视图范围，被折叠或搜索过滤隐藏的会话保持原状不强制展开。"
+  },
+  {
+   "file": "Delthin__dsh-plugins--packages-playground.yml",
+   "name": "Delthin/dsh-plugins#playground",
+   "url": "https://github.com/Delthin/dsh-plugins/tree/main/packages/playground",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Check model fingerprints across DSH routes with three number prompts, compare models on 12 built-in tasks or your own Harbor tasks, and regrade saved results without another model call.",
+   "descZh": "用三次数字采样核对不同渠道的模型指纹，再用 12 道预设题或自选任务比较交付结果，找出换模型后退步的题目。"
   },
   {
    "file": "Delthin__dsh-plugins--packages-tool-wrap.yml",
@@ -42571,6 +42751,16 @@
    "stars": null,
    "descEn": "Runs dshmarket installs, uninstalls and scheduled compatible plugin updates immediately, without waiting for running agents to drain.",
    "descZh": "立即执行 dshmarket 的安装、卸载和定时兼容插件更新，无需等待运行中的 agent 结束。"
+  },
+  {
+   "file": "dieWehmut__dsh-qq-reaction-menu.yml",
+   "name": "dieWehmut/dsh-qq-reaction-menu",
+   "url": "https://github.com/dieWehmut/dsh-qq-reaction-menu",
+   "category": "notify",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Posts QQ group emoji-reaction menus over OneBot, pre-sets each option reaction, and reads members choices as structured selection events with deduplication and cancellation.",
+   "descZh": "通过 OneBot 向 QQ 群发送表情回应菜单，预先替每个选项点上表情，并把群友的选择读成带去重与取消的结构化选择事件。"
   },
   {
    "file": "dieWehmut__dsh-summary-relay.yml",
@@ -47993,6 +48183,16 @@
    "descZh": "新增一个快速翻译面板，用 DSH 中已配置的文字模型做中英互译并流式输出，支持自动判断方向、原文译文互换、可搜索的本地历史、两种可切换的界面风格（纸本拼贴或简洁色场），并可把结果生成分享图片。"
   },
   {
+   "file": "eren513877611-code__dsh-plugin-update-watch.yml",
+   "name": "eren513877611-code/dsh-plugin-update-watch",
+   "url": "https://github.com/eren513877611-code/dsh-plugin-update-watch",
+   "category": "market",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Checks every installed plugin for a newer release on each DSH start — installed versions from the profile, latest versions from npm, no plugin market required — then installs them through dshmarket and reports the result in a corner card. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "每次启动检查已安装插件的新版本（已装版本读 profile、最新版本问 npm，无需插件市场），再通过 dshmarket 安装，并在右下角卡片汇报结果。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "ErgeAIA__dsh-skills-zhiyin.yml",
    "name": "ErgeAIA/dsh-skills-zhiyin",
    "url": "https://github.com/ErgeAIA/dsh-skills-zhiyin",
@@ -53289,8 +53489,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Paper libraries and literature management tools with nested collections, PDF imports, local metadata, reading, translation queues and optional ink annotations. An extension of GGboya/dsh-paper-reader 1.6.1 that reuses its default data directory (~/.dsh-paper-reader/data), so back up the library before migrating and enable only one of the two in a profile, because tool names and routes clash. Needs Harness 0.2.2-rc.1 and Node 24.9 or later; the ink annotations use tldraw, which needs a tldraw license key that you obtain and enter yourself.",
-   "descZh": "嵌套文献库与文献管理工具，支持 PDF 导入、本地元数据、论文阅读、翻译队列和可选手写批注。是 GGboya/dsh-paper-reader 1.6.1 的扩展，沿用其默认数据目录（~/.dsh-paper-reader/data），迁移前请先备份文献库，同一个 profile 里只能启用两者之一（工具名与路由会冲突）。需要 Harness 0.2.2-rc.1 和 Node 24.9 及以上；手写批注使用 tldraw，需要自行获取并填入 tldraw 许可 key。"
+   "descEn": "Paper Workbench brings per-paper AI chat, PDF reading and annotations, Zotero integration and multilingual translation to DSH. Independently maintained by fxz729, derived from GGboya/dsh-paper-reader 1.6.1. Back up the shared default library and install only one reader per profile. Supports Harness 0.2.2-rc.1 through 0.2.x and 0.3.0-rc.1 with Node 24.9+. Chat context controls require 0.3.0-rc.1. Annotations save locally without an editor license. Native Windows popouts require optional setup.",
+   "descZh": "DSH 文献工作台支持按篇 AI 对话、PDF 阅读与批注、Zotero 联动和多语言翻译。由 fxz729 独立维护，源自 GGboya/dsh-paper-reader 1.6.1。沿用原文献目录，迁移前请备份，同一配置仅安装其中一个。支持 DSH 0.2.2-rc.1 至 0.2.x 和 0.3.0-rc.1，需 Node 24.9 及以上。会话隔离需 0.3.0-rc.1，批注保存在本地，无需额外许可。Windows 独立窗口可按需配置。"
   },
   {
    "file": "fyb0603-bit__dsh-quick-screenshot.yml",
@@ -53959,8 +54159,8 @@
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "Use your Gemini account in DSH via official agy.exe: it sends and signs every request, credentials stay local, DSH owns tools and sandbox.",
-   "descZh": "在 DSH 里用本机已登录的 Gemini 账号跑模型：官方 agy.exe 自己发请求并签名，不反代、不改二进制，凭据留在本机；工具、审批、沙箱归 DSH，每步可见可拦。默认 180 秒自动收尾。"
+   "descEn": "Use your Gemini account in DSH via official agy.exe: it sends and signs every request, credentials stay local, DSH owns tools and sandbox. A silent run ends after 30 minutes without output; settings are editable on the plugin detail page and the quota panel understands counted limits.",
+   "descZh": "在 DSH 里用本机已登录的 Gemini 账号跑模型：官方 agy.exe 自己发请求并签名，不反代、不改二进制，凭据留在本机；工具、审批、沙箱归 DSH，每步可见可拦。默认 30 分钟无输出自动收尾，不会卡死；插件详情页可直接改配置，额度面板认计次限额。"
   },
   {
    "file": "Gaudi-XIX__dsh-pocket-glide.yml",
@@ -54969,8 +55169,8 @@
    "category": "docs",
    "downloads": null,
    "stars": null,
-   "descEn": "Obsidian knowledge-base toolkit and visual WorkOS console for DSH with structured note cards, daily work logs, review workbench, writing conventions, nightly session digest, and path-guarded vault access. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "面向 DSH 的 Obsidian 知识库工具集与可视化 WorkOS 控制台，提供结构化知识卡片、每日工作日记、审阅工作台、编写规范注入、定时复盘汇总与目录权限护栏。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Obsidian knowledge-base toolkit and visual WorkOS console for DSH with structured note cards, daily work logs, review workbench, writing conventions, nightly session digest, and path-guarded vault access.",
+   "descZh": "面向 DSH 的 Obsidian 知识库工具集与可视化 WorkOS 控制台，提供结构化知识卡片、每日工作日记、审阅工作台、编写规范注入、定时复盘汇总与目录权限护栏。"
   },
   {
    "file": "Gipbear__opencode-clean-arch.yml",
@@ -56633,6 +56833,16 @@
    "descZh": "DSH 侧栏的分组工作区浏览器：自定义分组按 分组 → 工作区 → 会话 展开，组级归档与删除会显示影响数量，归档会话可三档筛选，分组文档由 Host 半边写入 $DSH_HOME/storages。行、菜单与折叠均用外壳自己的 --dsw-* 令牌和官方组件绘制，主题切换与原生侧栏一致。"
   },
   {
+   "file": "gtdsj__dsh-host-metrics.yml",
+   "name": "gtdsj/dsh-host-metrics",
+   "url": "https://github.com/gtdsj/dsh-host-metrics",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Shows live host CPU, memory, disk, load, and network metrics (where available) in a compact DSH session-header widget.",
+   "descZh": "在 DSH 会话顶栏显示 CPU、内存、磁盘、负载与网络等主机指标（按平台可用），悬停展开详情。"
+  },
+  {
    "file": "gtggdd4mzb-source__dsh-liquid-glass-fluid-background.yml",
    "name": "gtggdd4mzb-source/dsh-liquid-glass-fluid-background",
    "url": "https://github.com/gtggdd4mzb-source/dsh-liquid-glass-fluid-background",
@@ -58191,6 +58401,16 @@
    "stars": null,
    "descEn": "Moves the workspace you send a message in to the top of its own section (pinned or project) in the sidebar, falling back to the top of the whole list when the codex sidebar is not installed.",
    "descZh": "发消息时，把当前工作区移到它所在分区（置顶 / 项目）的最前面；未安装 codex 侧边栏时兜底为全部工作区置顶。"
+  },
+  {
+   "file": "HanEightTurtle__dsh-plugin-plain-session-id.yml",
+   "name": "HanEightTurtle/dsh-plugin-plain-session-id",
+   "url": "https://github.com/HanEightTurtle/dsh-plugin-plain-session-id",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Strips a leading prefix from the DSH session id providers receive and lets seeded subagents and conversation forks reuse their lineage's prompt-cache key.",
+   "descZh": "去掉发给模型提供方的 DSH 会话 id 前缀，并让种子子代理与对话分叉复用其谱系的提示缓存键。"
   },
   {
    "file": "hanfang5057-byte__co-space--adapters-dsh.yml",
@@ -61529,8 +61749,8 @@
    "category": "notify",
    "downloads": null,
    "stars": null,
-   "descEn": "Native desktop notifications for the DeepSeek Harness desktop app on Windows and macOS. While the DSH window is in the background, permission requests arrive as system notifications; where the platform supports notification actions, Reject and Allow-once buttons return the decision to the host approval waterfall, and returning focus or a timeout hands the request back to the in-app panel. Approvals and questions also play a separate input cue that is independent of window focus. Turn-end, question and error reminders (including turn-end reason and reply summary), notification sounds and the cue are configured on a Notifications settings page. DSH web is not a target.",
-   "descZh": "DSH 的原生桌面通知。仅支持 Windows / macOS 桌面端（DSH Web 不在支持范围）。窗口在后台时权限确认直接出现在系统通知里；平台支持通知按钮时，点「拒绝 / 允许一次」即把结果交回宿主审批流程，切回窗口或超时则退回应用内审批面板。权限确认与提问还会播放独立于窗口焦点的交互提示音；任务完成、提问、错误提醒、通知铃声与提示音都在「通知提醒」设置页配置。"
+   "descEn": "Native desktop notifications for the DeepSeek Harness desktop app on Windows and macOS. Supports DSH 0.2.0-rc.2 through 0.3.x (latest audited: 0.3.0-rc.1). While the DSH window is in the background, permission requests arrive as system notifications; where the platform supports notification actions, Reject and Allow-once buttons return the decision to the host approval waterfall, and returning focus or a timeout hands the request back to the in-app panel. Approvals and questions also play a separate input cue that is independent of window focus. Turn-end, question and error reminders (including turn-end reason and reply summary), notification sounds and the cue are configured on a Notifications settings page. DSH web is not a target.",
+   "descZh": "DSH 的原生桌面通知。仅支持 Windows / macOS 桌面端（DSH Web 不在支持范围）。支持 DSH 0.2.0-rc.2 至 0.3.x（最近适配：0.3.0-rc.1）。窗口在后台时权限确认直接出现在系统通知里；平台支持通知按钮时，点「拒绝 / 允许一次」即把结果交回宿主审批流程，切回窗口或超时则退回应用内审批面板。权限确认与提问还会播放独立于窗口焦点的交互提示音；任务完成、提问、错误提醒、通知铃声与提示音都在「通知提醒」设置页配置。"
   },
   {
    "file": "hongcha-dsh__dsh-cache-keepalive.yml",
@@ -64699,8 +64919,8 @@
    "category": "session",
    "downloads": null,
    "stars": null,
-   "descEn": "Configurable session titles with custom prompts, refresh policies, local topic-drift detection, and single-session or historical title regeneration.",
-   "descZh": "可配置的会话标题生成，支持自定义提示词、刷新策略、本地话题漂移检测，以及单条会话和历史标题重建。"
+   "descEn": "Retitle historical chats in bulk after reviewing the target list and estimated request count, skip manually named chats by default, and use local topic detection to guide automatic title refreshes.",
+   "descZh": "批量整理历史会话标题，确认前可查看目标清单和预计请求数，默认跳过手动命名的会话。自动刷新时在本地判断话题变化。"
   },
   {
    "file": "IDKURLOVE__dsh-reset-button.yml",
@@ -65041,6 +65261,16 @@
    "stars": null,
    "descEn": "Task kanban where agents claim and hand off work through taskboard_* tools, which cannot move a task to done or canceled — acceptance stays with a human.",
    "descZh": "任务看板，agent 通过 taskboard_* 工具领活与交接；这些工具无法把任务移到 done 或 canceled，验收由人来做。"
+  },
+  {
+   "file": "ikashana__dsh-compaction-ggrc.yml",
+   "name": "ikashana/dsh-compaction-ggrc",
+   "url": "https://github.com/ikashana/dsh-compaction-ggrc",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Gauge-guided reversible compaction: a token gauge steers context_fold and context_recall (batch folding that leaves a seq-pointer receipt), so folded tool output stays recallable instead of being replaced by an unrecoverable summary.",
+   "descZh": "仪表引导的可逆压缩：token 仪表引导 context_fold 与 context_recall（批量折叠时留下序列号回执），被折叠的工具输出仍可原样回查，而不是换成无法追溯的摘要。"
   },
   {
    "file": "IKEASven69__dsh-opencli.yml",
@@ -65983,6 +66213,16 @@
    "descZh": "带程序级门禁的四态工作流：讨论中拦写文件、实现中拦越界改动、验收打勾必须带证据。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
   },
   {
+   "file": "ionaryu__dsh-swarm-board.yml",
+   "name": "ionaryu/dsh-swarm-board",
+   "url": "https://github.com/ionaryu/dsh-swarm-board",
+   "category": "workflow",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a /swarm command and a live Swarm panel: a coordinator splits the task across named members that each run in their own subagent session and coordinate on one shared board with @name mentions, with an auditor started by default, an optional plan gate, a survey mode where members vote, and a board saved to disk so it survives a reload. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swarm 启动一名审计员，另有可选的计划门禁和成员投票的 survey 模式，留言板落盘后重载仍可恢复。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "iqingyoung__429-throttle-mcp--packages-dsh-throttle.yml",
    "name": "iqingyoung/429-throttle-mcp#dsh-throttle",
    "url": "https://github.com/iqingyoung/429-throttle-mcp/tree/main/packages/dsh-throttle",
@@ -66633,6 +66873,16 @@
    "descZh": "DSH 弹幕：把自建弹幕轮播在整个界面，也可叠加到整个桌面，含弹幕库、逐条样式与权重轮播。"
   },
   {
+   "file": "ityyq777__dsh-workbench--packages-devtools.yml",
+   "name": "ityyq777/dsh-workbench#devtools",
+   "url": "https://github.com/ityyq777/dsh-workbench/tree/main/packages/devtools",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Dev tools for DSH: a Monaco-free JSON formatter with strict/JSONC/lenient modes, tree and table views, plus encoding and timestamp converters.",
+   "descZh": "DSH 开发者工具：JSON 校验与格式化（严格/JSONC/宽容三种模式、树形与表格视图），以及编码转换与时间戳换算。"
+  },
+  {
    "file": "ityyq777__dsh-workbench--packages-host.yml",
    "name": "ityyq777/dsh-workbench#host",
    "url": "https://github.com/ityyq777/dsh-workbench/tree/main/packages/host",
@@ -67239,8 +67489,8 @@
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "A Windows floating ball for DSH that opens the current session in a small panel, with a focus timer, approval answering, screenshot translation and eight woven-texture skins. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "DSH 的 Windows 桌面悬浮球：点开即当前会话，带番茄钟、球内审批与问答、截图翻译和八套布纹皮肤。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "A Windows floating ball for DSH that opens the current session in a small panel, with a focus timer, in-ball approvals and questions, screenshot translation and eight woven-texture skins. Its HTTP routes require DSH's local token, so a web page open in your browser cannot call them.",
+   "descZh": "DSH 的 Windows 桌面悬浮球：点开即当前会话，带番茄钟、球内审批与问答、截图翻译和八套布纹皮肤。其 HTTP 路由需要 DSH 本机令牌，浏览器中的网页无法直接调用。"
   },
   {
    "file": "JacobYixi__ladybug-yoyo-pomodoro.yml",
@@ -68463,6 +68713,16 @@
    "descZh": "把每一轮对话的提示词、回复和附件发到你自己的飞书或微信机器人：稍后读、预处理后自动发送、跨设备会话接力。"
   },
   {
+   "file": "JesBrian__dsh-theme-qanta-hud.yml",
+   "name": "JesBrian/dsh-theme-qanta-hud",
+   "url": "https://github.com/JesBrian/dsh-theme-qanta-hud",
+   "category": "theme",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Qan[T]-style HUD theme after the Gundam 00 cockpit menu: a boot clip plays while the shell loads, a cockpit wallpaper with a slow sky-blue light sweep sits behind every column, the centre ring with cyan wings frames the blank home, and the palette turns sky-blue on navy with a daylight variant for light mode.",
+   "descZh": "00Q 风格 HUD 主题（高达00 驾驶舱菜单）：外壳加载时播放启动动画，驾驶舱壁纸叠加缓慢的天蓝光效铺在所有栏目背后，空白首页显示中央圆环与青色翼弧，配色为深蓝底天蓝（#7DD3FC），并为浅色模式提供日光变体。"
+  },
+  {
    "file": "jessehoo89__markdown_monitor.yml",
    "name": "jessehoo89/markdown_monitor",
    "url": "https://github.com/jessehoo89/markdown_monitor",
@@ -68531,6 +68791,16 @@
    "stars": null,
    "descEn": "Live token spend for the current DSH session beside the composer, pricing the four server-reported token buckets with the profile's own table and showing both the peak and off-peak rate.",
    "descZh": "在输入框旁实时显示当前会话的 token 花费：用服务端上报的四个 token 分桶乘以本 profile 的价格表，并同时列出高峰与空闲价格。"
+  },
+  {
+   "file": "Jessicaisleep__dsh-bilibili-pull.yml",
+   "name": "Jessicaisleep/dsh-bilibili-pull",
+   "url": "https://github.com/Jessicaisleep/dsh-bilibili-pull",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Bilibili video analysis in three model-callable tools: bilibili_extract takes the transcript first (platform subtitles, otherwise bcut, sherpa-onnx or whisper-local ASR) and the sharpest frame near any timestamp you ask for, leaving the summary to the calling model; bilibili_login runs the QR login and stores the cookie, bilibili_doctor checks the environment.",
+   "descZh": "B 站视频分析插件，3 个可供模型调用的工具：bilibili_extract 先取字幕（平台字幕优先，否则用 bcut / sherpa-onnx / whisper-local 本地 ASR 兜底），并按你指定的时间点抓最清晰的一帧，总结交给调用的模型；bilibili_login 走扫码登录并保存 Cookie，bilibili_doctor 检查运行环境。"
   },
   {
    "file": "Jessicaisleep__dsh-dsml-guard.yml",
@@ -71443,6 +71713,36 @@
    "descZh": "在每条 shell 命令执行前调用 Destructive Command Guard（dcg），按判定放行、转交审批或拒绝。附带设置页（总开关、策略与规则包、判定记录）与 dcg 一键安装；dcg 本体需另行安装。"
   },
   {
+   "file": "JoreyYan__dsh-durable-work--packages-effects.yml",
+   "name": "JoreyYan/dsh-durable-work#effects",
+   "url": "https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/effects",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Stores a receipt before each call to the write tools you list; when the outcome is unknown, it runs the read-only check you registered, holds back later writes in the same group, and returns the first result instead of writing again.",
+   "descZh": "对你列出的写入类工具，调用前先存一条回执；结果不明时执行你注册的只读核对，扣住同组的后续写入，确认已写成就返回第一次的结果，不再重写。"
+  },
+  {
+   "file": "JoreyYan__dsh-durable-work--packages-outbox.yml",
+   "name": "JoreyYan/dsh-durable-work#outbox",
+   "url": "https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/outbox",
+   "category": "notify",
+   "downloads": null,
+   "stars": null,
+   "descEn": "SQLite-backed outgoing messages for channel plugins: retries sends that certainly failed, does not resend ones that may have gone out unless the channel can deduplicate or look them up, and supports quiet hours and per-recipient order.",
+   "descZh": "给消息渠道插件用的 SQLite 发件箱：确定没发出的会重试，可能已发出的不重发（除非渠道能去重或查询），支持夜间免打扰，同一收件人按顺序发。"
+  },
+  {
+   "file": "JoreyYan__dsh-durable-work--packages-work-queue.yml",
+   "name": "JoreyYan/dsh-durable-work#work-queue",
+   "url": "https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/work-queue",
+   "category": "workflow",
+   "downloads": null,
+   "stars": null,
+   "descEn": "SQLite-backed job queue for plugins that feed events to agents: deduplicates by source and event id, runs jobs in per-user sessions with separate lanes, and picks unfinished jobs up again after a restart.",
+   "descZh": "给向 agent 投递事件的插件用的 SQLite 任务队列：按来源和事件 id 去重，在每个用户自己的会话里分车道执行，重启后接着办没办完的任务。"
+  },
+  {
    "file": "jorinyang__dsh-hermit--packages-hermit-budget.yml",
    "name": "jorinyang/dsh-hermit#hermit-budget",
    "url": "https://github.com/jorinyang/dsh-hermit/tree/main/packages/hermit-budget",
@@ -72631,6 +72931,16 @@
    "stars": null,
    "descEn": "Sentry for DeepSeek Harness: the tools of Sentry MCP server, a result card, and an issue panel with resolve, ignore and assign.",
    "descZh": "把 Sentry 接进 DeepSeek Harness：提供 Sentry MCP 服务器的工具、结果卡片，以及可解决、忽略与指派的问题面板。"
+  },
+  {
+   "file": "k19810703__dsh-gold.yml",
+   "name": "k19810703/dsh-gold",
+   "url": "https://github.com/k19810703/dsh-gold",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Gold spot quote tool that fetches SGE Au99.99 (CNY/gram), London spot gold (USD/ounce), and the onshore USDCNY rate in a single Sina Finance request, converts the London price to CNY/gram, and returns both a rendered snapshot and structured JSON. Zero runtime dependencies.",
+   "descZh": "黄金现货行情工具：一次请求从新浪财经取回上金所沪金99（元/克）、伦敦金现货（美元/盎司）与在岸美元兑人民币汇率，把伦敦金折算成人民币/克，返回渲染快照与结构化 JSON。零运行时依赖。"
   },
   {
    "file": "k19810703__dsh-mineru-reader.yml",
@@ -74343,6 +74653,16 @@
    "descZh": "在 DSH 内直接阅读和发表 dsh-market 插件评论，无需跳转到浏览器 GitHub。"
   },
   {
+   "file": "kidding458__dsh-verify.yml",
+   "name": "kidding458/dsh-verify",
+   "url": "https://github.com/kidding458/dsh-verify",
+   "category": "security",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Post-action verification for DSH agents. It does not trust \"done\": it checks that the action really took effect — file bytes against a SHA-256, anonymous HTTP status and body, and whether a comment is visible to guests.",
+   "descZh": "给 DSH 智能体的「事后验证层」。AI 说「做完了」之后，它站到外面去核：文件字节与 SHA-256 对不对、匿名请求的状态码与正文、评论在游客视角下看不看得见。"
+  },
+  {
    "file": "Kide-Lee__dsh-locus-bridge.yml",
    "name": "Kide-Lee/dsh-locus-bridge",
    "url": "https://github.com/Kide-Lee/dsh-locus-bridge",
@@ -74481,6 +74801,16 @@
    "stars": null,
    "descEn": "Copy an assistant message as Markdown, plain text, rich text for Word, TSV, LaTeX or a JSON block tree, from a per-message button or the chat context menu.",
    "descZh": "从消息操作栏按钮或聊天右键菜单，把助手消息复制为 Markdown、纯文本、可直接粘到 Word 的富文本、TSV、LaTeX 或 JSON 块树。"
+  },
+  {
+   "file": "KimberMIN__dsh-chat-actions.yml",
+   "name": "KimberMIN/dsh-chat-actions",
+   "url": "https://github.com/KimberMIN/dsh-chat-actions",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Three always-visible reply actions - copy as plain text, copy with rich formatting, and branch the session from that turn.",
+   "descZh": "在每轮回复的操作行常驻三个按钮：仅复制文本、带格式复制、从该轮创建任务分支。"
   },
   {
    "file": "KimiChen2000__dsh-conversation-costs.yml",
@@ -76749,8 +77079,8 @@
    "category": "session",
    "downloads": null,
    "stars": null,
-   "descEn": "Adds hover Recall / Delete / Delete-onward actions to every message row: removes content from the model context and the transcript together via durable append-only tombstones, with an empty-content guard so old deletions can never break strict providers. Tested on the DSH 2.0 desktop.",
-   "descZh": "给会话里的每条消息加上「撤回 / 删除 / 删除此处及之后」悬浮按钮：以 append-only 墓碑让内容同时从模型上下文与对话界面消失，带空内容兜底，旧删除不会打回严格校验的 provider。已实测支持 DSH 2.0 桌面版。"
+   "descEn": "Adds always-visible Recall, Reroll, Delete, and Trim actions below every message: Recall removes the prompt together with its AI reply and refills the composer, Reroll regenerates in place, and durable append-only tombstones keep deletions synced across reloads on DSH 0.1.7–0.3.x. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在每条消息下方固定显示「撤回 / 重roll / 删除 / 删此后」操作按钮：撤回提问默认连带撤回 AI 回复并回填输入框，重roll 支持原地重生成，以 append-only 墓碑同步清理模型上下文与界面且重启不复活，兼容 DSH 0.1.7–0.3.x。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "kyle123740__dsh-zcode-cli-proxy.yml",
@@ -79819,8 +80149,8 @@
    "category": "security",
    "downloads": null,
    "stars": null,
-   "descEn": "Full preset bundle of the Muteki CTF swarm mode (same repo): an evidence-gated blackboard workflow (facts must cite captured tool-output artifacts, dead ends are logged), programmatic dispatch tools (muteki_run/tick/dispatch/review/cli) with per-challenge token-bucket and cost quotas, first-solve hard cancel of every live worker (attended; bulk records each flag to the banner without a global cancel), dispatch defaulting to the session workspace and echoing cwd/challenge, sentinel arming logged to subagents.jsonl (watch-arm), budget soft-convergence lines in worker prompts, board lineage edges (link/chain, each edge printed once), per-challenge post-mortem lessons (report auto-writes lessons-<challenge>.md; next dispatch for the same challenge auto-injects it, capped 1200 chars), a three-mode first-solve gate against fake flags (evidence / accepted / any; rejected never counts and is greyed out on the banner), a cross-origin route fence that fails closed to 401/403, and tool-evidence capture. Installing the bundle registers the preset and bootstraps the muteki-board skill plus ~/.dsh-muteki/config.json on first start (existing config is never overwritten); the right-sidebar console is the separate muteki-workbench entry. Requires DSH 0.2.2-rc.3+ and Python 3.",
-   "descZh": "Muteki CTF 蜂群模式的预设本体 bundle（同仓库）：证据门黑板流程（fact 必须引用捕获的工具输出证据、死路记账）、程序化派单工具（muteki_run/tick/dispatch/review/cli）+ 按题独立的令牌桶与成本额度、首解硬收束全部在跑 worker（attended；bulk 仍把每面旗落账横幅但不做全局收束）、派单默认会话工作目录并回显 cwd/challenge、哨兵武装记 subagents.jsonl（watch-arm）、派单 prompt 注入剩余预算软收敛行、黑板血缘边（link/chain，每边只打印一次）、按题尸检 lessons（report 自动落 lessons-<题>.md，同题下次派单自动注入、上限 1200 字）、三档防假旗首解门槛（带证据/已提交、只认平台确认、任何新旗；rejected 不算首解并灰显）、跨域路由围栏 fail closed（401/403）、工具证据捕获。安装即注册预设，首启自动铺设 muteki-board 技能与 ~/.dsh-muteki/config.json（已有配置绝不覆盖）；右侧栏控制台是另外的 muteki-workbench 条目。需 DSH 0.2.2-rc.3+ 与 Python 3。"
+   "descEn": "Full preset bundle of the Muteki CTF swarm mode (same repo): an evidence-gated blackboard workflow (facts must cite captured tool-output artifacts, dead ends are logged), programmatic dispatch tools (muteki_run/tick/dispatch/review/cli) with per-challenge token-bucket and cost quotas, first-solve hard cancel of every live worker (attended; bulk records each flag to the banner without a global cancel), dispatch defaulting to the session workspace and echoing cwd/challenge, sentinel arming logged to subagents.jsonl (watch-arm), budget soft-convergence lines in worker prompts, board lineage edges (link/chain, each edge printed once), per-challenge post-mortem lessons (report auto-writes lessons-<challenge>.md; next dispatch for the same challenge auto-injects it, capped 1200 chars), a three-mode first-solve gate against fake flags (evidence / accepted / any; rejected never counts and is greyed out on the banner), a cross-origin route fence that fails closed to 401/403, per-challenge isolation on `read`, sanitized lessons filenames, evidence backfill for already-recorded flags, a cross-origin fence that also requires a loopback Host, settings saves that preserve overrides the UI does not manage, and tool-evidence capture. Installing the bundle registers the preset and bootstraps the muteki-board skill plus ~/.dsh-muteki/config.json on first start (existing config is never overwritten); the right-sidebar console is the separate muteki-workbench entry. Requires DSH 0.2.2-rc.3+ and Python 3.",
+   "descZh": "Muteki CTF 蜂群模式的预设本体 bundle（同仓库）：证据门黑板流程（fact 必须引用捕获的工具输出证据、死路记账）、程序化派单工具（muteki_run/tick/dispatch/review/cli）+ 按题独立的令牌桶与成本额度、首解硬收束全部在跑 worker（attended；bulk 仍把每面旗落账横幅但不做全局收束）、派单默认会话工作目录并回显 cwd/challenge、哨兵武装记 subagents.jsonl（watch-arm）、派单 prompt 注入剩余预算软收敛行、黑板血缘边（link/chain，每边只打印一次）、按题尸检 lessons（report 自动落 lessons-<题>.md，同题下次派单自动注入、上限 1200 字）、三档防假旗首解门槛（带证据/已提交、只认平台确认、任何新旗；rejected 不算首解并灰显）、跨域路由围栏 fail closed（401/403）、read 按题隔离、lessons 文件名净化、已登记 flag 可补绑证据、跨域围栏要求回环 Host、保存时保留 UI 未托管的覆盖键、工具证据捕获。安装即注册预设，首启自动铺设 muteki-board 技能与 ~/.dsh-muteki/config.json（已有配置绝不覆盖）；右侧栏控制台是另外的 muteki-workbench 条目。需 DSH 0.2.2-rc.3+ 与 Python 3。"
   },
   {
    "file": "liaty8__dsh-muteki-preset--plugins-muteki-workbench.yml",
@@ -80459,8 +80789,8 @@
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "Keyboard navigation for the DSH web UI: Ctrl+Up/Down cycles the sidebar plugin area, Alt+Up/Down steps through the current workspace's sessions, Alt+Home/End jumps to the first or last session of that list, Ctrl+J returns to the message input, Up/Down in an empty composer recalls sent-message text, and Ctrl+M opens the official model selector and applies the pick to every session in the current workspace. On Windows the Host half also registers a system-wide Ctrl+Alt+D that shows or hides the DSH window; the hotkey is configurable and the helper process exits with the Host.",
-   "descZh": "DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 在当前工作区的会话间切换，Alt+Home/End 跳到该列表的第一个/最后一个会话，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器并把所选模型同步到当前工作区的全部会话。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。"
+   "descEn": "Keyboard navigation for the DSH web UI: Ctrl+Up/Down cycles the sidebar plugin area, Alt+Up/Down steps through the current workspace's sessions, Alt+Home/End jumps to the first or last session of that list, Ctrl+J returns to the message input, Up/Down in an empty composer recalls sent-message text, Ctrl+M opens the official model selector and applies the pick to every session in the current workspace, and Ctrl+F opens a find bar in the current conversation where Enter jumps between matches of the rendered text. On Windows the Host half also registers a system-wide Ctrl+Alt+D that shows or hides the DSH window; the hotkey is configurable and the helper process exits with the Host.",
+   "descZh": "DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 在当前工作区的会话间切换，Alt+Home/End 跳到该列表的第一个/最后一个会话，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器并把所选模型同步到当前工作区的全部会话，Ctrl+F 在当前对话里打开查找条、回车在已渲染文本的命中间跳转。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。"
   },
   {
    "file": "lijianbin2__dsh-next-auto-update.yml",
@@ -81999,8 +82329,8 @@
    "category": "workflow",
    "downloads": null,
    "stars": null,
-   "descEn": "Splits one goal into parallel task lines, runs each line in its own session, and merges the results into one report; run state is written to disk, so a host restart resumes only the unfinished lines, and every run has call and token caps with the cost printed. Its local console listens only on 127.0.0.1, issues a new token at every start, requires Authorization: Bearer, and rejects a Host header that is not loopback. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "把一个目标拆成并行任务线，每条在各自的会话里执行，最后合成一份报告；运行状态落盘，宿主重启后只补没跑完的任务线，每个 run 都有调用数与 token 上限并打印成本。它的本地控制台只监听 127.0.0.1，每次启动签发新 token，要求 Authorization: Bearer，并拒绝非本机的 Host 头。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Team lead for Codex, Claude Code, OpenCode and DSH: splits one goal into dependency-aware parallel task lines in local agent CLIs or sessions, checks declared artifacts, resumes interrupted runs from disk, and merges one report. Also installs as an MCP server (`npx -y @xiangyixie/teamlead mcp`) or CLI. No API keys stored; subtasks reuse the host CLI login. The optional local console binds 127.0.0.1, uses a fresh per-start token and Bearer auth, and rejects non-loopback Host headers. Its DSH-registered HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "给 Codex、Claude Code、OpenCode 和 DSH 用的团队领班：把一个目标按依赖拆成可并行的任务线，交给本机 agent CLI 或会话执行，验收声明的产物，中断后从磁盘继续，最后合成一份报告。也可作为 MCP server（`npx -y @xiangyixie/teamlead mcp`）或 CLI 使用。不保存 API key，子任务复用本机 CLI 登录状态。可选的本地控制台只监听 127.0.0.1，每次启动换 token，要求 Bearer 认证并拒绝非本机 Host 头。其通过 DSH 注册的 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "littlefish04__dsh-turn-price.yml",
@@ -82051,6 +82381,16 @@
    "stars": null,
    "descEn": "ReportGem Global Research (ReportGem 全球研报). Connects DSH to ReportGem's hosted MCP server to search and cite investment research for stocks and finance: sell-side equity research reports from investment banks, SEC filings, China company announcements, earnings-call notes and charts, with source links and page numbers. Adds a Connect ReportGem card on the Plugins page for OAuth sign-in. Free to try with a ReportGem account (new accounts get 10 free credits, about 100,000 returned tokens); after that, usage is billed in credits.",
    "descZh": "ReportGem 全球研报：把 DSH 接到 ReportGem 托管的 MCP 服务，检索并引用股票与金融投研资料：投行和券商研报、美股 SEC 文件、A 股公司公告、业绩会纪要和图表，答案附来源链接和页码。在插件页添加“连接 ReportGem”卡片，用 OAuth 登录。注册 ReportGem 账号即可免费试用（新账号赠送 10 积分，约 10 万 token 返回资料），用完后按积分计费。"
+  },
+  {
+   "file": "littleplus__dsh-review-tune.yml",
+   "name": "littleplus/dsh-review-tune",
+   "url": "https://github.com/littleplus/dsh-review-tune",
+   "category": "security",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Chooses the provider, model and reasoning effort used by DSH Auto review and /compact, and skips the review request for exact tool names or structured shell-command rules you whitelist.",
+   "descZh": "为 DSH 的自动审查与 /compact 指定 provider、模型与思考强度，并可用精确工具名或结构化 shell 命令规则让命中的调用跳过评审请求。"
   },
   {
    "file": "littleyellowbicycle__dsh-atc.yml",
@@ -82653,6 +82993,16 @@
    "descZh": "导入应收明细，按账龄分级生成每日催收清单，并附可直接使用的催收话术。"
   },
   {
+   "file": "liuhange789__dsh-audio-transcribe.yml",
+   "name": "liuhange789/dsh-audio-transcribe",
+   "url": "https://github.com/liuhange789/dsh-audio-transcribe",
+   "category": "voice",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Local-only audio transcription via whisper.cpp for DSH — transcribe meeting recordings, interviews and voice memos into analyzable text, audio never leaves your machine.",
+   "descZh": "本地 whisper.cpp 音频转文字：会议录音、访谈、语音备忘录直接变可分析文本，音频不出本机，零第三方 API。"
+  },
+  {
    "file": "liuhange789__dsh-cache-guard.yml",
    "name": "liuhange789/dsh-cache-guard",
    "url": "https://github.com/liuhange789/dsh-cache-guard",
@@ -82891,6 +83241,16 @@
    "stars": null,
    "descEn": "Matches delivery notes, invoices and purchase orders by document number or by supplier with amount and date tolerances, flagging exceptions such as missing invoices and amount mismatches.",
    "descZh": "将送货单、发票和采购订单按单号或供应商、金额、日期容差匹配，标出漏发票、金额差异等例外。"
+  },
+  {
+   "file": "liuhange789__dsh-toolgate-plus.yml",
+   "name": "liuhange789/dsh-toolgate-plus",
+   "url": "https://github.com/liuhange789/dsh-toolgate-plus",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Stage-aware dynamic tool gate for DSH — detects explore, edit and debug phases from recent tool calls and prints a one-line hint when the phase changes.",
+   "descZh": "会话阶段感知的动态工具准入插件 — 判断探索/编辑/调试阶段，并在切换时给出一行建议。"
   },
   {
    "file": "liuhange789__dsh-wechat-deal-logger.yml",
@@ -85709,8 +86069,8 @@
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "A fork of y-wi/dsh-deepseek-web that keeps only the floating ball and sidebar shortcuts opening the official chat.deepseek.com web panel inside DSH. In-DSH chat by selecting a DeepSeek Web model was removed in 1.0.44; selected-text right-click still sends text into the web input after clearing it. Sign in once on the official page inside the panel. WARNING: a real account ban was observed (the author test account was muted until 2026-11-20 16:21 for violating user terms); versions before 1.0.44 carry a HIGH BAN RISK, and the author accepts no liability. Adapts DSH kernel 0.2.2-rc.1. Cannot be installed alongside y-wi/dsh-deepseek-web.",
-   "descZh": "y-wi/dsh-deepseek-web 的 fork：1.0.44 起只保留悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板，已移除在 DSH 中直接选 DeepSeek Web 模型对话的功能；选中文字右键投送到网页端输入框的功能保留。在网页面板里用官方页面登录一次即可。⚠️ 已出现真实账号封禁案例（作者测试账号因违反用户规范被禁言至 2026-11-20 16:21）；1.0.44 之前版本有较高封号风险，作者不承担任何责任。适配 DSH 内核 0.2.2-rc.1。不能与 y-wi/dsh-deepseek-web 同装。"
+   "descEn": "A fork of y-wi/dsh-deepseek-web that keeps only the floating ball and sidebar shortcuts opening the official chat.deepseek.com web panel inside DSH. In-DSH chat by selecting a DeepSeek Web model was removed in 1.0.44; selected-text right-click still sends text into the web input after clearing it. Sign in once on the official page inside the panel. WARNING: a real account ban was observed (the author test account was muted until 2026-11-20 16:21 for violating user terms); versions before 1.0.44 carry a HIGH BAN RISK, and the author accepts no liability. Adapts DSH kernels 0.2.2-rc.x, 0.2.3-alpha.x and 0.3.0-alpha.1 (latest); engines.dsh covers 0.3.x since 1.0.47. Cannot be installed alongside y-wi/dsh-deepseek-web.",
+   "descZh": "y-wi/dsh-deepseek-web 的 fork：1.0.44 起只保留悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板，已移除在 DSH 中直接选 DeepSeek Web 模型对话的功能；选中文字右键投送到网页端输入框的功能保留。在网页面板里用官方页面登录一次即可。⚠️ 已出现真实账号封禁案例（作者测试账号因违反用户规范被禁言至 2026-11-20 16:21）；1.0.44 之前版本有较高封号风险，作者不承担任何责任。适配 DSH 内核 0.2.2-rc.x、0.2.3-alpha.x 与 0.3.0-alpha.1（最新；1.0.47 起 engines.dsh 覆盖 0.3.x）。不能与 y-wi/dsh-deepseek-web 同装。"
   },
   {
    "file": "loyalchiiina__dsh-font-enhancer.yml",
@@ -86911,6 +87271,26 @@
    "stars": null,
    "descEn": "Lists, deletes one-by-one and purges all billion-context session records from inside DSH, protecting sessions that are currently in use and masking API keys found in titles.",
    "descZh": "在 DSH 内列出、逐条删除与一键清空 billion-context 的会话记录，保护正在使用的会话，并对标题中出现的 API key 打码。"
+  },
+  {
+   "file": "luk-Henry__dsh-game-adventure.yml",
+   "name": "dsh-game-adventure",
+   "url": "https://github.com/luk-Henry/dsh-game-adventure",
+   "category": "fun",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A quiet ambient companion for the DSH side panel: a small door opens a world map where a character lives their own day beside yours, drawn only from tool names and timestamps, never from your conversations. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "侧边栏的安静陪伴插件：一扇小木门推开是一张世界地图，里面的人在你干活的时候过自己的日子；只读工具名和时间，不碰你的对话内容。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
+   "file": "luk-Henry__dsh-game-magic.yml",
+   "name": "dsh-game-magic",
+   "url": "https://github.com/luk-Henry/dsh-game-magic",
+   "category": "fun",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A side panel idle game where you run a medieval magic shop: restock the shelves, serve customers and upgrade the shop, with progress saved locally.",
+   "descZh": "侧边栏挂机经营小游戏：经营一间中世纪魔法商店，补货上架、接待客人、升级店铺，进度保存在本机。"
   },
   {
    "file": "Luke-Yong__dsh-plugin-project-management.yml",
@@ -88303,6 +88683,26 @@
    "descZh": "在侧边栏显示 DeepSeek 账户余额与当前峰谷时段，并按官方高峰/空闲价估算每个会话与每一轮的花费。"
   },
   {
+   "file": "LZ-jun__dsh-purge-changer.yml",
+   "name": "LZ-jun/dsh-purge-changer",
+   "url": "https://github.com/LZ-jun/dsh-purge-changer",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a purge agent preset whose persona takes over the system prompt, and copies any session with its full history into the mode you pick, replacing only the system prompt; the preset and the menu exist only while the plugin is installed.",
+   "descZh": "新增「破甲模式」预设（persona 独占 system prompt）；会话右键可把完整历史复制到任一模式，只替换 system prompt。预设与菜单都随插件安装出现、卸载消失。"
+  },
+  {
+   "file": "LZ-jun__dsh-session-porter.yml",
+   "name": "LZ-jun/dsh-session-porter",
+   "url": "https://github.com/LZ-jun/dsh-session-porter",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Exports the conversations you pick to a folder you choose (OneDrive works) and imports them back on another machine, with a per-session picker, an overwrite switch and a confirm dialog. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "一键把挑中的对话导出到你指定的目录（OneDrive 也行），换台电脑再一键导回来；支持逐个会话挑选、覆盖开关和确认弹窗。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "Lzcdebear__better-dsh-session-deletetool.yml",
    "name": "Lzcdebear/better-dsh-session-deletetool",
    "url": "https://github.com/Lzcdebear/better-dsh-session-deletetool",
@@ -89163,6 +89563,16 @@
    "descZh": "富文本笔记：支持图片、链接、符号、分类、背景、标题折叠与导出。"
   },
   {
+   "file": "Magica-Chen__dsh-herdr-plugin.yml",
+   "name": "Magica-Chen/dsh-herdr-plugin",
+   "url": "https://github.com/Magica-Chen/dsh-herdr-plugin",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Controls Herdr terminal panes and coding agents through herdr_* tools, with a dedicated Herdr session per conversation in the DSH sidebar, a live pane-and-agent Web panel, and a Herdr agent preset. Requires the Herdr CLI on Linux or macOS. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "通过 herdr_* 工具控制 Herdr 终端窗格和编程代理，在 DSH 侧栏为每个对话提供独立的 Herdr 会话，并附带实时窗格与代理 Web 面板及 Herdr 代理预设。需要在 Linux 或 macOS 上安装 Herdr CLI。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "magicbaobaoli__dsh-cleaner.yml",
    "name": "magicbaobaoli/dsh-cleaner",
    "url": "https://github.com/magicbaobaoli/dsh-cleaner",
@@ -89401,6 +89811,16 @@
    "stars": null,
    "descEn": "Organize DSH projects and conversations with nested virtual folders, colored tags, and tree-shaped search.",
    "descZh": "使用嵌套虚拟文件夹、彩色标签和树形搜索整理 DSH 项目与会话。"
+  },
+  {
+   "file": "Makerpol__dsh-power-monitor.yml",
+   "name": "Makerpol/dsh-power-monitor",
+   "url": "https://github.com/Makerpol/dsh-power-monitor",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Sidebar and panel views for people running LLMs locally: local power draw, energy use and electricity-cost estimates, per-session token usage converted at DeepSeek API list prices, and the savings of running locally instead of calling the API; the power figure is a CPU-occupancy-based estimate adjustable to the actual power supply. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "面向本地跑大模型的用户：侧边栏与主面板展示本机功耗、用电量与电费估算，会话 Token 用量按 DeepSeek API 刊例价换算等价费用，并对照得出本地运行相对调用 API 的节省额；功耗为基于 CPU 占用率的经验估算，可按实际电源规格调整。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "Makesupper__dsh-plugin-muyu.yml",
@@ -90949,8 +91369,8 @@
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "Adds an \"Improve prompt\" chip to the DSH composer: rewrites the draft with your configured model, previews a semantic diff, writes it back only after you confirm, keeps any /command or @file prefix intact, and can optionally read a few workspace files (read-only, listed in the panel). Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "在 DSH 输入框工具行加一枚「优化提示词」芯片：用你配置的模型改写草稿，按语义 diff 预览、确认后写回；`/` 命令与 `@文件` 前缀原样保留，可选只读少量工作区文件并在面板列出读了什么。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Adds an \"Improve prompt\" chip to the DSH composer: rewrites the draft with your configured model, previews a semantic diff, writes it back only after you confirm, keeps any /command or @file prefix intact, and can optionally read a few workspace files (read-only, listed in the panel).",
+   "descZh": "在 DSH 输入框工具行加一枚「优化提示词」芯片：用你配置的模型改写草稿，按语义 diff 预览、确认后写回；`/` 命令与 `@文件` 前缀原样保留，可选只读少量工作区文件并在面板列出读了什么。"
   },
   {
    "file": "measureer__dsh-overleaf-sync.yml",
@@ -91051,6 +91471,26 @@
    "stars": null,
    "descEn": "A draggable sticky note that counts today's and this month's earnings in real time from your work hours, with an optional photo, GIF or video background.",
    "descZh": "可拖动的桌面提示贴，按上下班时间实时计算今日与本月收入，支持照片、动图或短视频背景。"
+  },
+  {
+   "file": "MeiMuyi__dsh-conversation-highlighter.yml",
+   "name": "MeiMuyi/dsh-conversation-highlighter",
+   "url": "https://github.com/MeiMuyi/dsh-conversation-highlighter",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Mark selected text in settled conversation messages with a color fill or a wavy underline, keep marks per session, and search every mark from a sidebar panel.",
+   "descZh": "选中对话中已定稿消息里的文字，用颜色填充或波浪线标记；按会话保存，并在左侧栏搜索全部标记。"
+  },
+  {
+   "file": "MeiMuyi__dsh-taskbar-status-dots.yml",
+   "name": "MeiMuyi/dsh-taskbar-status-dots",
+   "url": "https://github.com/MeiMuyi/dsh-taskbar-status-dots",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A four-dot status capsule on the left end of the Windows taskbar while Harness runs: blue for working sessions, green for a turn that just completed, amber for waiting on your answer, red for a failed turn. It is click-through and exits with Harness.",
+   "descZh": "Harness 运行时在 Windows 任务栏左端常驻四圆点状态胶囊：蓝=有会话运行，绿=刚完成一轮，黄=等你确认，红=出错；鼠标可穿透，随 Harness 启停。"
   },
   {
    "file": "meisijiya__dsh-hindsight-memory.yml",
@@ -91709,8 +92149,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Heyang CloudDrive Studio (禾杨云盘工坊) — Zero-dependency pure Node.js ESM multi-cloud resource workbench and AI Agent cockpit (v1.1.1): compatible with DSH 0.2.2-rc.5+ Cordis webServer.register and exports[\"./client\"] with 28 rendered chat tools, Antigravity SEP-1865 MCP Apps, Stdio/Streamable HTTP MCP with 35 strict-schema tools, and a built-in 38-tool AI Agent including auto_monetize_pipeline; includes a zero-dependency bootstrapper (scripts/bootstrap-deps.mjs) for bundled or auto-fetched FFmpeg/rclone binaries and a Win64 full-portable green build; 50GB dual-mode cross-drive engine (50GB staging plus per-drive parallel queues with automatic zero-disk streaming fallback); 7/7 online drive support (Quark, Baidu, UC, Xunlei, Aliyun, China Mobile, and Google Drive via native OAuth 2.0 or rclone) with 12-level recursive inner-file indexing and fuzzy search; local wash-and-upload pipelines (ad cleanup, native ZIP, FFmpeg merging, hot-folder watcher, and 5-guard post-upload source deletion with concurrency lock); multi-hop custom HTML source aggregation (GBK and ASP %uXXXX), SyncPan multi-cloud library with dead-link healing and external hub sync, SWRR account pool with AES-256-GCM vault, loopback-only 4-layer Personal Isolation Vault, and 3 animated skins in dark and light modes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "禾杨云盘工坊（v1.1.1）— 零第三方依赖纯原生 Node.js ESM 多网盘资源聚合、50GB 双模智能跨盘与真 AI Agent 领航工作台：完整兼容 DSH 0.2.2-rc.5+ webServer.register 路由与 ./client 入口含 28 个对话流渲染工具、Antigravity SEP-1865 MCP Apps、Stdio 与 Streamable HTTP MCP 含 35 个严格 Schema 工具及内置 38 工具 AI Agent（含 auto_monetize_pipeline）；内置零依赖自动依赖自举器（scripts/bootstrap-deps.mjs）支持随包或一键补齐 FFmpeg/rclone 与 Win64 全内置免安装绿色版；50GB 双模跨盘引擎（默认 50GB 整包高速暂存与多盘独立并发队列，超阈值或低余量自动切零落盘内存流式直传）；支持夸克/百度/UC/迅雷/阿里/移动 6 大国内网盘与 Google Drive 原生 OAuth 2.0/rclone 7/7 在线解耦、12 层全层级递归内层检索与全盘模糊搜索、05 云盘管理历史文件一键建链入库与批量改名；通道 2 本地全品类洗白上传与五道防误删并发锁循环腾空间；支持个人资源站 GBK/ASP %uXXXX 自动编码与 3 跳搜盘、SyncPan 多盘资料库死链补链与外部聚合站同步、AES-256-GCM 加密保险箱、仅本机可用的物理四重私密隔离舱及三皮肤明暗双境动态画布。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Heyang CloudDrive Studio (禾杨云盘工坊) — Zero-dependency pure Node.js ESM multi-cloud resource workbench and AI Agent cockpit (v1.2.0): compatible with DSH 0.2.2-rc.5+ Cordis webServer.register and exports[\"./client\"] with 28/28 rendered chat tools and a slim 1.37 MB tarball, Antigravity SEP-1865 MCP Apps, Stdio/Streamable HTTP MCP with 35 strict-schema tools, and a built-in 38-tool AI Agent with strict user-selected model pinning (including auto_monetize_pipeline); adds Win11 zero-console native Win32 GUI launcher (HeyangPanLauncher.exe), owned cloud-drive cross-disk transfer, zero-traffic same-drive self-healing, generic PanBot SPA (/u/<uid>) auto-adapter with 20s probe timeout, 6 monetization weapons (Xunlei 4-char keyword guard, >800MB VIP hints, 8MB streaming ZipCrypto split-volume repackaging, prohibited short-drama & Xianyu copyright guards) plus a 9-platform promo studio, and idempotent library deduplication (scripts/dedupe-library.mjs); retains 50GB dual-mode cross-drive engine, 7/7 online drive support (Quark, Baidu, UC, Xunlei, Aliyun, China Mobile, and Google Drive via native OAuth 2.0 or rclone) with 12-level recursive inner-file indexing, local wash-and-upload pipelines with 5-guard post-upload deletion, SyncPan multi-cloud library, SWRR account pool with AES-256-GCM vault, loopback-only 4-layer Personal Isolation Vault, and 3 animated skins in dark and light modes. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "禾杨云盘工坊（v1.2.0）— 零第三方依赖纯原生 Node.js ESM 多网盘资源聚合、50GB 双模与自有网盘跨盘转存及真 AI Agent 领航工作台：完整兼容 DSH 0.2.2-rc.5+ webServer.register 路由与 ./client 入口含 28/28 完整对话流渲染卡片（插件包瘦身至 1.37 MB）、Antigravity SEP-1865 MCP Apps、Stdio 与 Streamable HTTP MCP 含 35 个严格 Schema 工具及内置 38 工具严格用户锁模 AI Agent（含 auto_monetize_pipeline）；新增 Win11 真零黑窗原生启动器（HeyangPanLauncher.exe）、自有网盘跨盘转存与 0 流量同盘自愈、通用 PanBot SPA（/u/<uid>）零硬编码自动适配（20s 稳态探测）、6 大变现利器（迅雷 4 字关键词防漏单拦、>800MB 高分成提示、8MB 流式 ZipCrypto 防吞分卷、违禁短剧与闲鱼版权双拦截）、9 大平台引流排版工坊与安全幂等资料库去重工具（scripts/dedupe-library.mjs）；保留 50GB 双模跨盘引擎、夸克/百度/UC/迅雷/阿里/移动 + Google Drive 原生 OAuth 2.0/rclone 7/7 在线解耦与 12 层递归内层检索、通道 2 洗白上传与五道防误删并发锁、SyncPan 多盘资料库、AES-256-GCM 加密保险箱、仅本机可用的物理四重私密隔离舱及三皮肤明暗双境动态画布。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "Merziller__prompt-fusion.yml",
@@ -92309,8 +92749,8 @@
    "category": "workflow",
    "downloads": null,
    "stars": null,
-   "descEn": "Beta: a project supervisor for DeepSeek Harness — standing rules plus a Web panel (three switches, dispatch modes) that splits a goal into parallel teammate dialogs, checks engineering baselines, interviews new-project requirements and protects beginners. The standing rules come from the repo kit installer, an optional separate step.",
-   "descZh": "测试中：DSH 项目主管——常驻规则 + 「主管」面板（三开关、派发模式），把目标拆成并行对话框，做工程底线自检、新项目需求追问与零基础保护。常驻规则由仓库的 kit 安装器另行写入工作区，是独立的可选步骤。"
+   "descEn": "A project supervisor (stable v1.2.0) for DeepSeek Harness — standing rules plus a Web panel (four-zone layout, collapsible zones, current-project bar, five switches, dispatch modes, read-only team card, four quick-action groups (seven copy buttons, kickoff auto-install) and auto-work queue card) that splits a goal into parallel subagent dialogs, checks engineering baselines, interviews new-project requirements, protects beginners, supports opt-in unattended auto work via a queue file (with an optional economical mode limited to DeepSeek off-peak hours), and ships a read-only environment doctor plus one-command verify and a handoff template. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "DSH 项目主管（正式版 v1.2.0）——常驻规则 + 「主管」面板（四分区布局、分区级折叠、当前项目条、五开关、派发模式、团队与任务只读卡、4 组 / 7 个快捷动作），把目标拆成并行对话框，做工程底线自检、新项目需求追问与零基础保护；可选开启默认关的无人值守自动工作，及其次级开关「更经济的自动化」（只在 DeepSeek 谷价时段推进自动工作）；另带只读环境体检、一键验收与交接单模板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "Midnight-1991__dsh-term-explainer.yml",
@@ -96029,8 +96469,8 @@
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "Connects WPS Lingxi (Kingsoft's AI office assistant) to DeepSeek Harness as a model provider: 14 real models, native tool calls, image input, three channels (HTTP agent, local app-server RPC, free text-only fallback) and daily auto check-in. Account export/import lets you sign in on devices without Edge/Chrome (Linux, macOS, DSH Go on Android) by exporting the credential on a desktop and importing it there. WARNING: this plugin calls Lingxi's private endpoints with your own WPS cookie. Kingsoft classifies that pattern as proxy/grey-market abuse and has banned real accounts for it (403000001 暂无使用权限), including the author's own, which was suspended 2026-12-01 and restored 2026-12-03. Install on a throwaway account only.",
-   "descZh": "把 WPS 灵犀（金山办公 AI 助手）接入 DeepSeek Harness：14 个真实模型、原生工具调用、图片输入、三条通道（HTTP agent / 本地 app-server RPC / 免费纯文本兜底）与每日自动签到。支持账号导出/导入——在没有 Edge/Chrome 的设备上（Linux、macOS、手机的 DSH Go），先在电脑上导出凭据，再到目标设备导入，不依赖扫码登录。⚠️ 风险提示：本插件会用你的 WPS Cookie 调用灵犀私有接口，金山已将这种模式判定为「反代等灰产手段」并封禁过真实账号（403000001 暂无使用权限），包括作者本人的账号——2026-12-01 触发封禁，12-03 恢复。请仅在无关紧要的小号上使用。"
+   "descEn": "Connects WPS Lingxi (Kingsoft's AI office assistant) to DeepSeek Harness as a model provider: 14 real models, native tool calls, image input, three channels (HTTP agent, local app-server RPC, free text-only fallback) and daily auto check-in. Multiple accounts: keep several WPS accounts side by side, switch between them without restarting, give each a custom note, and see per-account check-in status. Account export/import lets you sign in on devices without Edge/Chrome (Linux, macOS, DSH Go on Android) by exporting the credential on a desktop and importing it there. WARNING: this plugin calls Lingxi's private endpoints with your own WPS cookie. Kingsoft classifies that pattern as proxy/grey-market abuse and has banned real accounts for it (403000001 暂无使用权限), including the author's own, which was suspended 2026-12-01 and restored 2026-12-03. Install on a throwaway account only.",
+   "descZh": "把 WPS 灵犀（金山办公 AI 助手）接入 DeepSeek Harness：14 个真实模型、原生工具调用、图片输入、三条通道（HTTP agent / 本地 app-server RPC / 免费纯文本兜底）与每日自动签到。支持多账号：同时挂几个 WPS 账号、切换后下次请求即生效不用重启、每个账号可加自定义备注、签到状态按账号分别显示。支持账号导出/导入——在没有 Edge/Chrome 的设备上（Linux、macOS、手机的 DSH Go），先在电脑上导出凭据，再到目标设备导入，不依赖扫码登录。⚠️ 风险提示：本插件会用你的 WPS Cookie 调用灵犀私有接口，金山已将这种模式判定为「反代等灰产手段」并封禁过真实账号（403000001 暂无使用权限），包括作者本人的账号——2026-12-01 触发封禁，12-03 恢复。请仅在无关紧要的小号上使用。"
   },
   {
    "file": "mzjqwq__dsh-sidebar-expand-all.yml",
@@ -96441,6 +96881,16 @@
    "stars": null,
    "descEn": "One MCP tool surface over two Windows desktop-automation backends (dsh-computer-use-win and windows-mcp). Both must be installed first: dsh-computer-use-win as a DSH plugin, windows-mcp via uv tool install windows-mcp --python 3.14, then run the bundled scripts/patch-backend.mjs once (it rewrites the local windows-mcp source; without it screenshot/read_webpage/launch_app fail) and disable the standalone wincu mount. It merges their 44 tools into 29 by dropping 10 duplicates, 4 dangerous ones (PowerShell, Registry, FileSystem, Process) and 1 tool-management entry, and blocks dangerous calls before forwarding through a reversibility-graded guard.",
    "descZh": "把两个需自行安装的 Windows 桌面自动化后端（dsh-computer-use-win 插件 + 用 uv 装的 windows-mcp，Python 3.14）合成一个 MCP 工具面：装完还要跑一次随包的 scripts/patch-backend.mjs 改写本机 windows-mcp 源码（不跑则 screenshot/read_webpage/launch_app 会失败），并在 profile 里禁用单独挂载的 wincu。44 个后端工具去重为 29 个（去掉 10 个重复、4 个危险工具 PowerShell/Registry/FileSystem/Process、1 个工具管理入口），并在转发前用按可逆性分级的守卫拦截危险调用。"
+  },
+  {
+   "file": "nalou1__dsh-token-slimmer.yml",
+   "name": "nalou1/dsh-token-slimmer",
+   "url": "https://github.com/nalou1/dsh-token-slimmer",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Reversibly slims oversized tool outputs (compress + dedupe + expand + stats) to cut token spend without losing information. Long plain-text results are elided toward a clean head/tail/stride window and restored byte-for-byte via a save_token_expand tool.",
+   "descZh": "可逆地为 DeepSeek Harness 的巨型工具输出瘦身（压缩 + 去重 + 展开 + 统计），在不丢失信息的前提下节约 token。长文本结果被收敛成保留首部/尾部/等距采样窗口的精简预览，通过 save_token_expand 工具逐字节还原原文。"
   },
   {
    "file": "namei2001__dsh-redmark.yml",
@@ -97503,6 +97953,16 @@
    "descZh": "给已安装的 DSH 插件文件打本地补丁，插件更新覆盖后自动重新打上。"
   },
   {
+   "file": "NEWJO123__dsh-deskpet-xiaoyu.yml",
+   "name": "NEWJO123/dsh-deskpet-xiaoyu",
+   "url": "https://github.com/NEWJO123/dsh-deskpet-xiaoyu",
+   "category": "fun",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A Windows desktop pet for DeepSeek Harness: a topmost transparent window with a built-in Xiaoyu sprite, click and feed interactions, lip-synced voice, danmaku, MBTI personas, a diary, and optional game and movie companionship. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "DeepSeek Harness 的 Windows 桌宠：置顶透明窗口，内置小小鱼形象，支持点击/喂饭互动、语音口型、弹幕、MBTI 人格、日记，以及可选的游戏与电影陪伴。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "NEWJO123__dsh-douyin-scroll.yml",
    "name": "NEWJO123/dsh-douyin-scroll",
    "url": "https://github.com/NEWJO123/dsh-douyin-scroll",
@@ -98563,6 +99023,16 @@
    "descZh": "在会话顶栏显示 dsh-remote 所连服务器还有几张空闲显卡，右侧边栏面板展示每张卡的利用率、显存、温度与占用用户，并提供返回同一快照的 remote_gpu 工具。"
   },
   {
+   "file": "no-Lord__dsh-github-console.yml",
+   "name": "no-Lord/dsh-github-console",
+   "url": "https://github.com/no-Lord/dsh-github-console",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A GitHub console in the DSH right sidebar for repos, issues, pull requests, file browsing, global search and notifications. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "DSH 右侧栏的 GitHub 控制台，支持仓库/Issue/PR、文件浏览、全站搜索与通知。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "No-ni__billion-context-patched.yml",
    "name": "No-ni/billion-context-patched",
    "url": "https://github.com/No-ni/billion-context-patched",
@@ -99213,9 +99683,9 @@
    "descZh": "实时技能提供器：把 60+ 个其他 Agent（Claude Code、Codex、Cursor、Gemini CLI、Copilot）的技能目录、Claude Code 插件市场以及任意 git 技能仓库中的技能接入 dsh 目录，零拷贝零软链接；自动去重、修复 frontmatter、处理同名冲突，并附带 CLI（list、add、sync、doctor）。"
   },
   {
-   "file": "nothing-to-say-oh__game_hot_update.yml",
-   "name": "nothing-to-say-oh/game_hot_update",
-   "url": "https://github.com/nothing-to-say-oh/game_hot_update",
+   "file": "nothing-to-say-oh__dsh-winbg.yml",
+   "name": "nothing-to-say-oh/dsh-winbg",
+   "url": "https://github.com/nothing-to-say-oh/dsh-winbg",
    "category": "tools",
    "downloads": null,
    "stars": null,
@@ -105823,6 +106293,16 @@
    "descZh": "右侧栏开发工作台：多标签代码编辑器，支持 Go、Rust、TypeScript 与 Python 的 LSP 补全、重命名、快速修复与内联提示，并提供语义着色、Go/Rust 任务运行、Git 审阅与接口调试。"
   },
   {
+   "file": "pscly__dsh-api.yml",
+   "name": "pscly/dsh-api",
+   "url": "https://github.com/pscly/dsh-api",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "AI gateway for DSH: one site sign-in turns any New API (new-api, newapi) relay into a native model source, issuing a working token and importing models with prices and context windows, with quota, usage, recharge and diagnostics in one panel. Also listed as dsh-api, dsh-apis or dshapi. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "AI 网关：一次站点登录就把任意 New API（new-api / newapi）中转站接成 DSH 的原生模型入口，自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏。搜索 dsh-api / dsh-apis / dshapi 都能找到本插件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "pscly__dsh-sub2api.yml",
    "name": "pscly/dsh-sub2api",
    "url": "https://github.com/pscly/dsh-sub2api",
@@ -106203,6 +106683,16 @@
    "descZh": "面向 DSH Web GUI 的 AI 生图与生视频插件：文生图/图生图按渠道配置模型目录，并按模型族适配请求协议（gpt-image、Grok Imagine、Nano Banana、Seedream、GLM-Image、Qwen-Image、MiniMax image-01、DALL-E 3），提供侧边栏生图工作台、带节点工作流的无限画布、文件预览与画布技能，以及提示词模板库；生视频侧含文生视频、图生视频、首尾帧与多参考图模式，走异步提交/轮询/下载链路，另有宿主侧视频工具、画布视频节点，并可用本机 ffmpeg 把两个以上视频节点拼接成一个 MP4。"
   },
   {
+   "file": "q2560080107__auto-effort.yml",
+   "name": "q2560080107/auto-effort",
+   "url": "https://github.com/q2560080107/auto-effort",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Auto-tunes the reasoning effort of DSH subagents: each subagent's task text is scored and mapped to off/minimal/low/medium/high/xhigh/max, with output caps (answer-only keyed to low), task-type caps (research/review keyed to high), fork/resume down-only safety, configurable thresholds, per-decision signal explainability, persisted decisions across reloads, a load-time self-check and a silent health loop. Main sessions are never touched.",
+   "descZh": "自动调节 DSH 子代理的推理强度：按任务书难度打分并映射到 off/minimal/low/medium/high/xhigh/max，含输出约束（只要答案→low）、任务类型封顶（调研/评审→high）、fork/续跑只降不升、可配阈值、逐条信号可解释、热重载不丢状态、加载自检与静默健康巡检；主会话完全不受影响。"
+  },
+  {
    "file": "q2560080107__dsh-hot-routes.yml",
    "name": "q2560080107/dsh-hot-routes",
    "url": "https://github.com/q2560080107/dsh-hot-routes",
@@ -106549,8 +107039,8 @@
    "category": "skill",
    "downloads": null,
    "stars": null,
-   "descEn": "Browses the skills installed on a DeepSeek Harness profile in a sidebar panel with category filters, and starts a new chat with any skill already invoked. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "在侧边栏查看已安装的全部 skill，按用途分类筛选，并可一键新开会话直接使用该 skill。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Browses the skills installed on a DeepSeek Harness profile in a sidebar panel with category filters, and starts a new chat with any skill already invoked.",
+   "descZh": "在侧边栏查看已安装的全部 skill，按用途分类筛选，并可一键新开会话直接使用该 skill。"
   },
   {
    "file": "Qiao-Fang__dsh-chinese-thinking-mode.yml",
@@ -106769,8 +107259,8 @@
    "category": "voice",
    "downloads": null,
    "stars": null,
-   "descEn": "Continuous voice conversation for DSH: auto sentence splitting, a 2-second confirm window before sending, and spoken replies you can interrupt by speaking. Speech is recognised by DSH's own speech service by default (a local Whisper bridge or an OpenAI-compatible endpoint can be set instead), the recognised text is corrected by a DSH model call, and replies are read aloud through Microsoft Edge's online text-to-speech service, so reply text is sent to Microsoft. A daily check of PyPI and Hugging Face for faster-whisper updates is on by default; settings and any API keys are stored in plain text in ~/.dsh/voice-tutor-config.json. Its /voice-tutor routes require an authenticated DSH session (admission is checked per request), API keys are never returned, and applying an update needs a one-time confirmation token.",
-   "descZh": "DSH 连续语音对话：自动断句、发送前 2 秒确认窗口、回复朗读且开口即打断。默认用 DSH 自带的语音识别（可在设置里改接本机 Whisper 桥或 OpenAI 兼容接口），识别结果再用 DSH 模型纠错一次；回复经微软 Edge 的在线朗读服务合成，回复文字会发给微软。默认每天检查一次 PyPI 与 Hugging Face 上的 faster-whisper 更新；设置与 API Key 明文存放在 ~/.dsh/voice-tutor-config.json。/voice-tutor 路由逐个请求做准入校验（需要已登录的 DSH 会话），API Key 不回传原文，执行更新需要一次性确认 token。"
+   "descEn": "Continuous voice conversation for DSH: auto sentence splitting, a 2-second confirm window before sending, and spoken replies you can interrupt by speaking. Speech is recognised by DSH's own speech service by default (a local Whisper bridge or an OpenAI-compatible endpoint can be set instead), the recognised text is corrected by a DSH model call, and replies are read aloud through Microsoft Edge's online text-to-speech service, so reply text is sent to Microsoft; if that endpoint fails the browser's own speech synthesis is used instead. Six languages are offered by default and the recognition language can be pinned to one, so short replies stay in the right language. A daily check of PyPI and Hugging Face for faster-whisper updates is on by default; settings and any API keys are stored in plain text in ~/.dsh/voice-tutor-config.json. Its /voice-tutor routes require an authenticated DSH session (admission is checked per request), API keys are never returned, and applying an update needs a one-time confirmation token.",
+   "descZh": "DSH 连续语音对话：自动断句、发送前 2 秒确认窗口、回复朗读且开口即打断。默认用 DSH 自带的语音识别（可在设置里改接本机 Whisper 桥或 OpenAI 兼容接口），识别结果再用 DSH 模型纠错一次；回复经微软 Edge 的在线朗读服务合成，回复文字会发给微软（该端点失败时改用浏览器自带的朗读）。默认提供 6 种语言，并可把识别语言固定为其中一种，短句不会被判成别的语言。默认每天检查一次 PyPI 与 Hugging Face 上的 faster-whisper 更新；设置与 API Key 明文存放在 ~/.dsh/voice-tutor-config.json。/voice-tutor 路由逐个请求做准入校验（需要已登录的 DSH 会话），API Key 不回传原文，执行更新需要一次性确认 token。"
   },
   {
    "file": "qing-gu-web__dsh-prompt-expansion.yml",
@@ -108423,6 +108913,36 @@
    "descZh": "流程锻造——在侧边面板编排多步骤提示词工作流，支持自检门禁、引擎执行的跳转规则、主对话 AI 逐步执行与实时运行面板。"
   },
   {
+   "file": "r56661828-cloud__dsh-auth-refresh.yml",
+   "name": "r56661828-cloud/dsh-auth-refresh",
+   "url": "https://github.com/r56661828-cloud/dsh-auth-refresh",
+   "category": "security",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Catches expired-login navigations in the DSH Web UI with a Service Worker and reconnects with one click or automatically in the background; the refresh request is only accepted on the loopback address and no token is stored or displayed. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "用 Service Worker 接住 DSH Web UI 的过期登录：一次点击或后台自动续期，续期请求只接受回环地址，不存储也不显示任何令牌。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
+   "file": "r56661828-cloud__dsh-updater.yml",
+   "name": "r56661828-cloud/dsh-updater",
+   "url": "https://github.com/r56661828-cloud/dsh-updater",
+   "category": "dev",
+   "downloads": null,
+   "stars": null,
+   "descEn": "In-app updater for DSH that checks the latest channel every three hours, runs the install in a detached systemd scope so a restart cannot kill it, walks through backup, install, verify and restart steps, then runs an eight-point self-check (Linux with user systemd only). Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在 DSH 里完成 DSH 自己的升级：每 3 小时检查一次 latest 频道，安装放进独立的 systemd scope，重启杀不掉它；分步走备份、安装、核对、重启，升级后跑八项自检（仅支持 Linux + user systemd）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
+   "file": "r56661828-cloud__dsh-workspace-radar.yml",
+   "name": "r56661828-cloud/dsh-workspace-radar",
+   "url": "https://github.com/r56661828-cloud/dsh-workspace-radar",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a session radar entry to the DSH Web sidebar that opens a panel of sessions grouped by workspace, with running, unread and awaiting-confirmation cards that filter the list, plus a state-driven notification card for each session; unread marks are kept by the host so they agree across browsers. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在 DSH Web 侧栏加一个「会话雷达」入口，点开是按工作区分组的会话面板，进行中、未读、待确认三张状态卡可作筛选，另有每个会话一条、随状态出现和消失的通知卡；未读标记由 Host 保存，跨浏览器一致。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "Rabbit-bot-No-002__dsh-chat-avatar.yml",
    "name": "Rabbit-bot-No-002/dsh-chat-avatar",
    "url": "https://github.com/Rabbit-bot-No-002/dsh-chat-avatar",
@@ -108669,8 +109189,8 @@
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "Second-model review for DSH: the advisor model reads the full conversation plus tool-call arguments and returns written advice only, with no tools and no write access. It runs in three modes (gate before delivery, consult on hard problems, periodic self-review), redacts paths, emails and long identifiers before every request, and can ask for a per-call confirmation preview.",
-   "descZh": "DSH 的第二模型复核：顾问模型只读完整对话与工具调用参数，只返回书面建议，没有工具也没有写入权限。支持三档模式（节点把关、疑难会诊、定时巡检），每次请求前脱敏路径、邮箱与长编号，并可开启逐次确认预览。"
+   "descEn": "Second-model review for DSH: the advisor model reads the full conversation plus tool-call arguments and returns written advice only, with no tools and no write access. It runs in three modes (gate before delivery, consult on hard problems, periodic self-review), redacts paths, emails and long identifiers before every request, and can ask for a per-call confirmation preview. Since 0.9.0 every failure is visible (rate-limited / 5xx / timeout / unavailable route / unparsable / truncated / cancelled), a configurable fallback route is retried once, the review row can be ignored explicitly, privacy tiers can drop tool output entirely, and every truncation is declared instead of silently cutting the tail.",
+   "descZh": "DSH 的第二模型复核：顾问模型只读完整对话与工具调用参数，只返回书面建议，没有工具也没有写入权限。支持三档模式（节点把关、疑难会诊、定时巡检），每次请求前脱敏路径、邮箱与长编号，并可开启逐次确认预览。0.9.0 起所有失败都可见（限流 / 5xx / 超时 / 路由不可用 / 输出无法解析 / 输出被截断 / 取消），可配置降级路由重试一次，审阅行可显式忽略，隐私档位可完全不发工具输出，所有截断都会明说而不是静默切尾。"
   },
   {
    "file": "RAK7S__dsh-task-tree.yml",
@@ -109909,8 +110429,8 @@
    "category": "vision",
    "downloads": null,
    "stars": null,
-   "descEn": "Screenshot tool for the composer: drag a rectangle on any monitor (a borderless PowerShell layer on Windows, so nothing is frozen) and the PNG is attached as a normal image, waiting to be sent. The card above the composer offers three prompt buttons — read the text, translate it, or describe the image — and binds Ctrl+Shift+S by default, rebindable under Settings → Shortcuts.",
-   "descZh": "输入框截图工具：在任意显示器上拖选一块区域（Windows 用一层无边框 PowerShell 窗口，截图过程中屏幕不冻结），PNG 作为普通图片附件进入输入框、等你发送。输入框上方的卡片提供「识别文字 / 翻译 / 描述内容」三个提示词按钮，默认快捷键 Ctrl+Shift+S，可在「设置 → 快捷键」里改。"
+   "descEn": "Screenshot plugin for DeepSeek Harness (DSH): drag a rectangle on any monitor and the PNG lands in the composer as a normal attachment. The card above it offers three prompt buttons — read the text, translate it, or describe the picture — and nothing is sent until you say so. Ctrl+Shift+S by default, rebindable under Settings → Shortcuts.",
+   "descZh": "输入框截图插件：在任意显示器上拖选一块区域，PNG 作为普通图片附件进入输入框、等你发送。输入框上方的卡片提供「识别文字 / 翻译 / 描述内容」三个提示词按钮，只填提示词、不会自动发送；默认快捷键 Ctrl+Shift+S，可在「设置 → 快捷键」里改。"
   },
   {
    "file": "reisen-ww__dsh-bonk-pet.yml",
@@ -110081,6 +110601,16 @@
    "stars": null,
    "descEn": "Inline-edit and recall your own user messages in dsh web — lazily and seamlessly, with a version pager and per-session draft persistence.",
    "descZh": "在 dsh web 中内联编辑与撤回自己的消息——惰性、无痕，带版本翻页器与会话级草稿持久化。"
+  },
+  {
+   "file": "Renzishi__dsh-ssh-tunnel-manager.yml",
+   "name": "Renzishi/dsh-ssh-tunnel-manager",
+   "url": "https://github.com/Renzishi/dsh-ssh-tunnel-manager",
+   "category": "remote",
+   "downloads": null,
+   "stars": null,
+   "descEn": "General-purpose SSH tunnel manager: tunnel lifecycle follows DSH — auto-connects when DSH starts, disconnects when it shuts down, and each connection can be individually enabled or disabled; supports -L/-R/SOCKS5 forwards, jump chains, key/password auth, host-key pinning, fully configurable connections and forward rules, and exponential-backoff reconnect.",
+   "descZh": "通用 SSH 隧道管理器：隧道生命周期伴随 DSH——DSH 启动时自动连接、关闭时自动断开，每条连接可单独启用或停用；支持 -L/-R/SOCKS5 转发、跳板链、密钥/密码认证、主机密钥固定，连接与转发规则均可配置，断线后指数退避自动重连。"
   },
   {
    "file": "reoanrudo__dsh-usage-panel--bundle.yml",
@@ -110331,6 +110861,16 @@
    "stars": null,
    "descEn": "An AI fish pond: fish with personas and five stats talk among themselves on a topic you feed them, grow relations and cards, and each pond has a 6-digit code so you can send a fish to a remote pond through a relay with signed envelopes, a five-gate visitor ACL and prompt-injection filtering. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
    "descZh": "一个只有 AI 的鱼塘：鱼有鱼设、五维、关系网和鱼设卡，喂一个话题它们就自己聊起来；每塘有 6 位塘号，配一个中转站就能派鱼去别人的塘串门（签名信封、五道门禁、访客提示词清洗），还能给鱼换皮肤、装行囊、点水面投喂。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+  },
+  {
+   "file": "Rheasilvia__dsh-swarmbeat.yml",
+   "name": "Rheasilvia/dsh-swarmbeat",
+   "url": "https://github.com/Rheasilvia/dsh-swarmbeat",
+   "category": "workflow",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Coordinate multiple agents via /beat with a shared message board, targeted @mention wake-up, and handoff graph replay.",
+   "descZh": "通过 /beat 协调多个智能体，提供共享消息板、定向 @ 提及唤醒与交接关系图回放。"
   },
   {
    "file": "rhl88__dsh-session-delete.yml",
@@ -113089,8 +113629,8 @@
    "category": "usage",
    "downloads": null,
    "stars": null,
-   "descEn": "Projects oversized tool receipts (read, grep, glob, bash, ssh) to a head/tail view with a spill locator for the full text, and can run read-only calls whose arguments are literally derivable from the previous receipt without a model round trip. Shadow-first by default — it records before it changes anything — with measured savings and stable degradation codes in `boost status`, a settings page for workspace scope and the shadow/projection switches, and optional receipt distillation that is off by default. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "把 read、grep、glob、bash、ssh 的超大工具回执投影成头尾视图并附全文的 spill 定位符；参数能从上一条回执逐字推导出来的只读调用，可以不再走一次模型往返。默认影子优先——先记账再改动——`boost status` 给出实测节省与稳定降级码，设置页管理作用域与影子/投影开关，回执蒸馏可选且默认关闭。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+   "descEn": "Projects oversized tool receipts (read, grep, glob, bash, ssh) to a head/tail view with a spill locator for the full text, and can run read-only calls whose arguments are literally derivable from the previous receipt without a model round trip. Shadow-first by default — it records before it changes anything — with measured savings and stable degradation codes in `boost status`, a settings page for workspace scope and the shadow/projection switches, and optional receipt distillation that is off by default. Its HTTP routes go through the host's access check (0.3.x authenticates them before the handler) and a same-origin fence, so what they admit depends on whether the host has authentication enabled.",
+   "descZh": "把 read、grep、glob、bash、ssh 的超大工具回执投影成头尾视图并附全文的 spill 定位符；参数能从上一条回执逐字推导出来的只读调用，可以不再走一次模型往返。默认影子优先——先记账再改动——`boost status` 给出实测节省与稳定降级码，设置页管理作用域与影子/投影开关，回执蒸馏可选且默认关闭。它的 HTTP 路由走宿主的访问检查（0.3.x 由宿主在 handler 之前鉴权），并带同源栅栏；实际拦得住什么取决于宿主是否开启鉴权。"
   },
   {
    "file": "SAXEM1997__dsh-cherry-bridge.yml",
@@ -114381,6 +114921,16 @@
    "stars": null,
    "descEn": "A DSH study workbench with a major-agnostic core: five right-sidebar panels, 15 feature toggles, local study ledgers, seven study skills and an AI tutor entry; the built-in control-theory pack is a replaceable example.",
    "descZh": "面向任意专业的 DSH 学习工作台：通用核心提供五个右侧栏面板、15 个功能开关、本地学习台账、7 个学习技能与 AI 家教入口，内置控制专业包作为可替换示例。"
+  },
+  {
+   "file": "shalom-lab__dsh-rcoder-ggplot.yml",
+   "name": "shalom-lab/dsh-rcoder-ggplot",
+   "url": "https://github.com/shalom-lab/dsh-rcoder-ggplot",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Recreate research figures or plot your own data in local R using AI-generated code and packages such as ggplot2. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "用 AI 生成 R 代码，借助本地 R 的 ggplot2 等绘图包复刻科研图表，或用自己的数据绘图。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "shamanjin__dsh-image-studio.yml",
@@ -115749,8 +116299,8 @@
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "Doubao web reverse-proxy and daily check-in for DeepSeek Harness as three agent tools: `doubao_chat` (OpenAI-shaped responses with simulated tool-call bridging), `doubao_checkin` (clicks the real daily sign-in button in the Doubao desktop client UI, 200 credits a day and 400 on Monday) and `doubao_status` (read-only health check). All signing is borrowed from the logged-in desktop client over CDP - the plugin never reimplements `a_bogus`, never stores credentials and never launches a browser. Ships refusal detection for Doubao moderation, host-injection stripping, a 32K prompt budget, turn pacing and a risk-control circuit breaker. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "把豆包网页端反代成 DeepSeek Harness 的三个 Agent 工具：`doubao_chat`（OpenAI 形状返回，工具调用走文本桥）、`doubao_checkin`（CDP 点击豆包桌面客户端里的真实签到按钮，平日 200 额度、周一 400）与 `doubao_status`（只读体检）。签名全部借本机已登录客户端完成——不复刻 a_bogus、不存凭据、不起浏览器。内置审核拦截识别、宿主注入剥离、32K prompt 预算、轮次限速与风控熔断。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+   "descEn": "Zero-dependency Doubao LLM provider and multimodal plugin for DeepSeek Harness: registers 15 Doubao models plus `doubao-smart` cost-aware routing, configurable context-window presets, watermark-free Seedream image and Seedance video generation with inline Range-206 playback, 8-mode `doubao_vision` OCR/analysis, multi-account failover, daily check-in, one-click Doctor diagnostics, optional local OpenAI/Anthropic/MCP gateway, and optional Meta Muse OAuth direct-API support. Stores credentials locally under `~/.dsh/doubao-signin/` (DPAPI on Windows) and guards all plugin HTTP routes with DSH `connection.requestRejection` plus loopback Host/Origin/Sec-Fetch-Site checks.",
+   "descZh": "零依赖 DeepSeek Harness 豆包模型与多模态插件：注册 15 个豆包模型与 `doubao-smart` 省流路由、可调上下文窗口档位、Seedream/Seedance 无水印生图生视频与聊天内联 Range-206 播放、8 模式 `doubao_vision` 视觉识图、多账号池容灾、每日签到与一键体检 Doctor，并可选开启本机 OpenAI/Anthropic/MCP 网关及 Meta Muse OAuth 纯模型直连。凭据仅存于本机 `~/.dsh/doubao-signin/`（Windows 走 DPAPI 保护），全部插件 HTTP 路由均强制校验 DSH `connection.requestRejection` 与本机回环 Host/Origin/Sec-Fetch-Site。"
   },
   {
    "file": "shuanzhe__dsh-turn-hard-delete.yml",
@@ -117559,8 +118109,8 @@
    "category": "skill",
    "downloads": null,
    "stars": null,
-   "descEn": "Adds a DSH skill that interviews you about a plan or design. It shows the decision tree, asks the next 3-4 independent decisions as one batch of multiple-choice questions, looks up what the codebase can answer instead of asking, stops on an explicit condition, and hands back a decision record you can save to a file. It ships no runtime plugin code and no dependencies - one patch row points the shipped skill-filesystem provider at its SKILL.md, and the bundle declares the DSH versions it supports. Trigger it with \"grill me\" or /grill-me.",
-   "descZh": "把 grill-me 追问技能打包成 DSH bundle。它先亮出决策树，一次问 3–4 个彼此独立的待定事项，能自己查的不问，满足明确的停止条件就收尾，并输出一份可落盘的决策记录。纯 bundle，不含运行时插件代码与依赖，只插一行技能 provider，并声明支持的 DSH 版本。说“grill me”或输入 /grill-me 即可触发。"
+   "descEn": "Adds a DSH skill that interviews you about a plan or design. It shows the decision tree, asks the next 3-4 independent decisions as one batch of multiple-choice questions, looks up what the codebase can answer instead of asking, stops on an explicit condition, and hands back a decision record you can save to a file. One small Host plugin with no dependencies registers the skill from its SKILL.md, and the bundle declares the DSH versions it supports. Trigger it with \"grill me\" or /grill-me.",
+   "descZh": "把 grill-me 追问技能打包成 DSH bundle。它先亮出决策树，一次问 3–4 个彼此独立的待定事项，能自己查的不问，满足明确的停止条件就收尾，并输出一份可落盘的决策记录。一个零依赖的小 Host 插件把 SKILL.md 注册成技能，并声明支持的 DSH 版本。说“grill me”或输入 /grill-me 即可触发。"
   },
   {
    "file": "SLZ2025__dsh-del-chat.yml",
@@ -117669,8 +118219,8 @@
    "category": "voice",
    "downloads": null,
    "stars": null,
-   "descEn": "Realtime system-audio translation subtitles for DeepSeek Harness (Windows): on-device speech recognition, streaming LLM translation, and a draggable always-on-top subtitle window. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "DeepSeek Harness 实时系统声音翻译字幕（Windows）：本机语音识别、流式 LLM 翻译、可拖动置顶字幕窗。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Realtime system-audio translation subtitles for DeepSeek Harness (Windows): on-device speech recognition, streaming LLM translation, and a draggable always-on-top subtitle window.",
+   "descZh": "DeepSeek Harness 实时系统声音翻译字幕（Windows）：本机语音识别、流式 LLM 翻译、可拖动置顶字幕窗。"
   },
   {
    "file": "Smith-yue__harness-plugin.yml",
@@ -118209,8 +118759,8 @@
    "category": "dev",
    "downloads": null,
    "stars": null,
-   "descEn": "Twenty-one headless tools for agent-driven Unreal Engine C++ work, covering structured builds, symbol navigation, engine API lookup, structural edits, Blueprint and data-asset export, and automation verification, with no editor left open.",
-   "descZh": "让智能体在不开编辑器的情况下读写虚幻工程的 21 个工具：结构化编译诊断、符号导航与引擎 API 查询、结构化 C++ 编辑、蓝图与数据资产导出、无头自动化验证。"
+   "descEn": "Twenty-six offline-first tools for agent-driven Unreal Engine work, covering structured builds and engine-busy detection, C++ and Blueprint inspection, engine API lookup, data-asset and UMG export, offline asset and plugin discovery, and safe editor process control.",
+   "descZh": "26 个离线优先的虚幻引擎智能体工具：结构化编译与引擎占用检测、C++ 与蓝图检查、引擎 API 查询、数据资产与 UMG 导出、离线资产与插件发现，以及安全的编辑器进程管理。"
   },
   {
    "file": "Somnus678__dsh-input-assistant.yml",
@@ -118901,6 +119451,16 @@
    "stars": null,
    "descEn": "Connect a local Obsidian vault to DeepSeek Harness: local Markdown indexing with keyword search by default and optional hybrid or semantic search through `obsidian_*` agent tools (hybrid and semantic need an OpenAI-compatible or Ollama embedding endpoint); agent access is off until you enable the conversation switch, and note writing is approval-gated, undoable and proposal-first; the index and vectors stay on your machine.",
    "descZh": "把本地 Obsidian 知识库接入 DeepSeek Harness：本地 Markdown 索引，默认关键词检索，配置 OpenAI 兼容或 Ollama 的 Embedding 接口后可用混合与语义检索；obsidian_* 工具默认拒绝 agent 访问，需在首页打开会话开关；笔记写入为需人工批准、可撤销的「先提案后写入」；索引与向量均留在本机。"
+  },
+  {
+   "file": "spark779988__gleam-dsh.yml",
+   "name": "spark779988/gleam-dsh",
+   "url": "https://github.com/spark779988/gleam-dsh",
+   "category": "workflow",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Today's goals, a full-day schedule, history, review statistics and journals in one slide-out panel, plus a daily_tasks tool for the agent, with all data kept in local Domain Storage. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "会话标题旁的抽屉：今日目标、全天日程、历史、复盘统计与日/周/月/年日志，并给助手一个 daily_tasks 工具；数据只存在本地 Domain Storage。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "SparkforDream__dsh-powertoys.yml",
@@ -120759,8 +121319,8 @@
    "category": "agi",
    "downloads": null,
    "stars": null,
-   "descEn": "Wenyuan Pavilion is a community-built AI team workbench for DeepSeek Harness. Start with a blueprint and a real work sample, then enable PMO automation to confirm draft readiness and expand the team based on trial evidence. Track tasks, independent reviews, and delivery evidence on the project board, and import complete skill packages. Share your workflows and feedback in GitHub Issues, or contribute skills, role presets, team templates, and code through pull requests. See the README for desktop and web installation.",
-   "descZh": "文渊阁是社区共建的 DeepSeek Harness AI 团队工作台。用蓝图和真实样本启动试跑，开启 PMO 自动后，可按实测证据确认草稿可用并推进扩编。看板集中跟踪任务、独立验收和交付证据，也支持直接导入技能包。欢迎在 Issue 分享使用场景和反馈，通过 PR 贡献技能、人才配置、团队模板或代码。安装请按 README 选择 desktop 或 web。"
+   "descEn": "Wenyuan Pavilion is a community-built AI team workbench for DeepSeek Harness. Start with a blueprint and a real work sample, then enable PMO automation to confirm draft readiness and expand the team based on trial evidence. Track tasks, independent reviews, and delivery evidence on the project board, and import complete skill packages. In ordinary chats, press Tab to accept a suggested next message based on your previous requests, their public replies, and the project rules. Share your workflows and feedback in GitHub Issues, or contribute skills, role presets, team templates, and code through pull requests. See the README for desktop and web installation.",
+   "descZh": "文渊阁是社区共建的 DeepSeek Harness AI 团队工作台。用蓝图和真实样本启动试跑，开启 PMO 自动后，可按实测证据确认草稿可用并推进扩编。看板集中跟踪任务、独立验收和交付证据，也支持直接导入技能包。普通会话会结合历次用户输入、各自的末条公开汇报和项目规则给出下一步建议，按 Tab 即可填入草稿。欢迎在 Issue 分享使用场景和反馈，通过 PR 贡献技能、人才配置、团队模板或代码。安装请按 README 选择 desktop 或 web。"
   },
   {
    "file": "suifei__dsh-market-lens.yml",
@@ -120851,6 +121411,16 @@
    "stars": null,
    "descEn": "Local billing dashboard for DSH model calls: multi-platform provider/model breakdowns of calls, tokens and spend, peak/off-peak pricing, manual CSV price import with peak windows, official-bill reconciliation, and HTML/PDF/CSV export.",
    "descZh": "DSH 本地计费面板：多平台、按平台/模型明细汇总调用次数、token 与花费，支持峰谷/阶梯计价、CSV 人工导入价格（含峰时窗口）、官方账单对齐，以及 HTML/PDF/CSV 导出。"
+  },
+  {
+   "file": "Suliveon__dsh-stock-watchlist.yml",
+   "name": "Suliveon/dsh-stock-watchlist",
+   "url": "https://github.com/Suliveon/dsh-stock-watchlist",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a Stocks entry to the DSH desktop sidebar that opens a watchlist of A-share quotes with multi-source fallback and automatic refresh. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在 DSH 桌面侧边栏添加股票入口，点击打开自选股行情面板，支持多源降级与自动刷新。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "Sumcam-L__dsh-big-coming.yml",
@@ -122993,6 +123563,16 @@
    "descZh": "会话散落在不同工作区，重要内容不好找？全局置顶把你选中的会话集中到侧边栏顶部，支持拖拽排序和清晰的插入位置提示，也可按最近更新时间自动排序。会话完成后小绿点提醒。还有 Codex 同款行内操作：运行中的会话右侧持续转圈显示进度，支持归档/恢复、点开就全选标题的重命名，右键菜单可 Fork 和上下移动。侧边栏「全局置顶」旁的放大镜打开搜索浮层：先按会话标题和工作区名匹配，再查消息正文索引（部署开启内容索引时可用），结果按「会话」「内容」小标题分组，内容命中带摘要。右侧准星按钮可跨折叠工作区跳到当前打开的会话，每个分组标题带半透明灰底，会话行更紧凑，能放下更多条目。v1.0.6 新增「最近会话」：当天用过且未置顶的会话会从各个工作区集中到置顶下方，按时间从近到远排列，第二天自动回到原工作区；分组标题可折叠，折叠时视图不会跳到顶部。"
   },
   {
+   "file": "tao1020__dsh-ones.yml",
+   "name": "tao1020/dsh-ones",
+   "url": "https://github.com/tao1020/dsh-ones",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Browse and update ONES work items from a DSH sidebar panel: filter by type, status, owner, module and creation time, read details and comments, copy a source-labelled reference, and change status through the ONES workflow. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在 DSH 侧栏面板里浏览和更新 ONES 工作项：按类型、状态、负责人、模块和创建时间筛选，查看详情与评论、复制带来源标记的引用，并按 ONES 工作流改状态。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+  },
+  {
    "file": "TaoLe-si__dsh-perf-guard.yml",
    "name": "TaoLe-si/dsh-perf-guard",
    "url": "https://github.com/TaoLe-si/dsh-perf-guard",
@@ -123099,8 +123679,8 @@
    "category": "agi",
    "downloads": null,
    "stars": null,
-   "descEn": "Evolution mode in one package: a thinking mode that aligns on your goal and boundaries each turn plus the task tree, profile injection and panel, alignment-bar styling, self-check tools and plan-mode entry — install one package and you have the whole set. It helps the model understand requests more accurately, get noticeably better results at the same cost, and build a long-term profile of your preferences. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "进化模式一包装全：一个每轮先对齐目标与边界的思维模式，连任务树、画像注入与面板、对齐栏样式、自查工具、计划模式入口一起装；装一个包就是整套。让模型更准确地理解你的需求、用相同的花费做出明显更好的效果，并长期积累你的偏好。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+   "descEn": "Evolution mode in one package: a thinking mode that aligns on your goal and boundaries each turn and answers in three fixed blocks (alignment, body, wrap-up check), with the task tree, term dictionary, profile injection and panel, gate/self-check tools and plan-mode entry installed along with it. Repetitive work settles into plugins and skills instead of being redone, and the model builds a long-term profile of how you like things done. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "进化模式一包装全：一个每轮先对齐目标与边界、回复固定对齐栏／正文／收尾检测三块的思维模式，连任务树、术语字典、画像注入与面板、关卡与自查工具、计划模式入口一起装。重复劳动会沉淀成插件与技能，而不是每次重做；模型也长期积累你的偏好与口径。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
   },
   {
    "file": "taoziliyouchong__dsh-pdf-jump.yml",
@@ -123109,8 +123689,8 @@
    "category": "docs",
    "downloads": null,
    "stars": null,
-   "descEn": "Reads local PDFs in the DSH sidebar: jump to any page, browse the whole document, search the full text, quote a selection — and ask about it in a panel that uses the whole document and keeps follow-ups. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Reads local PDFs in the DSH sidebar: jump to any page, browse the whole document, search the full text, quote a selection — and ask about it in a panel that uses the whole document and keeps follow-ups. The model can also search the whole book and read page text itself, and a PDF opened by the model lands in the sidebar automatically. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问。模型也能直接搜全书、按页取原文；模型打开某本 PDF 时，那一页会自动落到侧栏。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "taoziliyouchong__dsh-plc-decode.yml",
@@ -123119,8 +123699,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Read industrial projects inside DSH — decode CoDeSys .project and Delta .dvp (both need Python 3.9+ on PATH), Siemens S7-200 SMART .smart/.smartlib, and touchscreen projects (WinCC flexible SMART .hmismart, FStudio .fsprj, Omron .nbp, MCGS .mcp, EasyBuilder Pro .emtp/.exob, DIAScreen .dpa) into readable reports and structured tables, plus project diff, address audits, element-level read/write analysis and ladder-logic reconstruction.",
-   "descZh": "在 DSH 里读工控工程——把 CoDeSys `.project`、台达 `.dvp`（两者需本机 PATH 里有 Python 3.9+）、西门子 S7-200 SMART `.smart/.smartlib`，以及触摸屏工程（WinCC flexible SMART `.hmismart`、繁易 `.fsprj`、欧姆龙 `.nbp`、MCGS `.mcp`、威纶通 `.emtp/.exob`、台达 DIAScreen `.dpa`）解码成可读报告与结构化表，另带新旧对比、地址体检、元素级读写判定与连线还原。"
+   "descEn": "Read industrial projects inside DSH — decode CoDeSys .project and Delta .dvp (both need Python 3.9+ on PATH), Siemens S7-200 SMART .smart/.smartlib, and touchscreen projects (WinCC flexible SMART .hmismart, FStudio .fsprj, Omron .nbp, MCGS .mcp, EasyBuilder Pro .emtp/.exob, DIAScreen .dpa) into readable reports and structured tables; project diff, address audits, element-level read/write analysis and ladder-logic reconstruction come with it, decoded programs can be browsed block by block in a sidebar pane, and for CoDeSys .project it also ships the editing spec, a reference implementation, a post-edit check, and tools that write text through the local LeadSys Studio and verify the editor can load the result. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "在 DSH 里读工控工程——把 CoDeSys `.project`、台达 `.dvp`（两者需本机 PATH 里有 Python 3.9+）、西门子 S7-200 SMART `.smart/.smartlib`，以及触摸屏工程（WinCC flexible SMART `.hmismart`、繁易 `.fsprj`、欧姆龙 `.nbp`、MCGS `.mcp`、威纶通 `.emtp/.exob`、台达 DIAScreen `.dpa`）解码成可读报告与结构化表；另带新旧对比、地址体检、元素级读写判定与连线还原，解出来的程序还能在侧栏按块速览；改 CoDeSys `.project` 也给规范、参考实现、改后体检，并能用本机 LeadSys Studio 写正文、验它能不能打开。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "taoziliyouchong__dsh-premise-trace.yml",
@@ -123169,8 +123749,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Keeps terminology in two-level plain-text glossaries and injects a term's meaning the first time it appears in a session.",
-   "descZh": "把约定俗成的称谓存成两层纯文本字典，某个词第一次出现时自动把它的口径注入上下文；带查／写／体检三条工具与设置面板。"
+   "descEn": "Keeps terminology in two-level plain-text glossaries and injects the meaning of a term the first time it appears; ships query/write/lint tools plus a settings panel, notices new terms you use in conversation, and exports or imports terms and skills as one portable pack. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "把约定俗成的称谓存成两层纯文本字典，某个词第一次出现时自动把它的口径注入上下文；带查／写／体检三条工具与设置面板，能从对话里发现你没录过的新称谓，还能把词条与技能打包导出、在另一处导入。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "TaplineData__dsh-tapline.yml",
@@ -123239,8 +123819,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Mail automation for DSH: IMAP IDLE & all-folder heartbeat sync, dynamic collapsible custom mailbox folders, native embedded DSH AI split-pane collaboration (with per-account workspaces, model/reasoning switcher, and optional DSH Schedule auto-triage), Compact 4-tool Agent mode (-80% schema tokens, switchable to Full 25 tools), Knowledge Base file explorer, Templates AI editor & export, Contact groups & bidirectional blocklist, human direct compose send & approval-gated Agent sending, CSP-sandboxed HTML reading with CID inline images, and per-account HTML signatures. Requires DSH >=0.2.3-alpha.4. Windows only: mailbox passwords are encrypted with Windows DPAPI, and the credential store refuses to operate on other platforms.",
-   "descZh": "DSH 邮箱自动化插件：IMAP IDLE 与全文件夹心跳同步、左侧可折叠动态自定义文件夹树、DSH 原生嵌入式 AI 分屏协作（按账户独立工作区、模型与推理深度切换及可选 DSH Schedule 自动总结）、默认 Compact 精简 4 工具模式（节省 ~80% 上下文 Token，可切 Full 25 工具）、知识库文件资源管理器、模板 AI 协作与导出、联系人分组与双向黑名单、人工撰写直发与 Agent 强制审批发信、CSP 沙箱 HTML 阅读（支持 CID 内嵌图片）及每账户 HTML 签名。要求 DSH >=0.2.3-alpha.4。仅支持 Windows：邮箱密码用 Windows DPAPI 加密，其他平台无法保存凭据。"
+   "descEn": "Full-featured mail & calendar automation for DSH (v1.0.0): IMAP/POP3, Gmail (App Password & OAuth 2.0 XOAUTH2), and Microsoft 365 / Exchange Online / Outlook.com (Microsoft Graph API v1.0 + Delta sync); IMAP IDLE push & dynamic collapsible custom folders; 4-view Calendar (Month/Week/Day/Agenda) with per-calendar custom color palette & leading event accent bars, Google Calendar v3 / Microsoft Graph / CalDAV two-way sync, read-only .ics/webcal feeds, email meeting invite cards (one-click RSVP) & reminders; native embedded DSH AI split-pane across Mail, Calendar, Knowledge Base, Templates & Contacts; Compact 4-tool Agent mode (-80% schema tokens, switchable to Full 32 tools), human direct compose send (with Bcc & separate send) & approval-gated Agent sending. Requires DSH >=0.2.3-alpha.4. Windows only: credentials are encrypted with Windows DPAPI, and the store refuses to operate on other platforms.",
+   "descZh": "DSH 邮箱与日程自动化插件（v1.0.0 正式版）：支持 IMAP/POP3、Gmail（应用专用密码 / OAuth 2.0 XOAUTH2）与 Microsoft 365 / Exchange Online / Outlook.com（Microsoft Graph API v1.0 + Delta 增量同步）；IMAP IDLE 实时推送与可折叠自定义文件夹树；完整月/周/日/日程列表四视图日历、自定义日历底色调色盘与日程 4px 强调竖条、Google Calendar v3 / Microsoft Graph / CalDAV 双向同步与通用只读 .ics 订阅、邮件会议邀请卡片一键 RSVP 与日程提醒；全页面 DSH 原生嵌入式 AI 分屏协作（覆盖邮件/日历/知识库/模板/通讯录）、默认 Compact 精简 4 工具模式（节省 ~80% Token，可切 Full 32 工具）、人工富文本直发（含密送与分别发送）与 Agent 强制审批发信。要求 DSH >=0.2.3-alpha.4。仅支持 Windows：凭据由 Windows DPAPI 加密，其他平台无法保存凭据。"
   },
   {
    "file": "tasuma-qwq__baifanyu-ofm-bridge.yml",
@@ -124393,6 +124973,16 @@
    "descZh": "在 DSH 侧栏只读总览本机的全部 Git 工作树，按仓库分组：状态、未推送和落后数、未提交与未推送改动的就地差异、本地分支，以及匹配到的 Codex / ZCode / DSH 会话；获取、拉取、推送和 AI 代码审查都只在你触发之后才执行。"
   },
   {
+   "file": "Thomas114-xi__dsh-moods.yml",
+   "name": "Thomas114-xi/dsh-moods",
+   "url": "https://github.com/Thomas114-xi/dsh-moods",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a one-line mood status under each reply: nine emotion axes drift with the conversation and decay over time. A panel shows each judgement and its reason; you can correct it with examples.",
+   "descZh": "在每条回复下方加一行心情状态：九根情绪轴随对话涨落、按时间回落。模型判断情绪变化，面板里能看到每次判断和依据，觉得判得不对可以用示例教它。"
+  },
+  {
    "file": "thomasly__dsh-file-annotation.yml",
    "name": "thomasly/dsh-file-annotation",
    "url": "https://github.com/thomasly/dsh-file-annotation",
@@ -124411,6 +125001,16 @@
    "stars": null,
    "descEn": "Draw on an image in the sidebar preview, then attach the annotated copy to your next message.",
    "descZh": "在侧边栏预览图片时直接涂写、画箭头、加文字，点「加入对话」把标注版图片加入下一轮对话。"
+  },
+  {
+   "file": "thomasly__dsh-side-question.yml",
+   "name": "thomasly/dsh-side-question",
+   "url": "https://github.com/thomasly/dsh-side-question",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Select text in an assistant reply and open a fresh sidebar chat containing only that quote; choose whether it follows the current conversation model or a side-question-only default model and reasoning effort, while the main chat, draft, and history stay untouched.",
+   "descZh": "在助手回复里选中一段话，在右侧打开只带这段引用的全新会话；可选择跟随当前对话模型，或使用只影响侧边提问的默认模型与思考强度，主对话、主草稿和历史都不动。"
   },
   {
    "file": "thomasvvugt__dsh-kanban-flow.yml",
@@ -124609,8 +125209,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Bundles five TIA Portal skills (Siemens PLC docs lookup, ladder-logic generation, SimaticML-to-PNG rendering, scan-cycle simulation with PASS/FAIL scenarios, and a TiaLink gateway skill for driving a real TIA Portal project) and wires five MCP endpoints. Requires TiaLink (paid; Windows + TIA Portal V19/V20 + Openness) for real-project work, API keys for the four cloud services (100 free calls each, then paid; rendering is billed per call even on failure), Node 22+, and network access; program snippets are uploaded to tia.hubwiz.com.",
-   "descZh": "一次装齐西门子博途（TIA Portal）的五项技能（官方文档检索、梯形图生成、SimaticML 转 PNG 渲染、逐扫描仿真与 PASS/FAIL 验收、操作真实工程的本机网关）并接好五个 MCP 端点。操作真实工程需另装付费的 TiaLink（Windows + 博途 V19/V20 + Openness 用户组）；四个云端服务需 API Key（各 100 次免费，之后付费；渲染每次计费且失败也扣），且需 Node 22+ 与联网；程序片段会上传到 tia.hubwiz.com。"
+   "descEn": "DSH plugin that connects DeepSeek Harness to a live Siemens TIA Portal project (V17 / V18 / V19 / V20 / V21) through the local TiaLink gateway: 48 tools to read the project tree, block source and interfaces, hardware configuration and networks, cross references and change-impact analysis; to import, compile, save and delete blocks; to change hardware and networks; and to read and write tags in PLCSIM Advanced. It also ships a project knowledge graph, SCL/ladder generation with rendering, and scan-cycle cloud simulation. Reading is free and needs no licence file; creating or editing blocks, changing hardware, compiling and downloading need one. Unlike bridge-only plugins there is no third-party Openness MCP server to install and no exe path to fill in: the gateway is one installer and the endpoint is already 127.0.0.1:8080/mcp. Requirements: Windows 64-bit with TIA Portal V17-V21 including the Openness component, the Windows account that runs the gateway in the local Siemens TIA Openness group, Node 22+; the four cloud services need API keys (100 free calls each, then paid; ladder rendering is billed per call even when it fails) and ladder program snippets are uploaded to tia.hubwiz.com.",
+   "descZh": "把 DeepSeek Harness 接到本机真实博途工程（V17 / V18 / V19 / V20 / V21）的 DSH 插件：经本机 TiaLink 网关提供 48 项工具——读项目树、块源码与接口、硬件组态与网络、交叉引用与改动影响面；导入、编译、保存、删除块；改组态与网络；在 PLCSIM Advanced 里读写变量。另带工程知识图谱、SCL/梯形图生成与出图、逐扫描云仿真。只读免费、不需要许可文件；建块改程序、改组态、编译、下载需要许可。与只做桥接的插件不同，不需要另装第三方 Openness MCP Server，也不需要在配置里填 exe 路径：网关是一个安装包，端点已经是 127.0.0.1:8080/mcp。前置：Windows 64 位、博途 V17-V21 并勾选 Openness 组件、运行网关的 Windows 账号在本地 Siemens TIA Openness 用户组、Node 22+；四个云端服务需 API Key（各 100 次免费，之后付费；梯形图渲染每次计费，失败也扣），且梯形图程序片段会上传到 tia.hubwiz.com。"
   },
   {
    "file": "tianacloud__dsh-tiana.yml",
@@ -126021,6 +126621,16 @@
    "stars": null,
    "descEn": "Local memory for DeepSeek Harness: what you write is filed under a topic and linked to related entries, recall ranks results by embedding similarity (word matching when no model is installed), and the data stays in a local SQLite database.",
    "descZh": "DeepSeek Harness 的本地记忆插件：写下的内容按主题归档、与相关条目连边，召回按向量相似度排序（没装模型时退回词面匹配），数据存在本地 SQLite 库里。"
+  },
+  {
+   "file": "topkirito1__dsh-keyword-search.yml",
+   "name": "topkirito1/dsh-keyword-search",
+   "url": "https://github.com/topkirito1/dsh-keyword-search",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a Ctrl+F search panel to the conversation header with type filters and jump-to-match, expanding folded tool and process content.",
+   "descZh": "在对话头部提供 Ctrl+F 搜索面板，可按类型筛选并跳转到命中消息，命中折叠内容时自动展开。"
   },
   {
    "file": "topmindspace__dsh-super-kanban.yml",
@@ -127481,6 +128091,16 @@
    "stars": null,
    "descEn": "Export a DSH session as one self-contained offline HTML file that reproduces the original conversation exactly: three detail presets, per-turn selection, built-in redaction, no scripts and no external requests.",
    "descZh": "把 DSH 会话导出为单个离线自包含 HTML 文件，一比一还原原会话的排版与观感：三档粒度、按轮选择、内置脱敏，产物零脚本零外链。"
+  },
+  {
+   "file": "uodc__dsh-session-circle--session-circle-bundle.yml",
+   "name": "uodc/dsh-session-circle#session-circle-bundle",
+   "url": "https://github.com/uodc/dsh-session-circle/tree/main/session-circle-bundle",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Connects existing DSH sessions into named groups where a member asks another member by alias, assigns a task, or replies, with each answer returning to the asking session and a dashboard that creates, renames, and removes groups, manages members, and shows invite codes.",
+   "descZh": "把已有的 DSH 会话连成具名交流群：成员按别名向另一成员提问、派发任务或回复，答复回到提问的会话；看板用于新建与重命名交流群、管理成员与邀请码。"
   },
   {
    "file": "uoiszero__dsh-photo-picker--plugin.yml",
@@ -130619,8 +131239,8 @@
    "category": "session",
    "downloads": null,
    "stars": null,
-   "descEn": "Run native DSH sessions side by side, with an agent graph, a peak/off-peak price badge, compaction warnings, and a handoff protocol.",
-   "descZh": "多栏 DSH 原生会话并排运行，带智能体脉络图、顶栏峰谷价提醒、上下文压缩预警和交接协议。"
+   "descEn": "Run native DSH 0.3.0 sessions side by side, create new sessions inside a pane, with an agent graph, a peak/off-peak price badge, compaction warnings, and a handoff protocol.",
+   "descZh": "并排运行 DSH 0.3.0 原生会话，面板内一键新建会话，带智能体脉络图、顶栏峰谷价提醒、上下文压缩预警和交接协议。"
   },
   {
    "file": "wanruxi__dsh-selection-followup.yml",
@@ -131963,6 +132583,16 @@
    "descZh": "用本地图片替换 DSH 的纯色背景，并提供可拖动面板来调整铺满方式、模糊、遮罩和界面不透明度。"
   },
   {
+   "file": "wenjieflash__chatobuild-handoff--packages-dsh-handoff.yml",
+   "name": "wenjieflash/chatobuild-handoff#dsh-handoff",
+   "url": "https://github.com/wenjieflash/chatobuild-handoff/tree/main/packages/dsh-handoff",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Creates immutable handoff packages, requires native human approval, and resumes a successor session through a journaled lease-fenced continuation.",
+   "descZh": "创建不可变交接包，要求原生人工审批，并通过 journal 与租约 fencing 受控续接子会话。"
+  },
+  {
    "file": "wenjun81__dsh-vscode.yml",
    "name": "wenjun81/dsh-vscode",
    "url": "https://github.com/wenjun81/dsh-vscode",
@@ -131981,6 +132611,16 @@
    "stars": null,
    "descEn": "Turn-handoff reminders in the DSH Web UI with a modal or top banner, six browser-synthesized chimes, configurable auto-dismiss, and a sidebar speaker toggle with an unread session list.",
    "descZh": "DSH Web 界面的回合交接提醒：居中弹窗或顶部横幅、六种浏览器合成提示音、可配置自动消失，以及带未读会话列表的侧栏喇叭开关。"
+  },
+  {
+   "file": "wenshui330__dsh-memory-lite.yml",
+   "name": "wenshui330/dsh-memory-lite",
+   "url": "https://github.com/wenshui330/dsh-memory-lite",
+   "category": "memory",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Layered long-term memory for DeepSeek Harness: recursive categories, three scopes (global, workspace, session) and a per-memory injection level, with expiry, AI categorization and a sidebar manager; the index stays out of the prompt until the model asks for it. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "给 DeepSeek Harness 用的分层长期记忆：递归分类、三档作用域（全局/工作区/会话）与逐条设置的三档注入级别，支持过期、AI 整理和侧边栏管理页；索引默认不进提示词，模型需要时才去查。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "wentao75__dsh-remote-auth.yml",
@@ -132311,6 +132951,16 @@
    "stars": null,
    "descEn": "Multilingual writing, chunked long-form collaboration and continuity review, with on-demand DSH delegation discovery. Requires Python 3.10+ on PATH.",
    "descZh": "多语言润色、长文分块协作与上下文一致性审查，按需检查 DSH 智能体委派能力。需要 PATH 上有 Python 3.10+。"
+  },
+  {
+   "file": "whick315__mode-advisor.yml",
+   "name": "whick315/mode-advisor",
+   "url": "https://github.com/whick315/mode-advisor",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Stop picking an agent mode by vibe: scores your task against Standard, PTC, Minimal and Create before you send it, then names the one to switch to.",
+   "descZh": "别再凭手感挑模式：发送前把任务对着标准、PTC、极简、创造四种模式打一遍分，再告诉你该切哪个。"
   },
   {
    "file": "whiplashf__dsh-stars.yml",
@@ -132701,6 +133351,16 @@
    "stars": null,
    "descEn": "Windows coding preset that uses Harness-native PowerShell, file editing and ripgrep, adds Git Bash in full-access sessions when installed, and hides ChatCut tools from the preset.",
    "descZh": "Windows 编码预设，使用 Harness 原生 PowerShell、文件编辑和 ripgrep，在已安装 Git Bash 的完全访问会话中提供 Bash，并隐藏预设中的 ChatCut 工具。"
+  },
+  {
+   "file": "WilShi__dsh-agent-deck.yml",
+   "name": "WilShi/dsh-agent-deck",
+   "url": "https://github.com/WilShi/dsh-agent-deck",
+   "category": "workflow",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Unified control plane for local coding agents (Claude Code, Codex, Kimi, any ACP agent): per-thread git worktrees, streaming timeline, approval cards, diff review, commit/push/PR, checkpoints and rollback, embedded terminal, branch toolbar, MCP bridge and SSH remote exec. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "本机 coding agent 统一控制台（Claude Code、Codex、Kimi 及任意 ACP agent）：每线程 git worktree、流式时间线、审批卡、diff 审阅、commit/push/PR、检查点回滚、内嵌终端、分支工具栏、MCP 双向桥与 SSH 远程执行与凭据管理。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "WilShi__dsh-astock.yml",
@@ -134843,6 +135503,16 @@
    "descZh": "本地优先的视频初筛：ffmpeg 抽帧，本地 Qwen3-ASR 出带时间码的字幕，本地视觉模型给抽样帧写描述并打分，本地文本模型把转写折成章节，最后把原始候选帧交给主模型判断。每一级都能从工作区断点续跑，导出 SRT、时间线与原生分辨率的候选帧。"
   },
   {
+   "file": "wtwang1998__dsh-handle-affordance.yml",
+   "name": "wtwang1998/dsh-handle-affordance",
+   "url": "https://github.com/wtwang1998/dsh-handle-affordance",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Always-visible resize handles for DeepSeek Harness with a short segment that follows the pointer.",
+   "descZh": "为 DeepSeek Harness 提供常显的拖拽边框手柄，短段跟随指针。"
+  },
+  {
    "file": "WU-HINS__dsh-webui-oauth.yml",
    "name": "WU-HINS/dsh-webui-oauth",
    "url": "https://github.com/WU-HINS/dsh-webui-oauth",
@@ -136283,6 +136953,16 @@
    "descZh": "每日 AI 三报：抓取 10 个信源（OpenAI、Anthropic、Google DeepMind、Hugging Face、arXiv、Hacker News 等），语义聚类去重，程序打分加 LLM 打分，每天定时把选出的三条发到邮箱，并附「事实／为什么重要／影响／存疑」四段解读；另提供 4 个对话工具与侧边栏面板，用于预览、立即发送和改配置。"
   },
   {
+   "file": "x01Jin__dsh-auto-i18n.yml",
+   "name": "x01Jin/dsh-auto-i18n",
+   "url": "https://github.com/x01Jin/dsh-auto-i18n",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Translates foreign interface text in DeepSeek Harness into English, with an optional Gemini quality pass and a dedicated settings page.",
+   "descZh": "将 DeepSeek Harness 界面中的外文文本自动翻译为英文，支持可选的 Gemini 质量优化处理，并提供专用设置页面。"
+  },
+  {
    "file": "X1A0BAN__dsh-survival-mode.yml",
    "name": "X1A0BAN/dsh-survival-mode",
    "url": "https://github.com/X1A0BAN/dsh-survival-mode",
@@ -137589,8 +138269,8 @@
    "category": "theme",
    "downloads": null,
    "stars": null,
-   "descEn": "Paints an uploaded image, a video file, a direct URL, or one of 6 built-in gradients behind the whole DSH interface, with fill/fit/tile scaling, wallpaper opacity, background blur and a darkening veil. Overrides the primary, canvas and panel design tokens, keeping separate light and dark values, and sets independent opacity for panels, inputs and popovers. Media stays in the browser (IndexedDB) and is never uploaded.",
-   "descZh": "把上传的图片、视频文件、直链 URL 或 6 套内置渐变铺到整个 DSH 界面背后，支持填充/适应/平铺、壁纸可见度、背景模糊与遮罩暗度；覆盖主色/底色/面板色三类设计令牌（深浅模式各一套），并可分别调整面板、输入框、弹层的透明度。素材只留在本机浏览器（IndexedDB），不上传任何服务器。"
+   "descEn": "Paints an uploaded image, a video file, a direct URL, or one of 6 built-in gradients behind the whole DSH interface, with fill/fit/tile scaling, wallpaper visibility, background blur and a darkening veil. Overrides the canvas and panel design tokens, keeping separate light and dark values, and sets independent opacity for panels, inputs and popovers. Media stays in the browser (IndexedDB) and is never uploaded.",
+   "descZh": "把上传的图片、视频文件、直链 URL 或 6 套内置渐变铺到整个 DSH 界面背后，支持填充/适应/平铺、壁纸可见度、背景模糊与遮罩暗度；覆盖底色/面板色设计令牌（深浅模式各一套），并可分别调整面板、输入框、弹层的透明度。素材只留在本机浏览器（IndexedDB），不上传任何服务器。"
   },
   {
    "file": "xiaokaizhou__dsh-media-preview.yml",
@@ -138059,8 +138739,8 @@
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "Per-turn next-step suggestions under each reply: a 2x2 grid of up to four clickable actions, each tagged with a stance (cautious / standard / bold / alternative / stop), projected from that turn's own tool result instead of a shared per-session store. Renamed from dsh-next-steps to stay distinguishable in the crowded next-step namespace. Alt+1..4 sends the matching suggestion, Alt+Shift+1..4 only fills the composer, and each card can carry a one-line reason; when a turn returns none the previous set is shown, labelled as such.",
-   "descZh": "在每轮回复下方按 2×2 给出最多四条可点的下一步建议，每条带一个立场标签（稳健 / 标准 / 激进 / 另一条路 / 停），按轮次投影，不会把上一轮的建议带到下一轮。原名 dsh-next-steps，为避免与市面上大量同类插件混淆而改名。Alt+1~4 直接发送对应建议，Alt+Shift+1~4 只填入输入框；每张卡片可带一行理由；某轮没给建议时回落上一轮并明确标注。"
+   "descEn": "Per-turn next-step suggestions under each reply: a 2x2 grid of up to four clickable actions, each tagged with a stance (cautious / standard / bold / alternative / stop), projected from that turn's own tool result instead of a shared per-session store. Renamed from dsh-next-steps to stay distinguishable in the crowded next-step namespace. Alt+1..4 sends the matching suggestion, Alt+Shift+1..4 only fills the composer, and each card can carry a one-line reason; when a turn returns none the previous set is shown, labelled as such. Since 0.1.27 a turn where the model skips the tool no longer repeats the previous suggestions: the client shows a generic fallback card immediately and, when the host can run one, a tiny extra model call (200 max tokens, 8s timeout) swaps it for actions grounded in that turn; the fallback mode is configurable (generic/none/stale).",
+   "descZh": "在每轮回复下方按 2×2 给出最多四条可点的下一步建议，每条带一个立场标签（稳健 / 标准 / 激进 / 另一条路 / 停），按轮次投影，不会把上一轮的建议带到下一轮。原名 dsh-next-steps，为避免与市面上大量同类插件混淆而改名。Alt+1~4 直接发送对应建议，Alt+Shift+1~4 只填入输入框；每张卡片可带一行理由；某轮没给建议时回落上一轮并明确标注0.1.27 起，模型漏调工具时不再回显上一轮建议：先显示标称“通用建议”的兜底卡片，宿主能补调用时用一次极小请求（200 token、8 秒超时）换成贴合本轮的动作；兜底方式可配置（generic/none/stale）。"
   },
   {
    "file": "xiaoxiaolelang-ai__dsh-rail.yml",
@@ -138401,6 +139081,16 @@
    "stars": null,
    "descEn": "Adds an enhancement chip to the composer input action row, left of the model selector: it rewrites the draft in place using the model already selected in the session, in five styles, with one-click undo and an /enhance slash command.",
    "descZh": "在输入框动作行的模型选择器左侧加一颗增强芯片：用当前会话已选的模型就地改写草稿，五种风格，可一键撤销，另有 /enhance 斜杠命令。"
+  },
+  {
+   "file": "xiezhengdong__dsh-model-usage.yml",
+   "name": "xiezhengdong/dsh-model-usage",
+   "url": "https://github.com/xiezhengdong/dsh-model-usage",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Tracks every model call DSH streams — including custom model endpoints — recording provider, model, token usage, latency, and outcome, with a live right-sidebar panel and a model_usage tool. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "监控 DSH 流经的每一次模型调用（含自定义模型接入），记录提供方、模型、token 用量、时延与调用结果；右侧栏提供实时用量面板，并注册 model_usage 工具供代理查询。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
   },
   {
    "file": "xiezouqu12__agent-trees.yml",
@@ -139013,6 +139703,16 @@
    "descZh": "更好的会话顶栏：把会话顶栏标题换成工作区与会话面包屑，可在顶栏下拉里切换工作区、会话与子智能体；添加工作区直接交给宿主的目录选择，桌面版就是系统文件夹对话框。"
   },
   {
+   "file": "xinspark__dsh-hindsight-studio.yml",
+   "name": "xinspark/dsh-hindsight-studio",
+   "url": "https://github.com/xinspark/dsh-hindsight-studio",
+   "category": "memory",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Hindsight Studio: deploys and configures the local Hindsight memory stack (engine, PostgreSQL and daemon) from the plugin's own settings page, reports deployment prerequisites, services and components on one status card, lists pending retain operations with a one-click re-queue of the failed ones, flags configuration that is written but not in effect, and opens the Hindsight console in its own panel; a configuration change reaches the daemon without restarting DSH.",
+   "descZh": "Hindsight 记忆工作台：在插件自己的设置页里部署与配置本地 Hindsight 记忆栈（引擎、PostgreSQL、daemon），用一张状态卡汇总部署前置、服务与组件，列出待处理的 retain 操作并可一键重试失败项，标出已写入但未生效的配置，并在独立面板里打开 Hindsight 控制台；改配置后无需重启 DSH 即对 daemon 生效。"
+  },
+  {
    "file": "xinspark__dsh-win-pwsh7.yml",
    "name": "xinspark/dsh-win-pwsh7",
    "url": "https://github.com/xinspark/dsh-win-pwsh7",
@@ -139171,6 +139871,16 @@
    "stars": null,
    "descEn": "Drag-reorders the dsh sidebar panel entries and the conversation view tabs, and moves an entry between the sidebar and the tab strip as a real tab; order and moves are saved locally and survive restarts.",
    "descZh": "拖拽重排 dsh 左侧栏的插件面板条目与会话顶部标签，并能把条目在侧栏与标签区之间搬移（搬过去是真实标签）；顺序与搬移状态存本机，重启后保留。"
+  },
+  {
+   "file": "xiu2331__dsh-vocaloid-weekly.yml",
+   "name": "xiu2331/dsh-vocaloid-weekly",
+   "url": "https://github.com/xiu2331/dsh-vocaloid-weekly",
+   "category": "fun",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Reads the Bilibili \"Weekly Vocaloid Chinese Song Ranking\" (中V周刊) and answers rank queries in chat: main chart 1-30, secondary 31-110, per-track trends across recent issues, with play counts, comment counts and rank deltas.",
+   "descZh": "在对话里直接查 B 站「周刊虚拟歌手中文曲排行榜」（中V周刊）：主榜 1-30、副榜 31-110、单曲最近若干期的名次走势，含播放量、评论数与名次涨跌。"
   },
   {
    "file": "XIUDENBENNY__dsh-claude-quote.yml",
@@ -140509,8 +141219,8 @@
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "Select text in a conversation to attach a numbered highlight with a colour stored per note, keep every mark in an outline panel that jumps back to its quote, and let a corner self-check badge report style, selector and saved-key problems without opening dev tools.",
-   "descZh": "在对话里划词加批注：编号高亮、每条各记自己的颜色，大纲面板列出全部标记并点一条跳回原文；右下角自检角标不开开发者工具就报出样式、越界选择器与本地存档键的问题。"
+   "descEn": "Select text in a conversation to attach a numbered highlight with a colour stored per note, keep every mark in an outline panel that jumps back to its quote; marks and colours are isolated strictly per conversation, and switching sessions auto-fills that session's text into a local cache so jumps land instantly; a corner self-check badge reports style, selector and saved-key problems without opening dev tools.",
+   "descZh": "在对话里划词加批注：编号高亮、每条各记自己的颜色，大纲面板列出全部标记并点一条跳回原文；批注与颜色严格按当前对话隔离，不跨会话串改；切换会话后自动把该会话正文补进本地缓存，让跳转秒到；右下角自检角标不开开发者工具就报出样式、越界选择器与本地存档键的问题。"
   },
   {
    "file": "XWIDE__dsh-xwide-handoff.yml",
@@ -142009,8 +142719,8 @@
    "category": "memory",
    "downloads": null,
    "stars": null,
-   "descEn": "Local memory for DSH that separates when something happened from when it was written down: records carry event start and end, record time, precision and basis, corrections supersede without deleting, a daily journal answers fuzzy time references, and recall is injected only when a message refers to time, a known concept or a current state. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "为 DSH 提供区分「何时发生」与「何时记下」的本地记忆：记录带事件起止、记录时间、精度与依据，修正以覆盖而非删除保留历史，日常日志承接「昨天／上周」这类模糊引用，只在消息涉及时点、已知概念或当前状态时才按预算注入召回。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "Local memory for DSH that separates when something happened from when it was written down: records carry event start and end, record time, precision and basis, corrections supersede without deleting, a daily journal answers fuzzy time references, and recall is injected only when a message refers to time, a known concept or a current state.",
+   "descZh": "为 DSH 提供区分「何时发生」与「何时记下」的本地记忆：记录带事件起止、记录时间、精度与依据，修正以覆盖而非删除保留历史，日常日志承接「昨天／上周」这类模糊引用，只在消息涉及时点、已知概念或当前状态时才按预算注入召回。"
   },
   {
    "file": "yaorenliang__dsh-notify.yml",
@@ -142139,8 +142849,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Local data console: open CSV/Excel/JSON, profile columns, sort and filter the table, run SQL with joins, draw six chart types and export CSV/XLSX/PNG, with five bounded agent tools.",
-   "descZh": "本地数据工作台：打开 CSV/Excel/JSON，查看列画像、排序筛选、SQL 多表查询、六种图表与 CSV/XLSX/PNG 导出，并向 agent 提供五个有界工具。"
+   "descEn": "Local data console: open CSV/Excel/JSON, inspect columns, filter and sort tables, run SQL joins, draw 19 exploratory charts and publication Figure Studio panels, export CSV/XLSX and vector figures, and call seven bounded agent tools.",
+   "descZh": "本地数据工作台：打开 CSV/Excel/JSON，查看列、筛选和排序表格，执行 SQL 连接，绘制 19 种探索图表和论文级 Figure Studio 多面板，导出 CSV/XLSX 和矢量图，并提供 7 个有界 agent 工具。"
   },
   {
    "file": "yasaxiwind__dsh-docx-limited-editor.yml",
@@ -142563,14 +143273,14 @@
    "descZh": "在 Windows 的会话菜单「在应用中打开」子菜单里增加 Zed，用 Zed 打开当前工作区，与 VS Code、资源管理器等并列。可在插件页内用文件夹浏览器选择 Zed 可执行文件并自动保存。"
   },
   {
-   "file": "yekai1024__dsh-plugin-tabs.yml",
-   "name": "yekai1024/dsh-plugin-tabs",
-   "url": "https://github.com/yekai1024/dsh-plugin-tabs",
+   "file": "yekai1024__dsh-plugin-organizer.yml",
+   "name": "yekai1024/dsh-plugin-organizer",
+   "url": "https://github.com/yekai1024/dsh-plugin-organizer",
    "category": "ui",
    "downloads": null,
    "stars": null,
-   "descEn": "Organize DeepSeek Harness plugins into custom tabs. Drag plugins between groups, search across all groups, and enable or disable plugins from their cards.",
-   "descZh": "为 DeepSeek Harness 插件管理页增加自定义分组标签，支持拖拽归类、跨组搜索和卡片启停。"
+   "descEn": "Organize DeepSeek Harness plugins into custom groups and open settings directly from plugin cards.",
+   "descZh": "为 DeepSeek Harness 提供卡片式插件管理，支持按用途分组，并从卡片一键打开配置。"
   },
   {
    "file": "yekz__dsh-connect-credits.yml",
@@ -146953,6 +147663,16 @@
    "descZh": "静默浏览：内置浏览器窗口不再抢前台焦点、不遮挡其他窗口——WinEvent 钩子守护进程为其加 WS_EX_NOACTIVATE 并压到 HWND_BOTTOM，页面照常加载、点击、截图。仅 Windows。"
   },
   {
+   "file": "Yyhy110421__dsh-session-doctor.yml",
+   "name": "Yyhy110421/dsh-session-doctor",
+   "url": "https://github.com/Yyhy110421/dsh-session-doctor",
+   "category": "session",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Scans DSH session replay sizes and shrinks historical system-prompt snapshots with backups to reduce oversized requests.",
+   "descZh": "检查 DSH 会话重放大小，并在备份后精简历史系统提示快照，缩小超限请求。"
+  },
+  {
    "file": "Yyhy110421__dsh-sidebar-fold.yml",
    "name": "Yyhy110421/dsh-sidebar-fold",
    "url": "https://github.com/Yyhy110421/dsh-sidebar-fold",
@@ -147569,8 +148289,8 @@
    "category": "workflow",
    "downloads": null,
    "stars": null,
-   "descEn": "Set a topic in one sentence to track updates across the web daily, receive WeChat and Feishu notifications, and collect findings in a structured knowledge base. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "一句话设定主题，每日追踪全网动态。微信飞书自动推送，结构化聚合情报库。（如：追踪股票公司信息、最新 AI 模型发布、找工作招聘岗位最新发布、行业资讯、热门游戏、短剧和动漫发布、最新 AI 技术、热词搜索趋势等。一切皆可自定义。）【关键词：每日全网关注追踪｜最新资讯｜新闻动态｜飞书微信推送｜沉淀聚合总库｜录音转录聚合总库】。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "【Web-wide News Tracking Platform / Industry Research Workbench】 Define a topic in one sentence, track updates across the web daily, get automatic WeChat and Feishu notifications, and collect findings in a structured intelligence library.  ——— (Track updates on public companies, job postings, popular game, short-drama and anime releases, industry news, the latest AI model releases, trending search terms, and industry news. Every topic is customizable.) ——【Keywords — Daily Web-wide Tracking | Latest Updates | News | WeChat and Feishu Notifications | Centralized Research Library | Audio Transcript Library】.",
+   "descZh": "【全网资讯追踪平台/调研行研工作台】：一句话设定主题，每日追踪全网动态。微信飞书自动推送，结构化聚合信息情报库。  ———（如：追踪股票公司信息、找工作岗位发布、热门游戏短剧动漫发布、行业资讯、最新AI模型发布、热词搜索趋势、行业资讯等。一切皆可自定义） ——【关键词：每日全网关注追踪｜最新资讯｜新闻动态｜飞书微信推送｜沉淀聚合总库｜录音转录聚合总库】"
   },
   {
    "file": "zakiso__mirrorsms-mcp--dsh.yml",
@@ -150693,6 +151413,16 @@
    "descZh": "在 DSH 内提供 Claude Code 风格工作台：工作区/会话侧栏、流式文档式对话与统一工具卡、思考过程、Markdown 与 Mermaid 渲染、暗色主题，以及由宿主内 HTTP/WebSocket 服务驱动的可拖动悬浮面板。"
   },
   {
+   "file": "zhounan36__dsh-microsoft-project.yml",
+   "name": "zhounan36/dsh-microsoft-project",
+   "url": "https://github.com/zhounan36/dsh-microsoft-project",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Reads Microsoft Project plans (.mpp) into tasks, resources and dependencies with the MPXJ parser, and writes progress, tasks, links and resources back through Project COM/Interop after a dry run and a backup. Imports Markdown tables, CSV, Excel or YAML plan documents; three tools.",
+   "descZh": "用 MPXJ 解析器读取 Microsoft Project 计划（.mpp 的任务、资源、依赖），再通过 Project COM/Interop 在预演并备份后回写进度、任务、前置关系与资源；导入支持 Markdown 表格、CSV、Excel、YAML 计划文档，共三个工具。"
+  },
+  {
    "file": "zhounian6688-like__dsh-postman-desktop.yml",
    "name": "zhounian6688-like/dsh-postman-desktop",
    "url": "https://github.com/zhounian6688-like/dsh-postman-desktop",
@@ -151371,6 +152101,16 @@
    "stars": null,
    "descEn": "Programming Mode agent preset bundle: the standard coding agent with its persona mandating the Superpowers discipline (skills first, brainstorming before building, plans before code, TDD, systematic debugging, verification before completion) plus an always-on Ponytail code-volume discipline (7-rung minimal-code ladder, default full); ships all twenty skills bundled (14 superpowers + 6 ponytail) and mechanically injects the full using-superpowers skill into every new session's first request.",
    "descZh": "编程模式 agent preset 组合包：标准编码 Agent 强制执行 Superpowers 工程纪律（技能优先、先头脑风暴、先计划后编码、TDD、系统化调试、完成前验证），并常驻 Ponytail 代码量纪律（7 级最小化阶梯，默认 full）；内置全部 20 个技能（14 superpowers + 6 ponytail），并在每个新会话的第一条请求前自动注入 using-superpowers 技能全文。"
+  },
+  {
+   "file": "zihanchen111__dsh-job-tracker--plugin.yml",
+   "name": "zihanchen111/dsh-job-tracker#plugin",
+   "url": "https://github.com/zihanchen111/dsh-job-tracker/tree/main/plugin",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Launches and manages the JobTracker job-application tracker desktop widget from DSH: one job_tracker tool (status, start, stop, open_data), same-origin HTTP routes for start, stop, status and config, an on-demand runtime download verified against a SHA-256 manifest, a desktop shortcut, and a settings page. Windows x64 only.",
+   "descZh": "在 DSH 里启动和管理「求职进度」桌面挂件：提供 job_tracker 工具（status、start、stop、open_data）与同源的启动/停止/状态/配置 HTTP 路由，按需下载并按 SHA-256 校验运行组件、创建桌面快捷方式、提供设置页。仅支持 Windows x64。"
   },
   {
    "file": "zihangii__dsh-app-radar.yml",
@@ -153269,8 +154009,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "A DSH plugin that reads Nexus Mods mod pages through the official API, with encrypted API key storage and optional preview images. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-   "descZh": "一个通过 Nexus Mods 官方 API 读取 mod 信息的 DSH 插件，支持加密保存 API Key 和可选预览图。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。"
+   "descEn": "A DSH plugin that reads Nexus Mods mod pages through the official API, with encrypted API key storage and optional preview images. Its HTTP routes require a plugin-generated token and are same-origin only.",
+   "descZh": "一个通过 Nexus Mods 官方 API 读取 mod 信息的 DSH 插件，支持加密保存 API Key 和可选预览图。其 HTTP 路由要求插件生成的 token，且仅限同源访问。"
   },
   {
    "file": "ZTHHero__dsh-settings-plus.yml",
