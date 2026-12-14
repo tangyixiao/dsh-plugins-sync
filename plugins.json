@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T21:59:47.554Z",
- "count": 15558,
+ "generatedAt": "2026-12-14T14:36:51.150Z",
+ "count": 15568,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -28113,6 +28113,16 @@
    "descZh": "在 DSH 里开临时房间，发现附近房间，用浏览器收发文件、提示词卡片、技能和插件包，也能从手机发到已配对电脑的房间或收件箱。私有资料库按时间保存交付成果、历史版本和出处，自动归档与一键收集只处理已交付的文件。在会话顶部勾选消息、预览访客视角后即可发到已确认的房间。房间与收件箱各自保留草稿，发送栏会显示可见范围。宿主接口走 DSH 的访问检查。持有带随机令牌链接的访客可通过随机局域网端口或可选的 Cloudflare 隧道访问房间。"
   },
   {
+   "file": "Azhu9701__dsh-stack-compass.yml",
+   "name": "Azhu9701/dsh-stack-compass",
+   "url": "https://github.com/Azhu9701/dsh-stack-compass",
+   "category": "dev",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Read GitHub Trending with full descriptions, compare locked dependencies with upstream releases, and review updates to dependencies, plugins and skills before applying them. Note: registers HTTP routes without DSH route admission.",
+   "descZh": "阅读 GitHub 热门项目的完整简介，按锁文件核对版本差距，校验并确认依赖、插件和 Skill 的更新。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
+  },
+  {
    "file": "azkbzxf__dsh-account-balance-pill.yml",
    "name": "azkbzxf/dsh-account-balance-pill",
    "url": "https://github.com/azkbzxf/dsh-account-balance-pill",
@@ -34401,6 +34411,36 @@
    "stars": null,
    "descEn": "Connects a locally installed, signed-in Codex CLI to individual Harness sessions for planning, code review, and optional image analysis; the CLI must be installed and authenticated separately. Verified on Windows; macOS and Linux use the manual CLI install and are not hardware-verified.",
    "descZh": "在指定 Harness 会话中接入本机已安装并登录的 Codex CLI，提供方案、代码审查和可选图片识别；CLI 需另行安装并授权。已在 Windows 实机验证，macOS 与 Linux 走手动安装 CLI 的方式、尚未实机验收。"
+  },
+  {
+   "file": "changjiang91__dsh-plugins--plugins-dsh-bili-saver.yml",
+   "name": "changjiang91/dsh-plugins#dsh-bili-saver",
+   "url": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-bili-saver",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Budgeted Bilibili watching for the agent: metadata and a compressed subtitle skeleton first, frames only when needed, cutting a run to a few model turns without Python or vision-model dependencies.",
+   "descZh": "省钱版替你刷 B 站：先取元数据与字幕骨架、必要时才看画面，把一轮压到几个回合，不依赖 Python 与视觉模型。"
+  },
+  {
+   "file": "changjiang91__dsh-plugins--plugins-dsh-bili-whale.yml",
+   "name": "changjiang91/dsh-plugins#dsh-bili-whale",
+   "url": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-bili-whale",
+   "category": "agi",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Lets the agent browse Bilibili on its own schedule, read videos, keep two diaries and mention you only for videos worth watching, with a settings page for the whole loop.",
+   "descZh": "养一条有日子的鱼：让 agent 自己刷 B 站、看懂视频、写两本日记，只把值得的视频 @ 你；带完整设置页。"
+  },
+  {
+   "file": "changjiang91__dsh-plugins--plugins-dsh-draw-meme.yml",
+   "name": "changjiang91/dsh-plugins#dsh-draw-meme",
+   "url": "https://github.com/changjiang91/dsh-plugins/tree/main/plugins/dsh-draw-meme",
+   "category": "fun",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Draws meme images from a one-line request, darkens the image and adds Chinese text automatically, and saves the result into a local meme library; runs on a local diffusion model without ComfyUI. Note: registers HTTP routes without DSH route admission.",
+   "descZh": "一句话画表情包：自动压暗加中文、直接进表情库，本地扩散模型出图，不需要 ComfyUI。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
   },
   {
    "file": "changliang-c__zemingxingxiao-brand-diagnosis.yml",
@@ -57723,6 +57763,16 @@
    "descZh": "DSH 使用量与费用统计：按工作区、模型和渠道拆分 Token 与消费，包含逐轮记录、价格表以及 CSV/Excel 导出。"
   },
   {
+   "file": "H1d3rOne__dsh-network-proxy.yml",
+   "name": "H1d3rOne/dsh-network-proxy",
+   "url": "https://github.com/H1d3rOne/dsh-network-proxy",
+   "category": "remote",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Configure HTTP proxy routing for DeepSeek Harness in-process network requests.",
+   "descZh": "为 DeepSeek Harness 进程内网络请求配置 HTTP 代理。"
+  },
+  {
    "file": "H1Kariiiiiii__dsh-icon-console.yml",
    "name": "H1Kariiiiiii/dsh-icon-console",
    "url": "https://github.com/H1Kariiiiiii/dsh-icon-console",
@@ -59090,7 +59140,7 @@
    "downloads": null,
    "stars": null,
    "descEn": "Give your agent complete video understanding out of the box with zero cloud setup—reading visuals, captions, on-screen text, and optional local speech; batch search and analyze Bilibili, Douyin, YouTube, and local videos, sign in to analyze favorites, or add free-tier cloud ASR for even better accuracy.",
-   "descZh": "让你的 Agent 拥有视频理解能力，零配置安装即用，不配云端也能完整看懂视频画面、字幕与本地转写；支持批量检索与分析 B 站、抖音、YouTube 及本地视频，也可登录账号分析收藏夹，按需配置免费云端 ASR 还能进一步提升识别体验，喜欢的话请给一个 Star，球球了。"
+   "descZh": "让你的 Agent 拥有媲美 Astra 的视频理解能力，零配置安装即用，不配云端也能完整看懂视频画面、字幕与本地转写；支持批量检索与分析 B 站、抖音、YouTube 及本地视频，也可登录账号分析收藏夹，按需配置免费云端 ASR 还能进一步提升识别体验，喜欢的话请给一个 Star，球球了。"
   },
   {
    "file": "HarmlessFunny__dsh-background-by-model.yml",
@@ -97443,6 +97493,36 @@
    "descZh": "给桌宠用的语音插件：把本机 VoiceStudio 里克隆或保存的音色注册成桌宠的语音 provider，另附侧边栏（朗读、克隆、管理音色）与五个 agent 工具。需本机 VoiceStudio 在运行，语音数据不出本机。"
   },
   {
+   "file": "NBZ668__dsh-fetch-penalty--plugin.yml",
+   "name": "NBZ668/dsh-fetch-penalty#plugin",
+   "url": "https://github.com/NBZ668/dsh-fetch-penalty/tree/main/plugin",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds frequency_penalty to OpenAI-compatible LLM request bodies by wrapping globalThis.fetch, reducing repetition degeneration in long sessions.",
+   "descZh": "给 OpenAI 兼容的大模型请求体补 frequency_penalty，压长会话里的重复退化；装之前先备份 profile。"
+  },
+  {
+   "file": "NBZ668__dsh-mood-tracker--plugin.yml",
+   "name": "NBZ668/dsh-mood-tracker#plugin",
+   "url": "https://github.com/NBZ668/dsh-mood-tracker/tree/main/plugin",
+   "category": "identity",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Gives the agent a computed mood on three axes (social, energy, confidence) with an editable event table, and injects what the numbers actually say instead of a scripted persona.",
+   "descZh": "给 agent 一个算出来的心情：三维坐标（社交/能量/自信）加可编辑判据表，注入按真实数值走，不靠提示词演。"
+  },
+  {
+   "file": "NBZ668__dsh-token-ledger--plugin.yml",
+   "name": "NBZ668/dsh-token-ledger#plugin",
+   "url": "https://github.com/NBZ668/dsh-token-ledger/tree/main/plugin",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Local token ledger for DSH sessions. Prices each request from the model table, checks Aliyun and DeepSeek balances live, backs up daily, and calibrates estimated spend against real bills.",
+   "descZh": "DSH 的本地 token 账本：按模型价格算每次请求的花费，能现查阿里云与 DeepSeek 余额，每天自动备份，并支持按真实余额校准估算偏差。"
+  },
+  {
    "file": "nDhnzr6r__dsh-archive-cleanup.yml",
    "name": "nDhnzr6r/dsh-archive-cleanup",
    "url": "https://github.com/nDhnzr6r/dsh-archive-cleanup",
@@ -110793,6 +110873,16 @@
    "descZh": "通过决策模型 API 把工具 schema 从模型 prefill 中隐藏，每次按需揭示一个工具。需运行决策模型 API 端点，且 PATH 中有 pnpm。"
   },
   {
+   "file": "Resonanz-3217__dsh-division-ui.yml",
+   "name": "Resonanz-3217/dsh-division-ui",
+   "url": "https://github.com/Resonanz-3217/dsh-division-ui",
+   "category": "theme",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Turns the DSH interface into a The Division SHD terminal, with a Manhattan street chart behind the transcript, a walking reticle, drifting skull markers, and a boot sequence on startup.",
+   "descZh": "把 DSH 界面换成《全境封锁》风格：对话背后铺曼哈顿街道图，准星沿图巡游、骷髅标记漂移，启动时播放 SHD 开机序列。"
+  },
+  {
    "file": "RestRegular__dsh-memory--packages-dsh-memory.yml",
    "name": "dsh-memory",
    "url": "https://github.com/RestRegular/dsh-memory/tree/main/packages/dsh-memory",
@@ -114229,8 +114319,8 @@
    "category": "skill",
    "downloads": null,
    "stars": null,
-   "descEn": "Windows and Linux ops triage skills with L0-L4 change guardrails, four communication depth tiers, and redacted bug-report export.",
-   "descZh": "面向 Windows 与 Linux 的运维排障技能集，内置 L0–L4 变更护栏、四档沟通深度与脱敏 Bug 反馈导出。"
+   "descEn": "DSH agent preset for Windows and Linux system troubleshooting, for everyone from beginners to experts: plain-language questions, four communication-depth tiers, read-only first with L0-L4 change guardrails, and redacted bug reports.",
+   "descZh": "面向小白到专家的 Windows 与 Linux 系统排障 Agent 预设：大白话提问、四档沟通深度，先只读后动手、L0–L4 变更护栏与脱敏 Bug 反馈导出。"
   },
   {
    "file": "sd0426301x-dotcom__dsh-knowledge-base.yml",
@@ -140801,6 +140891,16 @@
    "stars": null,
    "descEn": "Runs a complete HR workbench inside DSH — a 3D office, recruiting pipeline (resume, interview, written test, score), employee roster, files, attendance, performance, training and analytics — with the site’s AI assistant answering through the model DSH already runs.",
    "descZh": "在 DSH 里跑一整套 HR 工作台——3D 办公室、招聘流水线（简历、面试、笔试、综合成绩）、员工花名册、文件柜、考勤、绩效、培训与人事分析——站内 AI 助手直接用 DSH 的模型回答。"
+  },
+  {
+   "file": "Xshi-233__dsh-auto-update.yml",
+   "name": "Xshi-233/dsh-auto-update",
+   "url": "https://github.com/Xshi-233/dsh-auto-update",
+   "category": "market",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Sidebar update workbench for installed DSH plugins: checks npm for newer versions on a schedule and upgrades them one by one, switches or uninstalls a plugin at a chosen version after backing up the current copy, and runs a health check that reports duplicate updaters, duplicate patch entries and missing plugin directories. Note: registers HTTP routes without DSH route admission.",
+   "descZh": "已装 DSH 插件的更新工作台：定时检查 npm 新版本并逐个升级，可把任意插件切换或卸载到指定版本（切换前先整份备份），并附带体检，报告多重更新器、补丁条目重复与插件目录缺失。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
   },
   {
    "file": "xskhy-kongyi__dsh-conversation-vault.yml",
