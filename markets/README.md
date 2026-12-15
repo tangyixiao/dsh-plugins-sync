@@ -3,13 +3,13 @@
 | 来源 | 通道 | 状态 | 插件条目 | 内容快照时间 |
 |---|---|---|---:|---|
 | [Awesome DSH Plugin](https://awesome-dsh-plugin.com/index.json) | stable | fresh | 8331 | 2026-12-15T12:45:17.986Z |
-| [Open Plugin Market](https://dshopen.org/index.json) | stable | fresh | 1702 | 2026-12-15T12:45:19.241Z |
+| [Open Plugin Market](https://dshopen.org/index.json) | stable | fresh | 1702 | 2026-12-15T14:14:30.497Z |
 | [DSH Marketplace](https://dshmarketplace.dev/market/index.json) | stable | fresh | 2662 | 2026-12-10T23:14:19.122Z |
-| [DSH Plugin Hub](https://dpharness.com/market/index.json) | stable | fresh | 9695 | 2026-12-15T12:45:31.246Z |
+| [DSH Plugin Hub](https://dpharness.com/market/index.json) | stable | fresh | 9691 | 2026-12-15T14:14:38.346Z |
 | [Tangyixiao DSH Market](https://tangyixiao.github.io/dsh-plugin-market/index.json) | stable | fresh | 13619 | 2026-12-15T12:45:32.472Z |
 | [Tangyixiao DSH Market Preview](https://tangyixiao.github.io/dsh-plugin-market/preview/index.json) | preview | fresh | 13619 | 2026-12-15T12:45:33.621Z |
 
-合计：13737 个包名，49628 条来源记录，53378 条版本记录，3004 个版本来源或兼容声明冲突。
+合计：13737 个包名，49624 条来源记录，53374 条版本记录，2997 个版本来源或兼容声明冲突。
 
 快照时间仅在内容变化时更新；每次在线检查见 GitHub Actions 日志。cached 表示本轮失败后保留了上次成功数据。
 稳定版与预览版分别保留。同名版本冲突不自动选胜者，完整声明在各来源快照中，聚合文件保留可追溯的记录位置。
