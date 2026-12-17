@@ -6,160 +6,160 @@
       "plugins": [
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-deepseek-chat-import",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-deepseek-chat-import@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-deepseek-chat-import@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-auto-review",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-auto-review@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-auto-review@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-badge-skill-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-badge-skill-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-cot-translation-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-cot-translation-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-forge-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-forge-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-forge-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-inspector-profile",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-inspector-profile@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-inspector-profile@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-plugin-market-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-plugin-market-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-ralph-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-ralph-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-ralph-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-session-search",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-session-search@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-session-search@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-session-titles-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-session-titles-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-session-titles-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-terminal-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-terminal-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-tool-worktree",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-tool-worktree@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-tool-worktree@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-experimental-voice-input-bundle",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-experimental-voice-input-bundle@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-experimental-voice-input-bundle@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-personalized-recommendations",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-personalized-recommendations@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-personalized-recommendations@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-web-app",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
@@ -186,10 +186,10 @@
         },
         {
           "name": "@linxin666/dsh-client-ui-skill-explorer",
-          "version": "0.4.26",
+          "version": "0.4.28",
           "source": {
             "type": "npm",
-            "spec": "@linxin666/dsh-client-ui-skill-explorer@0.4.26"
+            "spec": "@linxin666/dsh-client-ui-skill-explorer@0.4.28"
           },
           "status": "enabled",
           "origin": "direct"
@@ -206,50 +206,50 @@
         },
         {
           "name": "@michengai/dsh-archive-manager",
-          "version": "1.8.2",
+          "version": "1.10.0",
           "source": {
             "type": "npm",
-            "spec": "@michengai/dsh-archive-manager@1.8.2"
+            "spec": "@michengai/dsh-archive-manager@1.10.0"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "@michengai/dsh-code-review",
-          "version": "1.0.20",
+          "version": "1.0.22",
           "source": {
             "type": "npm",
-            "spec": "@michengai/dsh-code-review@1.0.20"
+            "spec": "@michengai/dsh-code-review@1.0.22"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "@michengai/dsh-codex-ui",
-          "version": "2.4.21",
+          "version": "2.4.23",
           "source": {
             "type": "npm",
-            "spec": "@michengai/dsh-codex-ui@2.4.21"
+            "spec": "@michengai/dsh-codex-ui@2.4.23"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "@michengai/dsh-im-connect",
-          "version": "1.0.62",
+          "version": "1.0.65",
           "source": {
             "type": "npm",
-            "spec": "@michengai/dsh-im-connect@1.0.62"
+            "spec": "@michengai/dsh-im-connect@1.0.65"
           },
           "status": "disabled",
           "origin": "direct"
         },
         {
           "name": "@michengai/dsh-skills-manager",
-          "version": "1.5.12",
+          "version": "1.5.17",
           "source": {
             "type": "npm",
-            "spec": "@michengai/dsh-skills-manager@1.5.12"
+            "spec": "@michengai/dsh-skills-manager@1.5.17"
           },
           "status": "disabled",
           "origin": "direct"
@@ -266,10 +266,10 @@
         },
         {
           "name": "@xmanrui/dsh-im",
-          "version": "5.14.0",
+          "version": "5.14.1",
           "source": {
             "type": "npm",
-            "spec": "@xmanrui/dsh-im@5.14.0"
+            "spec": "@xmanrui/dsh-im@5.14.1"
           },
           "status": "enabled",
           "origin": "direct"
@@ -286,10 +286,10 @@
         },
         {
           "name": "cc-safety-net",
-          "version": "2.9.6",
+          "version": "2.10.0",
           "source": {
             "type": "npm",
-            "spec": "cc-safety-net@2.9.6"
+            "spec": "cc-safety-net@2.10.0"
           },
           "status": "enabled",
           "origin": "direct"
@@ -356,30 +356,30 @@
         },
         {
           "name": "dsh-computer-use-win",
-          "version": "0.6.11",
+          "version": "0.7.0",
           "source": {
             "type": "npm",
-            "spec": "dsh-computer-use-win@0.6.11"
+            "spec": "dsh-computer-use-win@0.7.0"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-context",
-          "version": "0.95.1",
+          "version": "0.96.0",
           "source": {
             "type": "npm",
-            "spec": "dsh-context@0.95.1"
+            "spec": "dsh-context@0.96.0"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-cost-meter",
-          "version": "1.9.114",
+          "version": "1.9.119",
           "source": {
             "type": "npm",
-            "spec": "dsh-cost-meter@1.9.114"
+            "spec": "dsh-cost-meter@1.9.119"
           },
           "status": "enabled",
           "origin": "direct"
@@ -396,20 +396,20 @@
         },
         {
           "name": "dsh-genui",
-          "version": "0.3.4",
+          "version": "0.3.6",
           "source": {
             "type": "npm",
-            "spec": "dsh-genui@0.3.4"
+            "spec": "dsh-genui@0.3.6"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-onebot-qq",
-          "version": "0.11.2",
+          "version": "0.12.1",
           "source": {
             "type": "npm",
-            "spec": "dsh-onebot-qq@0.11.2"
+            "spec": "dsh-onebot-qq@0.12.1"
           },
           "status": "disabled",
           "origin": "direct"
@@ -426,30 +426,30 @@
         },
         {
           "name": "dsh-pr-release-workspace",
-          "version": "0.1.11",
+          "version": "0.1.12",
           "source": {
             "type": "npm",
-            "spec": "dsh-pr-release-workspace@0.1.11"
+            "spec": "dsh-pr-release-workspace@0.1.12"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-provider-doctor",
-          "version": "0.1.13",
+          "version": "0.1.14",
           "source": {
             "type": "npm",
-            "spec": "dsh-provider-doctor@0.1.13"
+            "spec": "dsh-provider-doctor@0.1.14"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-rewind-plugin",
-          "version": "0.28.0",
+          "version": "0.28.1",
           "source": {
             "type": "npm",
-            "spec": "dsh-rewind-plugin@0.28.0"
+            "spec": "dsh-rewind-plugin@0.28.1"
           },
           "status": "enabled",
           "origin": "direct"
@@ -476,20 +476,20 @@
         },
         {
           "name": "dsh-sylvan-appearance",
-          "version": "0.1.1",
+          "version": "0.1.2",
           "source": {
             "type": "npm",
-            "spec": "dsh-sylvan-appearance@0.1.1"
+            "spec": "dsh-sylvan-appearance@0.1.2"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-task-signal",
-          "version": "0.1.4",
+          "version": "0.1.5",
           "source": {
             "type": "npm",
-            "spec": "dsh-task-signal@0.1.4"
+            "spec": "dsh-task-signal@0.1.5"
           },
           "status": "enabled",
           "origin": "direct"
@@ -506,60 +506,60 @@
         },
         {
           "name": "dsh-version-manager",
-          "version": "0.1.12",
+          "version": "0.1.13",
           "source": {
             "type": "npm",
-            "spec": "dsh-version-manager@0.1.12"
+            "spec": "dsh-version-manager@0.1.13"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-whale-widget",
-          "version": "0.4.2",
+          "version": "0.4.3",
           "source": {
             "type": "npm",
-            "spec": "dsh-whale-widget@0.4.2"
+            "spec": "dsh-whale-widget@0.4.3"
           },
           "status": "disabled",
           "origin": "direct"
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.29",
+          "version": "0.1.30",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.29"
+            "spec": "dsh-workbuddy-connect-community@0.1.30"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-wsl-tool",
-          "version": "2.3.1",
+          "version": "2.3.3",
           "source": {
             "type": "npm",
-            "spec": "dsh-wsl-tool@2.3.1"
+            "spec": "dsh-wsl-tool@2.3.3"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-zcode-plan-bridge",
-          "version": "0.7.3",
+          "version": "0.7.4",
           "source": {
             "type": "npm",
-            "spec": "dsh-zcode-plan-bridge@0.7.3"
+            "spec": "dsh-zcode-plan-bridge@0.7.4"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dshmarket",
-          "version": "1.88.2",
+          "version": "1.88.4",
           "source": {
             "type": "npm",
-            "spec": "dshmarket@1.88.2"
+            "spec": "dshmarket@1.88.4"
           },
           "status": "enabled",
           "origin": "direct"
@@ -571,50 +571,50 @@
       "plugins": [
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-web-app",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@xmanrui/dsh-im",
-          "version": "5.14.0",
+          "version": "5.14.1",
           "source": {
             "type": "npm",
-            "spec": "@xmanrui/dsh-im@5.14.0"
+            "spec": "@xmanrui/dsh-im@5.14.1"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.29",
+          "version": "0.1.30",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.29"
+            "spec": "dsh-workbuddy-connect-community@0.1.30"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-zcode-plan-bridge",
-          "version": "0.7.3",
+          "version": "0.7.4",
           "source": {
             "type": "npm",
-            "spec": "dsh-zcode-plan-bridge@0.7.3"
+            "spec": "dsh-zcode-plan-bridge@0.7.4"
           },
           "status": "enabled",
           "origin": "direct"
@@ -626,20 +626,20 @@
       "plugins": [
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-headless",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-headless@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-headless@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
@@ -651,10 +651,10 @@
       "plugins": [
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
@@ -676,20 +676,20 @@
       "plugins": [
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-headless",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-headless@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-headless@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
@@ -701,20 +701,20 @@
       "plugins": [
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-web-app",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
@@ -726,20 +726,20 @@
       "plugins": [
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-web-app",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
@@ -756,10 +756,10 @@
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.29",
+          "version": "0.1.30",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.29"
+            "spec": "dsh-workbuddy-connect-community@0.1.30"
           },
           "status": "enabled",
           "origin": "direct"
@@ -781,20 +781,20 @@
         },
         {
           "name": "@deepseek-ai/dsh-base",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-base@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
         },
         {
           "name": "@deepseek-ai/dsh-web-app",
-          "version": "0.3.0-rc.2",
+          "version": "0.3.0-rc.3",
           "source": {
             "type": "npm",
-            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.2"
+            "spec": "@deepseek-ai/dsh-web-app@0.3.0-rc.3"
           },
           "status": "enabled",
           "origin": "host"
@@ -871,20 +871,20 @@
         },
         {
           "name": "dsh-context",
-          "version": "0.95.1",
+          "version": "0.96.0",
           "source": {
             "type": "npm",
-            "spec": "dsh-context@0.95.1"
+            "spec": "dsh-context@0.96.0"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-dream-skin",
-          "version": "11.29.0",
+          "version": "12.16.0",
           "source": {
             "type": "npm",
-            "spec": "dsh-dream-skin@11.29.0"
+            "spec": "dsh-dream-skin@12.16.0"
           },
           "status": "enabled",
           "origin": "direct"
@@ -921,10 +921,10 @@
         },
         {
           "name": "dsh-mnemon",
-          "version": "0.5.68",
+          "version": "0.5.70",
           "source": {
             "type": "npm",
-            "spec": "dsh-mnemon@0.5.68"
+            "spec": "dsh-mnemon@0.5.70"
           },
           "status": "enabled",
           "origin": "direct"
@@ -941,30 +941,30 @@
         },
         {
           "name": "dsh-pocket",
-          "version": "2.13.3",
+          "version": "2.13.4",
           "source": {
             "type": "npm",
-            "spec": "dsh-pocket@2.13.3"
+            "spec": "dsh-pocket@2.13.4"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-pr-release-workspace",
-          "version": "0.1.11",
+          "version": "0.1.12",
           "source": {
             "type": "npm",
-            "spec": "dsh-pr-release-workspace@0.1.11"
+            "spec": "dsh-pr-release-workspace@0.1.12"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-provider-doctor",
-          "version": "0.1.13",
+          "version": "0.1.14",
           "source": {
             "type": "npm",
-            "spec": "dsh-provider-doctor@0.1.13"
+            "spec": "dsh-provider-doctor@0.1.14"
           },
           "status": "enabled",
           "origin": "direct"
@@ -981,30 +981,30 @@
         },
         {
           "name": "dsh-sylvan-appearance",
-          "version": "0.1.1",
+          "version": "0.1.2",
           "source": {
             "type": "npm",
-            "spec": "dsh-sylvan-appearance@0.1.1"
+            "spec": "dsh-sylvan-appearance@0.1.2"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-task-signal",
-          "version": "0.1.4",
+          "version": "0.1.5",
           "source": {
             "type": "npm",
-            "spec": "dsh-task-signal@0.1.4"
+            "spec": "dsh-task-signal@0.1.5"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-version-manager",
-          "version": "0.1.12",
+          "version": "0.1.13",
           "source": {
             "type": "npm",
-            "spec": "dsh-version-manager@0.1.12"
+            "spec": "dsh-version-manager@0.1.13"
           },
           "status": "enabled",
           "origin": "direct"
@@ -1031,30 +1031,30 @@
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.29",
+          "version": "0.1.30",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.29"
+            "spec": "dsh-workbuddy-connect-community@0.1.30"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-zcode-plan-bridge",
-          "version": "0.7.3",
+          "version": "0.7.4",
           "source": {
             "type": "npm",
-            "spec": "dsh-zcode-plan-bridge@0.7.3"
+            "spec": "dsh-zcode-plan-bridge@0.7.4"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dshmarket",
-          "version": "1.88.2",
+          "version": "1.88.4",
           "source": {
             "type": "npm",
-            "spec": "dshmarket@1.88.2"
+            "spec": "dshmarket@1.88.4"
           },
           "status": "enabled",
           "origin": "direct"
