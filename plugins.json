@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T21:16:53.570Z",
- "count": 16009,
+ "generatedAt": "2026-12-17T06:15:12.980Z",
+ "count": 16018,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -42063,6 +42063,16 @@
    "descZh": "在 DSH 原生模型选择器里加入 Claude、Gemini 与本地 Ollama 模型，复用你已有的 Claude Code / Antigravity CLI 登录态而不是按量计费的 API Key，并为 Claude 提供可用的推理强度选择。"
   },
   {
+   "file": "dawangjiaowolaixunshan-dot__dsh-task-notify-bslab.yml",
+   "name": "dawangjiaowolaixunshan-dot/dsh-task-notify-bslab",
+   "url": "https://github.com/dawangjiaowolaixunshan-dot/dsh-task-notify-bslab",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Non-intrusive task completion, approval alert & multi-monitor focus notify for DSH (BSLab Suite): theme-aware frosted left-sidebar cards that never switch your active chat or steal focus, 15s auto-watch for long background tasks & approval/question blocks, in-place window flash, macOS dual-monitor HUD with auto-return, zero-permission active meeting & screen-share shield, persistent snooze & tomorrow 09:30 reminder, Watchlist (Cmd+Shift+D), plus cross-platform browser notification & chime.",
+   "descZh": "DSH 后台任务完成提醒、审批通知与多屏专注插件（BSLab 系列）：默认左侧工作区置顶清透磨砂卡片（绝不切走当前会话、不抢键盘焦点、跟随明暗主题与侧栏宽度），15 秒长任务与审批/提问阻塞全自动提醒，支持原地窗口闪动与 macOS 双屏防打字 HUD 居中呈报、零权限活跃会议与投屏防社死避让（一键放行 60m）、跨重启持久化的稍后提醒与明日 09:30 再办、⌘⇧D 关注列表及跨平台桌面通知与轻音提示。"
+  },
+  {
    "file": "Dawn-zZ__dsh-proactive-chat.yml",
    "name": "Dawn-zZ/dsh-proactive-chat",
    "url": "https://github.com/Dawn-zZ/dsh-proactive-chat",
@@ -45793,6 +45803,16 @@
    "descZh": "在 DSH 会话中任意选中文本后按 Ctrl+C，把选区还原为 Markdown 源码，保留标题、列表、GFM 表格、代码围栏与 TeX 公式。"
   },
   {
+   "file": "DrizzleGig__agent-beat.yml",
+   "name": "DrizzleGig/agent-beat",
+   "url": "https://github.com/DrizzleGig/agent-beat",
+   "category": "workflow",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Under current capability limits, an AI cannot guarantee that every choice it makes on its own will be correct, appropriate, or aligned with your needs — yet those choices often determine the outcome. agent-beat gives those decisions back to you: each recorded choice becomes a reviewable decision point with alternatives and evidence, kept in a decision tree whether it is adopted automatically within user-granted limits or decided by you through critical or item-by-item review; if the result falls short, return to that decision point, preview the impact, and roll back or fork from there. It does not rebuild the model; it lets AI work better for people.",
+   "descZh": "在现有能力制约下，AI 大模型无法保证每一次自主取舍都正确、恰当并符合你的需求，而这些取舍往往决定最终成果。agent-beat 把决策权交还给你：每个已登记的选择都会成为带备选和依据的决策点，无论是在用户授权范围内自动采用，还是经过关键处询问、逐项确认由你决定，都保存在决策树中；结果不满意时，回到对应决策点，预览影响后回退或改选分支。它不改造模型，而是让 AI 更好地为人工作。"
+  },
+  {
    "file": "DrizzleGig__dsh-novel-adult.yml",
    "name": "DrizzleGig/dsh-novel-adult",
    "url": "https://github.com/DrizzleGig/dsh-novel-adult",
@@ -47971,6 +47991,16 @@
    "stars": null,
    "descEn": "Wakes the main agent after any DSH restart so interrupted work resumes automatically — adds a restart tool and an optional canary that validates the boot and aborts with an alert before a broken restart.",
    "descZh": "DSH 重启后唤醒主 agent，让被打断的工作自动接着做；提供一个重启工具，以及可选的探针在启动异常时提前中止并告警。"
+  },
+  {
+   "file": "edwardashcombe-design__dsh-interactive-ui.yml",
+   "name": "edwardashcombe-design/dsh-interactive-ui",
+   "url": "https://github.com/edwardashcombe-design/dsh-interactive-ui",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Universal generative UI for DeepSeek Harness chat messages. The AI renders 12 interactive components (checklists, progress, selection, tables, comparisons, timeline, forms, flashcards, calendar, counter, tabs, accordion) inline when useful, with persistent state it can read and update.",
+   "descZh": "在 DeepSeek Harness 聊天消息中按对话上下文生成 12 种可交互组件（清单、进度条、选择、表格、对比、时间线、表单、记忆卡、日历、计数器、标签页、折叠面板），状态持久保存，AI 可读取并修改。"
   },
   {
    "file": "edwardhey__dsh-ponytail.yml",
@@ -74913,6 +74943,16 @@
    "descZh": "面向 DSH Agent 的分层记忆：人设卡常驻，核心记忆与派生索引每轮注入，Spark 卡片按触发词浮回，专题按需展开，并自带整理、遗忘与原生 Web 面板。"
   },
   {
+   "file": "kanbala1__dsh-gomoku-rapfi.yml",
+   "name": "kanbala1/dsh-gomoku-rapfi",
+   "url": "https://github.com/kanbala1/dsh-gomoku-rapfi",
+   "category": "fun",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Right-sidebar Gomoku against the current DeepSeek Harness session model, with an optional local Rapfi reference engine on Windows.",
+   "descZh": "在右侧栏与当前会话模型下五子棋，可选本地 Rapfi 引擎作参考（Windows）。"
+  },
+  {
    "file": "kanchengw__dsh-assembly.resume.yml",
    "name": "kanchengw/dsh-assembly.resume",
    "url": "https://github.com/kanchengw/dsh-assembly.resume",
@@ -78361,6 +78401,16 @@
    "stars": null,
    "descEn": "Dot-matrix appearance plugin for DeepSeek Harness: a halftone welcome page (portrait and deepseek/harness wordmark on one dot lattice), a dot-matrix launch splash, a reasoning-level badge printed in dots inside the composer (MAX in whale blue), a spinning dot sphere with an English status label while the model thinks, a fading caret dot trail, and a hover dot field with a whale-blue rail on sidebar buttons. Also re-inks the quieter chrome: frosted composer glass, a grey focus halo, whale-blue bold prose, whale-blue diffs, reading layout and a low-saturation code palette. Fifteen preferences live in the profile config and can be switched off one by one. Requires DSH >=0.2.2-rc.3.",
    "descZh": "DeepSeek Harness 的点阵外观插件：点阵欢迎页（人像与 deepseek/harness 字标共用一套网点）、点阵启动动画、输入框里用点阵印出的推理等级徽章（MAX 为鲸鱼蓝）、思考时旋转的点阵球与英文状态行、打字时的光标点阵拖尾，以及侧边栏按钮悬停点阵与鲸鱼蓝竖线。同时重绘了更安静的界面细节：磨砂输入框、灰色聚焦光环、鲸鱼蓝加粗文字、鲸鱼蓝 diff、阅读排版与低饱和代码配色。十五个偏好存在 profile 配置里，可逐项关闭。需要 DSH >=0.2.2-rc.3。"
+  },
+  {
+   "file": "kunanaxp__dsh-tokenspeed-a.yml",
+   "name": "kunanaxp/dsh-tokenspeed-a",
+   "url": "https://github.com/kunanaxp/dsh-tokenspeed-a",
+   "category": "usage",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Per-session output speed (tok/s) in a composer-dock pill, switchable between the current step and the current turn, with a panel showing per-step and per-turn history of output tokens, model time, tool time, TTFT and speed from provider-reported usage and persisted timings.",
+   "descZh": "在输入框停靠区显示会话的输出速度（tok/s），可切换本步 / 本轮口径；面板按每步和每轮列出输出 token、模型用时、工具用时、TTFT 与速度，只用厂商上报的 usage 和持久化时间戳计算。"
   },
   {
    "file": "KungerChen__dsh-next-message-predictor.yml",
@@ -93693,6 +93743,16 @@
    "descZh": "学术论文阅读工作台：支持 arXiv 与本地 Markdown/HTML 导入、段落级锚点笔记、划段提问提示词复制以及 BibTeX 与 Markdown 导出。"
   },
   {
+   "file": "MeliodasYa__dsh-timeguard.yml",
+   "name": "MeliodasYa/dsh-timeguard",
+   "url": "https://github.com/MeliodasYa/dsh-timeguard",
+   "category": "security",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Pre-execute local firewall and file snapshot rollback panel: takes SHA-256 snapshots before file edits with line-diff restore, and blocks destructive or secret-exposing shell commands.",
+   "descZh": "工具前置防火墙与文件快照回滚面板：在编辑文件前保存 SHA-256 快照并支持逐行差异恢复，拦截高危破坏性命令与密钥泄露风险。"
+  },
+  {
    "file": "MeliodasYa__dsh-token-lens.yml",
    "name": "MeliodasYa/dsh-token-lens",
    "url": "https://github.com/MeliodasYa/dsh-token-lens",
@@ -95501,6 +95561,16 @@
    "stars": null,
    "descEn": "Sidebar activity bell: a red badge counts sessions that finished, and clicking it swaps the sidebar list from workspace grouping to a day-grouped recent-activity list with a green dot on completions that have not been opened.",
    "descZh": "侧边栏活动铃铛：会话跑完后铃铛显示红色角标，点一下把工作区列表换成按天分组的最近活动列表，尚未打开过的完成项带绿点。"
+  },
+  {
+   "file": "minjie703-lab__dsh-ledger-tag.yml",
+   "name": "minjie703-lab/dsh-ledger-tag",
+   "url": "https://github.com/minjie703-lab/dsh-ledger-tag",
+   "category": "memory",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Append-only project conclusion ledger for DSH: entries with source, conditions and path/line/anchor-checked evidence, valid/doubt/void states with supersede chains, tag vocabulary, glossary gate, and session injection of a status card, ranked lessons and glossary summary; 11 ledger tools.",
+   "descZh": "给 DeepSeek Harness（DSH）用的追加式项目结论账本：条目带来源、适用条件与按路径/行号/锚点核查的证据，支持有效/存疑/作废三态与取代链，提供标签词表、术语表登记闸，并在会话中注入状态卡、分层教训与术语表摘要；共 11 个记账工具。"
   },
   {
    "file": "Minokun__dsh-quota.yml",
@@ -97991,6 +98061,16 @@
    "stars": null,
    "descEn": "DeepSeek API pricing reminder with a game HUD: Beijing-time countdowns to peak/off-peak windows, a draggable HP capsule with day/moonlight themes, and a nine-realm cultivation system with breakthrough animations.",
    "descZh": "按北京时间提醒 DeepSeek API 定价高峰/空闲时段的游戏化插件：可拖动血条胶囊、日夜主题、隐藏彩蛋与修仙突破动画。"
+  },
+  {
+   "file": "mozijian11__dsh-hero-wallpapers.yml",
+   "name": "mozijian11/dsh-hero-wallpapers",
+   "url": "https://github.com/mozijian11/dsh-hero-wallpapers",
+   "category": "theme",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Honor of Kings hero wallpaper gallery: switch heroes and skins in official high-resolution artwork (currently 3750 × 2112), preview fullscreen, download originals, apply a wallpaper as the DSH conversation and sidebar background, and sync new heroes and skins from the official database.",
+   "descZh": "王者荣耀英雄壁纸画廊：按英雄和皮肤切换官方高清原画（当前为 3750 × 2112），支持全屏预览、下载原图、把壁纸设为 DSH 对话区与左侧栏背景，并同步官方资料库中的新英雄与新皮肤。"
   },
   {
    "file": "mpinaev__dsh-context-governor.yml",
@@ -114159,8 +114239,8 @@
    "category": "workflow",
    "downloads": null,
    "stars": null,
-   "descEn": "Coordinate multiple agents via /beat with a shared message board, targeted @mention wake-up, and handoff graph replay.",
-   "descZh": "通过 /beat 协调多个智能体，提供共享消息板、定向 @ 提及唤醒与交接关系图回放。"
+   "descEn": "Run /swarmit to split work across agents on a shared message board, wake members with @mention, and replay the handoff graph.",
+   "descZh": "输入 /swarmit 把任务分给多个智能体，在共享消息板上协作，用 @mention 唤醒成员并回放交接关系图。"
   },
   {
    "file": "rhl88__dsh-session-delete.yml",
@@ -158391,6 +158471,16 @@
    "stars": null,
    "descEn": "Right-click any selected assistant reply and add it to the composer as a removable quote chip. The selected text is delivered to the model as hidden context, so your message bubble keeps only your own words.",
    "descZh": "选中助手回复中的一段文字，右键即可「加入对话」，以可移除的引用胶囊放进输入框；发送时原文作为隐藏上下文交给模型，消息气泡里只保留你自己的话。"
+  },
+  {
+   "file": "zojow123__dsh-solidworks-plus.yml",
+   "name": "zojow123/dsh-solidworks-plus",
+   "url": "https://github.com/zojow123/dsh-solidworks-plus",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Connects DeepSeek Harness to a running SOLIDWORKS desktop session on Windows with 24 tools and a bundled bridge for part, sheet-metal, surface and assembly modeling, mass-property and interference checks, drawings, and DXF/DWG, STEP, image and Blender-readable vertex-coloured PLY export; read-only by default. This fork adds sheet metal, surfaces, threads, face_fillet and coloured PLY to upstream @dshworks/dsh-solidworks 0.2.1, verified on SOLIDWORKS 2026 SP4.1.",
+   "descZh": "通过内置 Windows 桥接与 24 个工具让 DeepSeek Harness 连接本机运行中的 SOLIDWORKS，覆盖零件、钣金、曲面与装配建模、质量属性与干涉检查、工程图，以及 DXF/DWG、STEP、图片与 Blender 可读的逐角顶点色 PLY 导出，默认只读。本分支在上游 @dshworks/dsh-solidworks 0.2.1 基础上新增钣金、曲面、螺纹、face_fillet 与彩色 PLY，这些新增能力在 SOLIDWORKS 2026 SP4.1 上实测。"
   },
   {
    "file": "Zolobaby__dsh-model-grid.yml",
