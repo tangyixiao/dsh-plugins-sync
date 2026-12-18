@@ -3,16 +3,16 @@
     {
       "id": "awesome",
       "status": "fresh",
-      "plugins": 8397,
-      "sha256": "c1bed7b482d07653a2e77443d96a3bd3523c06876ebec9dfb17ec8fa05a875b0",
-      "snapshotAt": "2026-12-17T06:15:14.202Z"
+      "plugins": 8511,
+      "sha256": "6168fe067a129577c8e806a7765e28de538ff5154fa82e5c93d045c698103fa9",
+      "snapshotAt": "2026-12-18T05:40:35.934Z"
     },
     {
       "id": "open",
       "status": "fresh",
-      "plugins": 1714,
-      "sha256": "6f5a3cf0ab8911343c9eedf794192fc1feb19196af1e836c3503cd22653daa52",
-      "snapshotAt": "2026-12-17T06:15:15.452Z"
+      "plugins": 1733,
+      "sha256": "28ba0f0bd8f3243da8930d9549ae207ac35e17b796e5da4fc6a54b0de4f1ad39",
+      "snapshotAt": "2026-12-18T05:40:37.349Z"
     },
     {
       "id": "marketplace",
@@ -24,20 +24,22 @@
     {
       "id": "hub",
       "status": "fresh",
-      "plugins": 9718,
-      "sha256": "b900a40efbc44253ca2c109cbbd0afbb7fc6e463c52c8e76cc93f65d1686a46b",
-      "snapshotAt": "2026-12-17T06:15:21.435Z"
+      "plugins": 9836,
+      "sha256": "6c14583e2cb3bdf57c50807e09e791549c37f65f76eb3f3db5122287ef9cc801",
+      "snapshotAt": "2026-12-18T05:40:52.862Z"
     },
     {
       "id": "tangyixiao",
-      "status": "fresh",
+      "status": "cached",
+      "error": "Index exceeds 20 MiB per-source budget",
       "plugins": 13806,
       "sha256": "510979247256f22e7e0ac828f6413aba19a2bbc1060b5e07a273bb1440e12a58",
       "snapshotAt": "2026-12-17T06:15:23.064Z"
     },
     {
       "id": "tangyixiao-preview",
-      "status": "fresh",
+      "status": "cached",
+      "error": "Index exceeds 20 MiB per-source budget",
       "plugins": 13806,
       "sha256": "f8d4c6024ad0111f9dec327e4b86b146acafc07abc2f0db337de3e006062c62a",
       "snapshotAt": "2026-12-17T06:15:24.815Z"
@@ -45,9 +47,9 @@
   ],
   "summary": {
     "sources": 6,
-    "plugins": 13807,
-    "listings": 50103,
-    "versionRecords": 54583,
-    "conflicts": 2733
+    "plugins": 13985,
+    "listings": 50354,
+    "versionRecords": 54834,
+    "conflicts": 2863
   }
 }
