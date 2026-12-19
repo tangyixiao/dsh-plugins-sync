@@ -3,16 +3,16 @@
     {
       "id": "awesome",
       "status": "fresh",
-      "plugins": 8397,
-      "sha256": "c1bed7b482d07653a2e77443d96a3bd3523c06876ebec9dfb17ec8fa05a875b0",
-      "snapshotAt": "2026-12-17T06:15:14.202Z"
+      "plugins": 8693,
+      "sha256": "844fde2d43e0bb7c8fd42e0588ab89a9353f7f6bc1bf09d18d5bf9a48c3e5166",
+      "snapshotAt": "2026-12-19T12:36:16.661Z"
     },
     {
       "id": "open",
       "status": "fresh",
-      "plugins": 1714,
-      "sha256": "6f5a3cf0ab8911343c9eedf794192fc1feb19196af1e836c3503cd22653daa52",
-      "snapshotAt": "2026-12-17T06:15:15.452Z"
+      "plugins": 1759,
+      "sha256": "2a8d95cefc05ef119b736484ee435bde56d8169eaaf3668e4f9b8ce237973d91",
+      "snapshotAt": "2026-12-19T12:36:17.974Z"
     },
     {
       "id": "marketplace",
@@ -23,21 +23,24 @@
     },
     {
       "id": "hub",
-      "status": "fresh",
+      "status": "cached",
+      "error": "The operation was aborted due to timeout",
       "plugins": 9718,
       "sha256": "b900a40efbc44253ca2c109cbbd0afbb7fc6e463c52c8e76cc93f65d1686a46b",
       "snapshotAt": "2026-12-17T06:15:21.435Z"
     },
     {
       "id": "tangyixiao",
-      "status": "fresh",
+      "status": "cached",
+      "error": "Index exceeds 20 MiB per-source budget",
       "plugins": 13806,
       "sha256": "510979247256f22e7e0ac828f6413aba19a2bbc1060b5e07a273bb1440e12a58",
       "snapshotAt": "2026-12-17T06:15:23.064Z"
     },
     {
       "id": "tangyixiao-preview",
-      "status": "fresh",
+      "status": "cached",
+      "error": "Index exceeds 20 MiB per-source budget",
       "plugins": 13806,
       "sha256": "f8d4c6024ad0111f9dec327e4b86b146acafc07abc2f0db337de3e006062c62a",
       "snapshotAt": "2026-12-17T06:15:24.815Z"
@@ -45,9 +48,9 @@
   ],
   "summary": {
     "sources": 6,
-    "plugins": 13807,
-    "listings": 50103,
-    "versionRecords": 54583,
-    "conflicts": 2733
+    "plugins": 14080,
+    "listings": 50444,
+    "versionRecords": 54924,
+    "conflicts": 2954
   }
 }
