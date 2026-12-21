@@ -19,6 +19,7 @@ const write = (path, value, pretty = false) => {
   writeFileSync(path + '.tmp', text);
   renameSync(path + '.tmp', path);
 };
+const MAX_SOURCE_BYTES = 64 * 1024 * 1024;
 async function fetchIndex(url) {
   const response = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { 'User-Agent': 'dsh-plugins-sync/1.0' } });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -26,7 +27,7 @@ async function fetchIndex(url) {
   let size = 0;
   for await (const chunk of response.body) {
     size += chunk.length;
-    if (size > 20 * 1024 * 1024) throw new Error('Index exceeds 20 MiB per-source budget');
+    if (size > MAX_SOURCE_BYTES) throw new Error('Index exceeds 64 MiB per-source budget');
     chunks.push(chunk);
   }
   return JSON.parse(Buffer.concat(chunks).toString('utf8'));
