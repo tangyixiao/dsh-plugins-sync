@@ -426,10 +426,10 @@
         },
         {
           "name": "dsh-pr-release-workspace",
-          "version": "0.1.13",
+          "version": "0.1.14",
           "source": {
             "type": "npm",
-            "spec": "dsh-pr-release-workspace@0.1.13"
+            "spec": "dsh-pr-release-workspace@0.1.14"
           },
           "status": "enabled",
           "origin": "direct"
@@ -526,10 +526,10 @@
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.31",
+          "version": "0.1.32",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.31"
+            "spec": "dsh-workbuddy-connect-community@0.1.32"
           },
           "status": "enabled",
           "origin": "direct"
@@ -546,10 +546,10 @@
         },
         {
           "name": "dsh-zcode-plan-bridge",
-          "version": "0.7.5",
+          "version": "0.7.6",
           "source": {
             "type": "npm",
-            "spec": "dsh-zcode-plan-bridge@0.7.5"
+            "spec": "dsh-zcode-plan-bridge@0.7.6"
           },
           "status": "enabled",
           "origin": "direct"
@@ -601,20 +601,20 @@
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.31",
+          "version": "0.1.32",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.31"
+            "spec": "dsh-workbuddy-connect-community@0.1.32"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-zcode-plan-bridge",
-          "version": "0.7.5",
+          "version": "0.7.6",
           "source": {
             "type": "npm",
-            "spec": "dsh-zcode-plan-bridge@0.7.5"
+            "spec": "dsh-zcode-plan-bridge@0.7.6"
           },
           "status": "enabled",
           "origin": "direct"
@@ -756,10 +756,10 @@
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.31",
+          "version": "0.1.32",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.31"
+            "spec": "dsh-workbuddy-connect-community@0.1.32"
           },
           "status": "enabled",
           "origin": "direct"
@@ -951,10 +951,10 @@
         },
         {
           "name": "dsh-pr-release-workspace",
-          "version": "0.1.13",
+          "version": "0.1.14",
           "source": {
             "type": "npm",
-            "spec": "dsh-pr-release-workspace@0.1.13"
+            "spec": "dsh-pr-release-workspace@0.1.14"
           },
           "status": "enabled",
           "origin": "direct"
@@ -1031,20 +1031,20 @@
         },
         {
           "name": "dsh-workbuddy-connect-community",
-          "version": "0.1.31",
+          "version": "0.1.32",
           "source": {
             "type": "npm",
-            "spec": "dsh-workbuddy-connect-community@0.1.31"
+            "spec": "dsh-workbuddy-connect-community@0.1.32"
           },
           "status": "enabled",
           "origin": "direct"
         },
         {
           "name": "dsh-zcode-plan-bridge",
-          "version": "0.7.5",
+          "version": "0.7.6",
           "source": {
             "type": "npm",
-            "spec": "dsh-zcode-plan-bridge@0.7.5"
+            "spec": "dsh-zcode-plan-bridge@0.7.6"
           },
           "status": "enabled",
           "origin": "direct"
