@@ -24,9 +24,9 @@
     {
       "id": "hub",
       "status": "fresh",
-      "plugins": 10081,
-      "sha256": "4d87295bddbfaae87a611393c5ee86a434fab4697721e6cc80489c6c41e4ee69",
-      "snapshotAt": "2026-12-21T12:55:04.899Z"
+      "plugins": 10147,
+      "sha256": "cfeba47cd1c4f13de0225699a2d12c1b4ab6cdc5beb51a4f4f574b275cf7957a",
+      "snapshotAt": "2026-12-21T15:53:21.012Z"
     },
     {
       "id": "tangyixiao",
@@ -45,9 +45,9 @@
   ],
   "summary": {
     "sources": 6,
-    "plugins": 14316,
-    "listings": 51909,
-    "versionRecords": 56149,
-    "conflicts": 3110
+    "plugins": 14351,
+    "listings": 51975,
+    "versionRecords": 56215,
+    "conflicts": 3136
   }
 }
