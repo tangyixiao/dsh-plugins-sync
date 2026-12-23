@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T23:23:37.459Z",
- "count": 16988,
+ "generatedAt": "2026-12-23T14:09:19.278Z",
+ "count": 16989,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -128431,6 +128431,16 @@
    "stars": null,
    "descEn": "Permanently deletes a DSH session from the \"Delete session\" item in the sidebar session row's overflow menu, behind a confirmation dialog that says the deletion cannot be undone and that there is no recycle bin: the session is archived, its log directory is removed from disk, and its id is detached from every workspace so the row actually disappears. A live session is stopped first and refused without an explicit force flag. The same operation is a delete_session tool and a /delete-session command, and the menu item reaches the host over an authenticated /api route instead of a command dispatch, so it also works on a session that is not currently open.",
    "descZh": "在侧栏会话行的「⋯」菜单里永久删除一个会话，确认对话框明确说明不可撤销、没有回收站：先归档，再从磁盘移除日志目录，最后把它的 id 从各个工作区摘掉，侧栏那一行才真正消失。仍在运行的会话会先被停止，不加显式的 force 标记则拒绝删除。同一操作也提供 delete_session 工具与 /delete-session 命令；菜单项走的是带鉴权的 /api 路由而不是命令行派发，所以对当前没打开的会话同样有效。"
+  },
+  {
+   "file": "skillpie__dsh-plugins--dsh-tokenbank-provider.yml",
+   "name": "skillpie/dsh-plugins#dsh-tokenbank-provider",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-tokenbank-provider",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "TokenBank shared models, the SkillPie SKILL marketplace for creating, discovering, installing and publishing skills, and WeCoup, the coupon assistant inside WeChat ClawBot: SkillPie products installed together in one DSH plugin, with more practical sections coming soon. Note: registers HTTP routes without DSH route admission.",
+   "descZh": "TokenBank 共享模型、技能派SKILL市场的创作/发现/安装/发布平台，以及装进微信 ClawBot 的查券助手微小券，SkillPie 旗下产品一键装齐，后续将推出更多实用板块。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
   },
   {
    "file": "skj1023__dsh-sidebar-groups.yml",
