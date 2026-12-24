@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T23:19:17.003Z",
- "count": 17134,
+ "generatedAt": "2026-12-24T06:28:42.276Z",
+ "count": 17144,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -48331,6 +48331,36 @@
    "stars": null,
    "descEn": "A Claude Desktop-inspired composer slider for adjusting model reasoning effort with click, drag, or keyboard controls.",
    "descZh": "借鉴 Claude Desktop 的思考强度滑块，在输入框中通过点击、拖拽或键盘调整模型推理档位。"
+  },
+  {
+   "file": "drscrewdriver__dsh-docx-sidebar.yml",
+   "name": "drscrewdriver/dsh-docx-sidebar",
+   "url": "https://github.com/drscrewdriver/dsh-docx-sidebar",
+   "category": "docs",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A dsh-better-sidebar reading view for .docx files: headings from the style map, paragraphs, lists, real table cells, inline pictures and header notes. Ceilings on archive size, per-part inflated bytes and rendered blocks keep a document from freezing the tab.",
+   "descZh": "dsh-better-sidebar 的 .docx 阅读视图：按样式表识别标题，还原段落、列表、真实表格单元格、内嵌图片与页眉注释。归档体积、单部件解压字节与渲染块数均有上限，文档不会卡死标签页。"
+  },
+  {
+   "file": "drscrewdriver__dsh-opensheet-sidebar.yml",
+   "name": "drscrewdriver/dsh-opensheet-sidebar",
+   "url": "https://github.com/drscrewdriver/dsh-opensheet-sidebar",
+   "category": "docs",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A dsh-better-sidebar reader for CSV/TSV/PSV files and xlsx/xlsm workbooks: a sortable, filterable table with sheet tabs. Ceilings on rows, columns and cells, plus two zip-container gates, keep an input from freezing the tab.",
+   "descZh": "dsh-better-sidebar 的表格读取视图：读取 CSV/TSV/PSV 与 xlsx/xlsm 工作簿，表头可点击排序、可按子串筛选，多工作表以标签切换。行数、列数与单元格数均有上限，另有两道 zip 容器闸门，任何输入都不会卡死标签页。"
+  },
+  {
+   "file": "drscrewdriver__dsh-pptx-sidebar.yml",
+   "name": "drscrewdriver/dsh-pptx-sidebar",
+   "url": "https://github.com/drscrewdriver/dsh-pptx-sidebar",
+   "category": "docs",
+   "downloads": null,
+   "stars": null,
+   "descEn": "A dsh-better-sidebar reading view for .pptx decks: slides in deck order, bullet levels, speaker notes and inline pictures. Ceilings on archive size, per-part inflated bytes and slide count keep a deck from freezing the tab.",
+   "descZh": "dsh-better-sidebar 的 .pptx 阅读视图：按演示顺序列出幻灯片，还原项目符号层级、演讲者备注与内嵌图片。归档体积、单部件解压字节与幻灯片数量均有上限，演示文稿不会卡死标签页。"
   },
   {
    "file": "drshy-org__lightroom-py.yml",
@@ -129513,6 +129543,56 @@
    "descZh": "在侧栏会话行的「⋯」菜单里永久删除一个会话，确认对话框明确说明不可撤销、没有回收站：先归档，再从磁盘移除日志目录，最后把它的 id 从各个工作区摘掉，侧栏那一行才真正消失。仍在运行的会话会先被停止，不加显式的 force 标记则拒绝删除。同一操作也提供 delete_session 工具与 /delete-session 命令；菜单项走的是带鉴权的 /api 路由而不是命令行派发，所以对当前没打开的会话同样有效。"
   },
   {
+   "file": "skillpie__dsh-plugins--dsh-datasource.yml",
+   "name": "skillpie/dsh-plugins#dsh-datasource",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-datasource",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Connect SQLite, PostgreSQL, or MySQL databases in DeepSeek Harness: browse table structure and data, run SQL, and let the assistant query and edit data directly in the conversation.",
+   "descZh": "在 DeepSeek Harness 中连接 SQLite / PostgreSQL / MySQL 数据源：浏览表结构与数据、执行 SQL，也可以在对话里让助手直接查数和改数。"
+  },
+  {
+   "file": "skillpie__dsh-plugins--dsh-gitx.yml",
+   "name": "skillpie/dsh-plugins#dsh-gitx",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-gitx",
+   "category": "git",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Git workbench for DeepSeek Harness: session-header chips keep branch, change count and sync state at hand for in-place switching, review and pull/push; the full window adds a lane commit graph, block-level staging, interactive rebase and history rewrite with restore points, batch cherry-pick, a three-way conflict editor, inline blame, worktree management and Git LFS import/export.",
+   "descZh": "DeepSeek Harness 的 Git 工作台：会话标题栏芯片常驻分支、改动数与同步状态，可就地切分支、看改动、拉取推送；完整窗口提供泳道提交图、逐块暂存、带恢复点的交互式变基与历史改写、批量 cherry-pick、三方冲突编辑器、行内 blame、worktree 管理与 Git LFS 迁入迁出。"
+  },
+  {
+   "file": "skillpie__dsh-plugins--dsh-project-report.yml",
+   "name": "skillpie/dsh-plugins#dsh-project-report",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-project-report",
+   "category": "workflow",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Project reporting in the DSH sidebar: draft a per-project report from its git commits and session records with one click, run it on a built-in schedule with a configurable daily cutover offset, and optionally submit Moka overtime automatically; all sessions of a project share one report.",
+   "descZh": "侧栏「项目汇报」：一键整理本项目的代码提交与会话记录生成工作汇报，支持内置定时运行与自定义每日切分偏移，可选自动提交 Moka 加班；同一项目的所有会话共享同一份汇报。"
+  },
+  {
+   "file": "skillpie__dsh-plugins--dsh-remote-relay.yml",
+   "name": "skillpie/dsh-plugins#dsh-remote-relay",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-remote-relay",
+   "category": "remote",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Reach any DeepSeek Harness host by its 8-digit code through a relay origin: a browser-surface remote control with relay-prefixed GUI passthrough, per-host WebSocket muxing, a visitor fetch/WebSocket shim that rewrites same-origin calls, owner-only HTTP APIs, and optional concealment of the code in the URL via an origin-level Service Worker. Off by default; it must be enabled from the owner panel in the sidebar. Once enabled, it connects out to the author's relay dsh.skillpie.cn, and whoever holds the code gets full control of the GUI on this machine.",
+   "descZh": "凭 8 位码经中转服务器连接任意 DeepSeek Harness 主机：relay 前缀透传的 GUI 远程控制，按主机多路复用 WebSocket，访客侧 fetch/WebSocket shim 全量重写同源请求，属主 HTTP API 限定宿主角色，并可用 origin 级 Service Worker 隐藏 URL 中的码。默认关闭，需在属主侧栏面板主动开启。开启后会外连作者运营的中转站 dsh.skillpie.cn，拿到远程码的人就获得这台机器上完整的 GUI 控制权。"
+  },
+  {
+   "file": "skillpie__dsh-plugins--dsh-termbar.yml",
+   "name": "skillpie/dsh-plugins#dsh-termbar",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-termbar",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Terminal panel toggle for the DSH web GUI: a header button that opens and closes a bottom terminal panel backed by a PTY engine over the subprocess service, with a same-origin control API, WebSocket I/O, session list and scrollback.",
+   "descZh": "终端栏：在 Web GUI 右上角工具区添加终端开关按钮，点按打开/关闭底部终端面板；PTY 引擎跑在 subprocess 服务上，同源控制 API + WebSocket I/O，支持会话列表与回滚缓冲。"
+  },
+  {
    "file": "skillpie__dsh-plugins--dsh-tokenbank-provider.yml",
    "name": "skillpie/dsh-plugins#dsh-tokenbank-provider",
    "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-tokenbank-provider",
@@ -129521,6 +129601,26 @@
    "stars": null,
    "descEn": "TokenBank shared models, the SkillPie SKILL marketplace for creating, discovering, installing and publishing skills, and WeCoup, the coupon assistant inside WeChat ClawBot: SkillPie products installed together in one DSH plugin, with more practical sections coming soon. Note: registers HTTP routes without DSH route admission.",
    "descZh": "TokenBank 共享模型、技能派SKILL市场的创作/发现/安装/发布平台，以及装进微信 ClawBot 的查券助手微小券，SkillPie 旗下产品一键装齐，后续将推出更多实用板块。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
+  },
+  {
+   "file": "skillpie__dsh-plugins--dsh-vibeboard.yml",
+   "name": "skillpie/dsh-plugins#dsh-vibeboard",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-vibeboard",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Publishes HTML dashboards built in the chat as a sidebar panel, with manual or scheduled refresh, optional read-only query scripts backed by dsh-datasource, light/dark theme sync, real thumbnails, and offline HTML export. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+   "descZh": "把对话里生成的 HTML 看板发布成侧栏面板，支持手动或定时刷新、可绑定基于 dsh-datasource 的只读取数脚本、明暗主题同步、真实缩略图与离线 HTML 导出。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+  },
+  {
+   "file": "skillpie__dsh-plugins--dsh-webkit.yml",
+   "name": "skillpie/dsh-plugins#dsh-webkit",
+   "url": "https://github.com/skillpie/dsh-plugins/tree/main/dsh-webkit",
+   "category": "browser",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Element picker and free-size viewport for the right-sidebar browser: hover-highlight a page element to send its selector, styles and HTML snippet into the chat draft, and resize the webview to remembered device presets with auto-fit scaling.",
+   "descZh": "右侧栏浏览器的元素拾取与自由尺寸视口：悬停高亮页面元素，把选择器、样式与 HTML 片段送进对话草稿；视口条按设备档（手机/平板/桌面/幻灯片）或自定义尺寸缩放网页视图。"
   },
   {
    "file": "skj1023__dsh-sidebar-groups.yml",
