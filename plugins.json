@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T22:10:27.761Z",
- "count": 17661,
+ "generatedAt": "2026-12-27T06:08:41.557Z",
+ "count": 17665,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -30753,6 +30753,16 @@
    "descZh": "为 DSH Host 提供经认证的局域网、Tailnet 与公网 HTTPS 接入，支持持久主机身份、配对和二维码配置。"
   },
   {
+   "file": "baixiaomi-ai__orbit-memory.yml",
+   "name": "baixiaomi-ai/orbit-memory",
+   "url": "https://github.com/baixiaomi-ai/orbit-memory",
+   "category": "memory",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Local-first memory for DeepSeek Harness that warms memories when recalled, brings relevant or due ones back into context, gates settling on verified evidence, shatters contradicted ones into nebula records, and includes an interactive star-map sidebar.",
+   "descZh": "面向 DeepSeek Harness 的本地记忆插件：记忆被想起时加温，按相关度或到期时间回到上下文，需正证据才能落地，被推翻的会碎成星云体，并附带可交互的记忆星图侧栏。"
+  },
+  {
    "file": "baixiaoustc__dsh-kidlab--plugins-kid-coder.yml",
    "name": "baixiaoustc/dsh-kidlab#kid-coder",
    "url": "https://github.com/baixiaoustc/dsh-kidlab/tree/main/plugins/kid-coder",
@@ -58763,6 +58773,16 @@
    "descZh": "把右侧文件树里的文件/文件夹行拖进对话框，或右键该行，插入一个 @路径 引用芯片；芯片通道被拒绝时退化为纯文本。松手位置不在对话框上时不做任何事。"
   },
   {
+   "file": "gang1711__dsh-long-message-to-txt.yml",
+   "name": "gang1711/dsh-long-message-to-txt",
+   "url": "https://github.com/gang1711/dsh-long-message-to-txt",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Automatically turns a 3,500+ character composer draft into a UTF-8 TXT attachment and leaves a short summary; upload failures keep the original text, and the message is still sent with Enter.",
+   "descZh": "输入框草稿达到 3500 字后自动转为带 BOM 的 UTF-8 TXT 附件并换成简短摘要，仍由您按 Enter 发送；上传失败保留原文。"
+  },
+  {
    "file": "gangchen0470__dsh-beeapi-balance.yml",
    "name": "gangchen0470/dsh-beeapi-balance",
    "url": "https://github.com/gangchen0470/dsh-beeapi-balance",
@@ -61021,6 +61041,16 @@
    "stars": null,
    "descEn": "A star at the right end of the conversation header that keeps web pages and opens each one as a Browser tab in the right sidebar, with a per-row \"open in system browser\" fallback for sites that refuse to be embedded. The list lives in the browser's local storage, so it is shared by every conversation in the profile; the star appears only while a conversation is open.",
    "descZh": "对话标题栏右端的五角星：收藏常看的网址，点一下就在右侧栏的浏览器里打开，每行还能用系统浏览器打开（应对禁止内嵌的站点）。列表存在本机浏览器里，同一个 profile 的每个对话都能用；没有打开对话时按钮不显示。"
+  },
+  {
+   "file": "gmx369x__dsh-tidelight.yml",
+   "name": "gmx369x/dsh-tidelight",
+   "url": "https://github.com/gmx369x/dsh-tidelight",
+   "category": "theme",
+   "downloads": null,
+   "stars": null,
+   "descEn": "An English version of the LumaTide 0.3.6 theme with a changed home screen: editable quick-start cards, activity days that open their chats, and glass charts that crack and break to show a second chart. It also adds a whale opening animation that can be skipped or turned off, a 14-day activity strip in the sidebar, and pixel pets that jump by themselves. Use it instead of LumaTide, not alongside it.",
+   "descZh": "LumaTide 0.3.6 主题英文衍生版，重构了主屏交互：支持可编辑快速启动卡、点击活跃日期直达对应对话、可击碎切换第二图表的玻璃图表，并新增可跳过或关闭的鲸鱼开场动画、侧栏 14 天活跃条与自主跳跃的像素宠物。请替代而非与 LumaTide 同装。"
   },
   {
    "file": "gmzybzc__dsh-kb-lite.yml",
@@ -80249,8 +80279,8 @@
    "category": "workflow",
    "downloads": null,
    "stars": null,
-   "descEn": "Runs trusted workspace workflows locally with a single-line Run/Cancel console, hover guidance, isolated native-agent execution, live step progress and product notifications. v0.5.1 fixes native child-session startup so configured models can execute workflow steps, and reports startup or interruption failures accurately. Hot updates leave workspace recipes, run artifacts and published products untouched. Also includes command guardrails, optional bounded subagents and usage observation.",
-   "descZh": "在本机运行受信任的工作区工作流：输入框上方提供带悬停提示的单行运行/取消控制台、隔离原生子智能体执行、实时步骤进度与产品完成通知。0.5.1 修复原生隔离子会话启动，让配置的模型可以执行工作流步骤，并如实报告启动失败或中断；热更新不会改写工作区配方、运行产物或已发布产品。另含命令护栏、可选受控子代理与用量观测。"
+   "descEn": "Runs local serial workspace workflows with a single-line Run/Cancel console, hover guidance, isolated native-agent steps, live progress and product notifications. Commands ask for human approval by default; they run directly only when a trusted recipe explicitly allows them, or one at a time after you click Run and choose Approve once or Reject in the console. Ordinary DSH tool calls have no interactive approval and fail closed. Each new run freezes normalized recipes and engine-managed templates, verifies digests on submit and retry, and discloses that external scripts and dependencies remain unfrozen. Hot updates leave workspace recipes, run artifacts and published products untouched.",
+   "descZh": "在本机串行运行工作区工作流：输入框上方提供带悬停提示的单行运行/取消控制台，支持隔离原生子智能体步骤、实时进度与产品完成通知。命令默认需人工批准 ask；只有可信配方显式 allow 才直接执行，或由你在运行控制台点运行后逐条选择“批准一次”或“拒绝”，每次运行/重试都不继承批准。普通 DSH 工具调用没有交互审批，未获批准的 ask 会安全停下。每次新运行冻结规范化配方与引擎托管模板，在提交和重试前校验摘要，并披露外部脚本与依赖未被冻结。热更新不会改写工作区配方、运行产物或已发布产品。"
   },
   {
    "file": "jy2881__dsh-locust-loadbench.yml",
@@ -113693,6 +113723,16 @@
    "descZh": "为 DSH Web GUI 复刻 Claude Code Desktop 的视觉与交互——象牙白/暖黑双画布、陶烬橙强调色、三字体排版、权限分段控件与品牌切换，以 CSS 覆盖与客户端 DOM override 实现。"
   },
   {
+   "file": "nxwish__dsh-liquid-glass.yml",
+   "name": "nxwish/dsh-liquid-glass",
+   "url": "https://github.com/nxwish/dsh-liquid-glass",
+   "category": "theme",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Liquid Glass UI for DeepSeek Harness: glass buttons, menus, dialogs, the composer card and the workspace view options, plus an appearance studio for surface, tint, blur, accent color, and light/dark themes.",
+   "descZh": "DeepSeek Harness 的液态玻璃界面：玻璃按钮、菜单、弹窗、输入卡片与工作区视图选项，并提供可调表面、着色、模糊、强调色及浅色/深色主题的外观控制台。"
+  },
+  {
    "file": "nxz1026__dsh-tray.yml",
    "name": "nxz1026/dsh-tray",
    "url": "https://github.com/nxz1026/dsh-tray",
@@ -132529,8 +132569,8 @@
    "category": "memory",
    "downloads": null,
    "stars": null,
-   "descEn": "Portable agent knowledge base in plain OKF v0.2 Markdown: 13 wiki_* read/write tools, progressive disclosure, backlinks, gated writes via AGENTS.md rules, auto index/log maintenance, linting, and named multi-bundle switching (session-level or global).",
-   "descZh": "纯 OKF v0.2 Markdown 的通用 agent 知识库：13 个 wiki_* 读写工具、渐进披露、backlinks、AGENTS.md 门控写入、index/log 自动维护、lint 体检，以及命名多目录 bundle 切换（会话级或全局）。"
+   "descEn": "DSH wiki: Open Knowledge Format v0.3, Karpathy's llm-wiki pattern; progressive disclosure; per-category rules; auto-maintained index/log; global/project wikis.",
+   "descZh": "DSH 本地 Markdown 知识库：遵循 Open Knowledge Format v0.3，沿用 Karpathy 的 llm-wiki 范式；多分类可分别设规则，存下约定、踩坑和流程，按渐进披露（list → search → get）查阅、补充，自动维护索引和日志；支持全局库与项目/工作区库。"
   },
   {
    "file": "Sieuno__dsh-native-collab.yml",
@@ -133139,8 +133179,8 @@
    "category": "model",
    "downloads": null,
    "stars": null,
-   "descEn": "Manage multiple model providers and accounts in DeepSeek Harness: keep several API keys with automatic failover, sign in with ChatGPT or Grok Build subscriptions, inspect per-account quotas, balances and daily usage, and tune automatic compaction thresholds.",
-   "descZh": "统一管理多个模型提供商与账号：保存多把 API Key 并自动换号，支持 ChatGPT、Grok Build 订阅登录，分账号查看配额、余额和今日用量，并可调整自动压缩阈值。"
+   "descEn": "Manage Model Providers and Agent Providers in DeepSeek Harness: track per-account quotas, balances and usage, switch keys on failure, set per-provider compaction thresholds for native DSH providers, and optionally override Antigravity or Grok Build compaction thresholds (off by default to keep vendor defaults). Mounts the required ACP adapter so non-proxyable official Agents run as main Agents without reverse proxies.",
+   "descZh": "统一管理模型提供商与 Agent 提供商：查看各账号配额、余额与用量，支持多账号自动换号与 DSH 原生按提供商百分比压缩；Antigravity 与 Grok Build 各自可选覆盖外部默认压缩阈值，默认关闭并遵循厂商默认值，开启后提供商百分比优先、全局兜底。通过必需依赖自动挂载 ACP 适配器，让不允许反代的官方 Agent 无需反代即可接入 DSH 主会话。"
   },
   {
    "file": "SISCHOI__daruma--packages-dsh-daruma.yml",
