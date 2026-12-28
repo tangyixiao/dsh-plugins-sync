@@ -3,16 +3,16 @@
     {
       "id": "awesome",
       "status": "fresh",
-      "plugins": 9254,
-      "sha256": "bdd6445b3c6c23fcea7c30185536a09cc86ed70d7a72653d710b8beae7020b5b",
-      "snapshotAt": "2026-12-27T22:31:50.706Z"
+      "plugins": 9335,
+      "sha256": "02aa01fdac82343bc0d76e65a1efe91be1253c6f1a9e5e11551c47fe09035d1e",
+      "snapshotAt": "2026-12-28T22:48:18.524Z"
     },
     {
       "id": "open",
       "status": "fresh",
-      "plugins": 1839,
-      "sha256": "55ebd63478b6093c2d4e0dc106491aac0d57b11c98743dd7f02705ffa4ea0b22",
-      "snapshotAt": "2026-12-27T22:31:52.326Z"
+      "plugins": 1883,
+      "sha256": "732be942642768a32fdfa89eaa36ea2e424e996945b9ae55d020e58d6f2b0bdd",
+      "snapshotAt": "2026-12-28T22:48:19.962Z"
     },
     {
       "id": "marketplace",
@@ -24,30 +24,30 @@
     {
       "id": "hub",
       "status": "fresh",
-      "plugins": 10438,
-      "sha256": "cb4690714de947a9745894d1b09a2472293caab4671f8349e4e9a2857453a4df",
-      "snapshotAt": "2026-12-27T22:31:59.446Z"
+      "plugins": 10671,
+      "sha256": "8f171381747e502e346aa8f910298d4f9ef511067eb0ec737b1d5516c753650f",
+      "snapshotAt": "2026-12-28T22:48:26.341Z"
     },
     {
       "id": "tangyixiao",
       "status": "fresh",
-      "plugins": 14944,
-      "sha256": "9571092ca54e9e865b06f864a2a3da7700fc20c9575814b4b1cefd7c47de78d4",
-      "snapshotAt": "2026-12-27T22:32:00.928Z"
+      "plugins": 15060,
+      "sha256": "ecc155f15bdce21596b41f043a8a345e6b82926c0978f6a3b4af1d5ccbc3cd4a",
+      "snapshotAt": "2026-12-28T22:48:27.638Z"
     },
     {
       "id": "tangyixiao-preview",
       "status": "fresh",
-      "plugins": 14944,
-      "sha256": "6d91741c5a30171446859ffe1098e271288a938e3a0609cc213f2992d7c27e7a",
-      "snapshotAt": "2026-12-27T22:32:02.555Z"
+      "plugins": 15060,
+      "sha256": "8eca8aea3ab42489fb5ab9567a4b182b9a7b7d8a57dd9538a494c487a51e0d60",
+      "snapshotAt": "2026-12-28T22:48:28.863Z"
     }
   ],
   "summary": {
     "sources": 6,
-    "plugins": 14984,
-    "listings": 54081,
-    "versionRecords": 58227,
-    "conflicts": 3979
+    "plugins": 15214,
+    "listings": 54671,
+    "versionRecords": 59237,
+    "conflicts": 4330
   }
 }
