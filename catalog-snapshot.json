@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T22:31:49.283Z",
+  "generatedAt": "2026-12-28T22:48:17.315Z",
   "upstream": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
-  "upstreamCommit": "02f70abac389828d82ce12d1543dc823011bf7d7",
-  "inputSha256": "e5e07cfcf0d46df5453d93dcc71263b5af461d84603c9c659f608db763510686",
-  "upstreamCount": 17889,
-  "count": 17889,
+  "upstreamCommit": "fbca14055889a477fa4269746b04ba5536f9954a",
+  "inputSha256": "fe85dee6215aed05451d54d6e2b2ccc0b7c542f93b7e1acbdedec0b36fdfcb40",
+  "upstreamCount": 18095,
+  "count": 18095,
   "duplicateUrlCount": 0,
   "overrides": [
     {
