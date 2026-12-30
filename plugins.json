@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T20:14:13.684Z",
- "count": 18273,
+ "generatedAt": "2026-12-30T06:55:06.054Z",
+ "count": 18281,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -14723,6 +14723,16 @@
    "descZh": "审批等待期间，向执行 AI 提问，装了并启用 DSH 的自动审查插件时也可问自动审查 AI，问清风险与后果再决定；执行 AI 的回答会留在会话里。"
   },
   {
+   "file": "0x0air__dsh-message-search.yml",
+   "name": "0x0air/dsh-message-search",
+   "url": "https://github.com/0x0air/dsh-message-search",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Search message text across DeepSeek Harness sessions and jump to the exact message.",
+   "descZh": "在 DeepSeek Harness 的会话中搜索会话名和消息正文，点击结果即可跳转到原句。"
+  },
+  {
    "file": "0x2fovo__DeepSeek-Balance-Whale-Widget-Bowl.yml",
    "name": "0x2fovo/DeepSeek-Balance-Whale-Widget-Bowl",
    "url": "https://github.com/0x2fovo/DeepSeek-Balance-Whale-Widget-Bowl",
@@ -20773,6 +20783,16 @@
    "descZh": "通过 Ghost Downloader 官方 ghd 命令行提供八个工具，与桌面端共用同一队列；支持五种校验和，失败时给出可直接执行的下一步。"
   },
   {
+   "file": "a-molecule-of-ATP__dsh-local-models--packages-dsh-local-models.yml",
+   "name": "a-molecule-of-ATP/dsh-local-models#dsh-local-models",
+   "url": "https://github.com/a-molecule-of-ATP/dsh-local-models/tree/main/packages/dsh-local-models",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Hosts local GGUF models inside DSH: manages llama.cpp engines and model libraries, runs llama-server, and connects them through an OpenAI-compatible adapter, with per-model slim profiles and seven tuning tools. Note: registers anonymous HTTP routes (auth: 'anonymous') bypassing DSH route admission.",
+   "descZh": "在 DSH 中托管本地 GGUF 模型：管理 llama.cpp 引擎与模型库、启停 llama-server，并通过 OpenAI 兼容适配器接入对话；附带按模型裁剪的精简层与七个调优工具。注：注册了显式匿名（auth: 'anonymous'）HTTP 路由，绕过 DSH 路由准入。"
+  },
+  {
    "file": "a-molecule-of-ATP__dsh-subagent-model-guard.yml",
    "name": "a-molecule-of-ATP/dsh-subagent-model-guard",
    "url": "https://github.com/a-molecule-of-ATP/dsh-subagent-model-guard",
@@ -25421,6 +25441,16 @@
    "stars": null,
    "descEn": "Unofficial Memos panel for DSH with a sidebar list, Markdown rendering, a settings page, and read/write agent tools for self-hosted usememos notes.",
    "descZh": "非官方 Memos 面板插件：侧边栏列表、Markdown 渲染、独立设置页，以及读写 agent 工具，操作自托管 usememos 笔记。"
+  },
+  {
+   "file": "alveshelio__dsh-freehand-meter.yml",
+   "name": "alveshelio/dsh-freehand-meter",
+   "url": "https://github.com/alveshelio/dsh-freehand-meter",
+   "category": "agi",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Adds a minimal Freehand agent preset with one persistent bash shell, skills, and a FreeHand-style status line after each model call showing turn, context size, total tokens, and elapsed time.",
+   "descZh": "提供极简 Freehand 智能体预设：内置单个持久 bash 终端与技能支持，并在每次模型调用后展示 FreeHand 风格状态栏（含轮次、上下文大小、总 Token 数与耗时）。"
   },
   {
    "file": "Alvin-Sun6612__dsh-usage-monitor.yml",
@@ -33811,6 +33841,16 @@
    "stars": null,
    "descEn": "Keep this Mac awake as needed: always on, only while tasks run (with a grace period), or after display sleep and lock. Tune modes, grace, and menu-bar reminders in Settings. The menu-bar whale shows idle white, blue sweep while running, solid blue for completed-unread, gold sweep for confirmation, and opens tasks, a new chat, restart, or quit.",
    "descZh": "按需保持 Mac 常亮：一直常开、仅任务（含排队消息与后台任务，带宽限期）或熄屏锁屏后继续运行；设置页调整模式、宽限期与菜单栏提醒；顶部菜单栏鲸鱼显示空闲白、运行蓝闪、完成待查看静态蓝、待确认金闪，并可查看任务、新建对话、重启或退出。"
+  },
+  {
+   "file": "bluelan-star__dsh-task-pad.yml",
+   "name": "bluelan-star/dsh-task-pad",
+   "url": "https://github.com/bluelan-star/dsh-task-pad",
+   "category": "ui",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Shared to-do pad in the right sidebar (requires dsh-better-sidebar): you and the agent add, complete, and reorganize nested tasks, saved per session, workspace, or globally. Note: registers HTTP routes without DSH route admission.",
+   "descZh": "右侧栏里的共享待办清单（需先安装 dsh-better-sidebar）：你和 agent 都能添加、完成和整理嵌套任务，按本会话、本工作区或全局保存。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
   },
   {
    "file": "BlueOcean3214__dsh-handoff-session.yml",
@@ -84673,6 +84713,16 @@
    "descZh": "会话右上角的「重启 / 注销」电源按钮。"
   },
   {
+   "file": "KhalilJar__DSH-TermsTree.yml",
+   "name": "KhalilJar/DSH-TermsTree",
+   "url": "https://github.com/KhalilJar/DSH-TermsTree",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Collect unfamiliar terms from assistant replies or manual input into a workspace-scoped knowledge tree, organize them by parent and child, and record your own understanding, learning status and source sessions. Note: registers HTTP routes without DSH route admission.",
+   "descZh": "把回复里不懂的新名词或手动输入收进按工作区保存的术语知识树，按父子关系整理，并写下自己的理解、学习状态与来源会话。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
+  },
+  {
    "file": "KhalilJar__Remu-desktop-shortcuts.yml",
    "name": "KhalilJar/Remu-desktop-shortcuts",
    "url": "https://github.com/KhalilJar/Remu-desktop-shortcuts",
@@ -122153,6 +122203,16 @@
    "descZh": "贴在 DSH 窗口左上角的可拖动任务坞，三组按固定顺序排列：先是要人处理的会话（工具等待批准，或模型等待回答），再是此刻正在执行的会话，最后是你没看时跑完的结果。点任意一行直接打开对应会话，收起态的小胶囊显示三组各自的计数；拖胶囊或标题栏可以把它挪到任意位置，行依然可点；设置里一行开关能整体关掉。它只观察不干预：Host 侧记下两条阻塞路径的请求后原样交给真正的应答方，不改变任何判定。"
   },
   {
+   "file": "peturgeorgievv-factory__postfast-mcp--packages-dsh-postfast.yml",
+   "name": "peturgeorgievv-factory/postfast-mcp#dsh-postfast",
+   "url": "https://github.com/peturgeorgievv-factory/postfast-mcp/tree/main/packages/dsh-postfast",
+   "category": "tools",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Connects DSH to the hosted MCP server of PostFast, a social media scheduler, and adds five skills to plan, schedule and approve posts on Instagram, TikTok, Facebook, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky, Telegram and Google Business Profile, answer comments, and report how posts performed. New posts stay on hold until they are approved. Needs a PostFast API key.",
+   "descZh": "将 DSH 连接至社交媒体排期平台 PostFast 的托管 MCP 服务，并提供 5 项技能，用于规划、排期与审批 Instagram、TikTok、Facebook、YouTube、LinkedIn、X、Threads、Pinterest、Bluesky、Telegram 及 Google Business Profile 贴文、回复评论并汇报发布数据。新贴文默认暂存待审批，需自备 PostFast API Key。"
+  },
+  {
    "file": "peypey84__dsh-agens.yml",
    "name": "peypey84/dsh-agens",
    "url": "https://github.com/peypey84/dsh-agens",
@@ -139921,6 +139981,16 @@
    "stars": null,
    "descEn": "A long-term memory plugin for DeepSeek Harness. Every turn is judged and stored into a local SQLite (utterance / event / version / stage / decision), with a browsable panel.",
    "descZh": "给 DeepSeek Harness 的长期记忆插件。每轮聊完自动把话判一遍，存进本地 SQLite（话、事、版本、阶段、决定五层），带一块能翻能筛的面板。"
+  },
+  {
+   "file": "sqmhnca__dsh-win-proxy-auto.yml",
+   "name": "sqmhnca/dsh-win-proxy-auto",
+   "url": "https://github.com/sqmhnca/dsh-win-proxy-auto",
+   "category": "dev",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Personal-use fork of dsh-win-proxy: automatically switches the Windows system proxy, git/npm/pip proxy settings and the DSH outbound HTTP proxy on before network tools, and starts the proxy client when its port is down; automatic turn-off is opt-in.",
+   "descZh": "自用修改版（基于 Mowendao/dsh-win-proxy）：联网工具执行前自动打开 Windows 系统代理、git/npm/pip 代理和 DSH 自身请求代理，端口未监听时自动启动代理软件；自动关闭为可选项，默认只开不关。"
   },
   {
    "file": "SquareDance166123__dsh-mimic.yml",
@@ -174699,8 +174769,8 @@
    "category": "tools",
    "downloads": null,
    "stars": null,
-   "descEn": "Teaches one idea and one question at a time, draws local SVG math figures, and keeps study progress on disk.",
-   "descZh": "一次只讲一个知识点、只问一个问题，在本地画数学图，并把学习进度写在本机。"
+   "descEn": "Gives the model a teaching method instead of a lecture: decide between a quick answer and real understanding, then teach one step and one question at a time, diagnose why a wrong answer is wrong, and draw local figures. Works for any subject, including topics with no preset course. Progress stays on disk.",
+   "descZh": "给模型一套会教书的方法：先判断你要快速答案还是想弄懂，再一步一步讲、一次只问一个问题，答错先分清错在哪一类，并用本地图形辅助。不限学科，没有预设课程的知识点同样适用。学习记录写在本机。"
   },
   {
    "file": "z11y11w__dsh-context-slimmer.yml",
@@ -178821,6 +178891,16 @@
    "stars": null,
    "descEn": "Switch DSH models or sessions without losing your place. A live progress card rides along; persona untouched.",
    "descZh": "换模型或开新会话，进度不丢：把「正在做 / 未做完 / 已做完 / 上次聊到哪」做成一张卡跟着走，人格一个字不碰。"
+  },
+  {
+   "file": "zhuqichen506-lab__dsh-multi-key--plugins-dsh-multi-key.yml",
+   "name": "zhuqichen506-lab/dsh-multi-key#dsh-multi-key",
+   "url": "https://github.com/zhuqichen506-lab/dsh-multi-key/tree/main/plugins/dsh-multi-key",
+   "category": "model",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Manage multiple API keys per provider with priority or round-robin rotation, automatic failover on key or quota errors, per-key concurrency caps and parallel scheduling, per-model health isolation, connection probing, duration or daily-time cooldowns, secure credential storage, and an optional fallback model.",
+   "descZh": "为同一供应商配置多把 API 密钥，支持优先级与逐次轮换、密钥或额度故障自动切换、单钥并发上限与多钥并发调度、按模型隔离失效状态、连接测试、按时长或每日时刻冷却、安全凭据存储和可选兜底模型。"
   },
   {
    "file": "zhuran305-web__dsh-cet-vocab.yml",
