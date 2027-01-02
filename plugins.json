@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T20:11:16.168Z",
- "count": 18683,
+ "generatedAt": "2027-01-02T06:51:54.666Z",
+ "count": 18686,
  "plugins": [
   {
    "file": "dsh-market__dsh-market.yml",
@@ -35823,6 +35823,16 @@
    "descZh": "Web 界面里的多工作区分屏视图：用 1–3 列 × 1–3 行的网格同时显示多个工作区的实时会话，支持拖动分栏、侧边栏会话进入格子、格内文件预览与改动评审。"
   },
   {
+   "file": "byjameson__SuperAgent-DSH.yml",
+   "name": "byjameson/SuperAgent-DSH",
+   "url": "https://github.com/byjameson/SuperAgent-DSH",
+   "category": "memory",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Local project memory, search, and lossless history tools with large tool-output compression for DeepSeek Harness.",
+   "descZh": "为 DeepSeek Harness 提供本地项目记忆、搜索和无损历史记录工具，并压缩大型工具输出。"
+  },
+  {
    "file": "BylethCN__dsh-window-controls.yml",
    "name": "BylethCN/dsh-window-controls",
    "url": "https://github.com/BylethCN/dsh-window-controls",
@@ -67171,6 +67181,16 @@
    "stars": null,
    "descEn": "TAPD + ZenTao task hub for DSH: list assigned work in the sidebar and dispatch an agent on a branch you name.",
    "descZh": "DSH 的 TAPD 与禅道任务中心：在侧边栏查看分配给自己的需求或任务，并在手动指定的分支上派发 Agent。"
+  },
+  {
+   "file": "handson1717__dsh-context-baton.yml",
+   "name": "handson1717/dsh-context-baton",
+   "url": "https://github.com/handson1717/dsh-context-baton",
+   "category": "memory",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Long-term memory and session handoff for DeepSeek Harness built for local models with limited context windows: monitors remaining context tokens, writes key context as readable Markdown notes before context runs out, and can seal the old session, open a new one, and recall those notes automatically. Probes real loaded windows on Basalt and LM Studio, supports one-click handoff, and injects zero prompts by default. The plugin restricts HTTP requests to loopback and requests login via DSH route admission. DSH versions before 0.2.3 may not enforce login.",
+   "descZh": "为 DeepSeek Harness 提供长期记忆与会话自动交接：监控本地模型真实剩余上下文，快满时自动把关键内容写成可读的 Markdown 笔记，自动封存旧会话、开启新对话并读取记忆接着聊；支持 Basalt 与 LM Studio 实载窗口探测、手动一键交接，默认不注入提示词。插件仅允许本机回环访问 HTTP 接口，并要求宿主校验登录。DSH 0.2.3 之前的版本可能不执行登录检查。"
   },
   {
    "file": "HandsYe__dsh-12306-countdown.yml",
@@ -113963,6 +113983,16 @@
    "descZh": "为 DeepSeek Harness 聊天提供富文本围栏排版——把 fold、callout、indent、columns 渲染成可折叠块、提示框、缩进块与分栏，围栏体按 Markdown 渲染。"
   },
   {
+   "file": "muchengracedriver__awesome-requirements-writer.yml",
+   "name": "muchengracedriver/awesome-requirements-writer",
+   "url": "https://github.com/muchengracedriver/awesome-requirements-writer",
+   "category": "skill",
+   "downloads": null,
+   "stars": null,
+   "descEn": "Skill that turns engineering notes, standards and test expectations into atomic, testable technical product requirements with IDs, named static variables and acceptance criteria; it follows the language of the request and adds no tools.",
+   "descZh": "把工程笔记、标准和测试预期整理成原子化、可测试的技术产品需求的技能，含编号、命名静态变量与验收标准；输出语言跟随请求，不添加工具。"
+  },
+  {
    "file": "mudlife__dsh-gdb-debug.yml",
    "name": "mudlife/dsh-gdb-debug",
    "url": "https://github.com/mudlife/dsh-gdb-debug",
@@ -154699,8 +154729,8 @@
    "category": "workflow",
    "downloads": null,
    "stars": null,
-   "descEn": "Independent completion checks for DeepSeek Harness with gap feedback and rechecks.",
-   "descZh": "DSH-FortisLoop：为 DeepSeek Harness 提供独立验收、缺口反馈与复验的更强健 Agent Loop。"
+   "descEn": "FortisLoop adds adaptive, independent verification to DeepSeek Harness for a more powerful, more reliable Agent Loop.",
+   "descZh": "为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。"
   },
   {
    "file": "Vikrant-Aleph__dsh-opencode-bridge.yml",
